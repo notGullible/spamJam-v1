@@ -1,0 +1,38 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "Introducing the XUV 3XO REVX starting at just Rs. 8.94 Lakh*",
+        "description": "Performance where it matters. Features that stand apart without trying too hard. Not following trends, setting its own rhythm. Because in world full of noise, different is in.\n\nTap on ‘Enquire Now’ option below to know more.\n\n*ex-showroom price for Petrol MT variant\n\nReply STOP to unsubscribe.",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/mev14ld8oazQem265mYNpFpV",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 120120,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "1753782452818.jpeg",
+          "dimensions": {
+            "width": 1274,
+            "height": 546
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Enquire Now",
+            "postback": {
+              "data": "{\"orgMsgId\":\"4c17890c-2fa6-4ff8-9318-2a77d52da741\",\"orgMsgSendTime\":\"2025-08-28T06:39:08.359961Z\",\"campaignId\":\"68af47e57fb0dc3e26da0f43\",\"postback\":\"SA1L1C1\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://auto.mahindra.com/pv-enquiry-form.html?pid\u003dX3XO\u0026utm_source\u003djio\u0026utm_medium\u003dcrm\u0026utm_campaign\u003dxuv_3xo_revx\u0026utm_content\u003drcs_banner",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

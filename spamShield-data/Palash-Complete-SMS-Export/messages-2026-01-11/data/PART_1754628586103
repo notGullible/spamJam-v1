@@ -1,0 +1,38 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "Rakhi’s tomorrow. FREE ₹50 for tonight? 👀🎁",
+        "description": "Don’t be the empty-handed sibling this Rakhi! 😬\nGet all your Rakhi gifts, sweets, and more with the Zepto Cash 🤩\nStand a chance to win gifts worth ₹3 cr with Kalesh Card 🤑\nOrder now to get it in 10 mins 🚀",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/334852147892/me1kl0hdT1LRYtEo6PApfHMM",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 99168,
+          "height": "SHORT_HEIGHT",
+          "contentDescription": "302849c0518941a9af39d12348415199.jpg",
+          "dimensions": {
+            "width": 1440,
+            "height": 480
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Use your FREE cash now",
+            "postback": {
+              "data": "Use your FREE cash now||wa_50_8Au::2217545804761055905#3#2#0#0#410198650808094033915725#1754628584700#2617546285841826857"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://zepto-prod.onelink.me/tC90/3v3wmwft",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "Sirf GST bachat par kyu rukna, jab faayda ho sakta ho dugna?",
+        "description": "Iss tyohaar, Scorpio Classic par paaye GST benefit ke saath extra savings! \nJi haan, ₹1.96 lakh tak ka bumper faayde ke sath ab paayein Scorpio Classic sirf ₹12.98 lakh ke shuruwaati daam par. \nToh soche nahi, Adhik jankari ke liye neeche click karein.\n\nReply STOP to unsubscribe.",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/mgrj23yth20TlvzKnR6VEMVm",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 165729,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "1760091936751.jpeg",
+          "dimensions": {
+            "width": 1274,
+            "height": 564
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Call Now",
+            "postback": {
+              "data": "{\"orgMsgId\":\"56483KvtBIce@572@0\",\"orgMsgSendTime\":\"2025-10-22T04:57:37.477139Z\",\"campaignId\":\"572\",\"postback\":\"SA1L1C1\"}"
+            },
+            "dialerAction": {
+              "dialPhoneNumber": {
+                "phoneNumber": "18002679929"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

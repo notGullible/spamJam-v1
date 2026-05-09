@@ -1,0 +1,38 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "This November, FARM Smarter",
+        "description": "And stay ahead with JioKrishi:\n✅ Live field insights\n✅ Hyper-local weather\n✅ Smart Rabi planning",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/mhufxis0omSHFKxto5gq5CWW",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 199877,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "1762857425801.jpeg",
+          "dimensions": {
+            "width": 1275,
+            "height": 547
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Download JioKrishi",
+            "postback": {
+              "data": "{\"orgMsgId\":\"97420ya8hece@1395@0\",\"orgMsgSendTime\":\"2025-11-18T07:09:59.631199Z\",\"campaignId\":\"1395\",\"postback\":\"SA1L1C1\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://jfxv.akamaized.net/JBMCampaigns/userAgent/urlrd5.html?m\u003dulnp9sb/2j7nED/xVr8S3WFi35W2cHLN3rDHx3u8C4bGmyi3hcQDWXk\u003d\u0026rv\u003daHR0cHM6Ly9wbGF5Lmdvb2dsZS5jb20vc3RvcmUvYXBwcy9kZXRhaWxzP2lkPWNvbS5yd3Mua3Jpc2hpJnBjYW1wYWlnbmlkPXdlYl9zaGFyZQ\u003d\u003d\u0026lak\u003doiruhndkjdhteosjysj",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

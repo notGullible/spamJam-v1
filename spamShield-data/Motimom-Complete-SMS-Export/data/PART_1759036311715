@@ -1,0 +1,38 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "🚗 Insure Your Car in Just 2 Minutes!",
+        "description": "✨ Acko Car Insurance makes it quick \u0026 hassle-free:\n✅ Instant policy with zero paperwork\n✅ Up to 70% savings on premium\n✅ 24x7 customer support\n✅ Easy claim settlement\nInsure now\n\nUID 7205 | *T\u0026Cs apply\nAcko General Insurance Ltd.",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/mg38kh0iEnqAjLkZEeQnCsoV",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 125703,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "1758718527577.jpeg",
+          "dimensions": {
+            "width": 1274,
+            "height": 546
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Car Insurance",
+            "postback": {
+              "data": "{\"orgMsgId\":\"78833e85-20a4-479c-aecb-a207aa0ef090\",\"orgMsgSendTime\":\"2025-09-28T05:08:56.597497Z\",\"campaignId\":\"68d83a9ba4497dc16b6913fe\",\"postback\":\"SA1L1C1\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://www.acko.com/gi/lp/car-insurance/new/?utm_source\u003dpartnership\u0026utm_campaign\u003djioads",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

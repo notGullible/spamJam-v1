@@ -1,0 +1,38 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "Open an ASAP Digital Savings Account",
+        "description": "and get a ₹500 shopping voucher \u0026 exciting cashback offers.",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/m4xi7511okdgegzoEM1s5nqF",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 84705,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "richcard-axisbank.jpg",
+          "dimensions": {
+            "width": 1274,
+            "height": 546
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Open Now",
+            "postback": {
+              "data": "{\"orgMsgId\":\"04c7a147-e91a-4e5e-9168-cf78ced85f53\",\"orgMsgSendTime\":\"2025-01-15T08:02:37.948988Z\",\"campaignId\":\"678744763816f8c5e9dafc21\",\"postback\":\"SA1L1C1\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://leap.axisbank.com/verification?query\u003d5ee36547c0ce0dd6c0a2812d\u0026utm_source\u003djio\u0026utm_medium\u003dcpc\u0026utm_campaign\u003ddbg_dsa_jio_richmedia_14oct24\u0026utm_content\u003ddsa_richmedia\u0026utm_term\u003deasyaccess1",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

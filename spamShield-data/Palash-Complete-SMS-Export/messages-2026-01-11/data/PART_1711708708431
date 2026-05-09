@@ -1,0 +1,41 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "⚠️ Alert!  Win ₹1 Crore First Prize on My11Circle. Special Entry with just Rs.1! 🏆💰",
+        "description": "Limited Period offer - Join with Rs.1 (One Rupee)\n\n💰 Prize Pool: A whopping Rs. 15,30,00,000 (15.3 Crore)* 💰\n\n🥇 1st Prize: A staggering Rs.1,00,00,000 awaits the champion! 🥇\n\nTo Optout type STOP\n\n*T\u0026C Apply",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/920082519307/lub7cfyuPIQTrmniCBiR0L07",
+          "mediaContentType": "video/mp4",
+          "mediaFileSize": 5341551,
+          "thumbnailUrl": "https://rbm-ap.storage.googleapis.com/920082519307/lub7cfyuPIQTrmniCBiR0L07.thumbnail",
+          "thumbnailContentType": "image/jpeg",
+          "thumbnailFileSize": 37100,
+          "height": "SHORT_HEIGHT",
+          "contentDescription": "2ZB2XMB2OZX51817VTE1.mp4",
+          "dimensions": {
+            "width": 770,
+            "height": 257
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Download Now",
+            "postback": {
+              "data": "{\"clientId\":\"oD4JcUdXyQjRxbrH\",\"postback\":\"{\\\"action\\\":\\\"url_action\\\",\\\"templateType\\\":\\\"rich_card\\\",\\\"postBackData\\\":\\\"Download Now\\\",\\\"action_index\\\":0,\\\"suggested_text\\\":\\\"Download Now\\\",\\\"msg_id\\\":\\\"oD4JcUdXyQjRxbrH410192440329101810469678\\\",\\\"a2p_msg_date\\\":\\\"2024-03-29T10:38:23.504\\\",\\\"template_id\\\":\\\"Mega_bumper_800X_1\\\"}\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "http://1kx.in/wS773bJwagD",
+                "application": "BROWSER"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

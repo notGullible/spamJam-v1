@@ -1,0 +1,38 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "Guaranteed 97% off on two Ind-Eng T20I Mega Contests 🤩",
+        "description": "Join today\u0027s for just ₹1 😍\n..and first prize - ₹1,50,00,000 💰\n\nSpecial ₹100 worth of discount unlocked for you 🔓\n\nAlso, unlock an assured DreamBox that has:\n1️⃣ FREE Tickets, travel and stay to watch IND vs PAK LIVE in Dubai\n2️⃣ Gold\n3️⃣ DreamCoins\n\nJoin before 7 PM today 🕖",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/334852147892/m6btm1tq1vS0uOQRsv2uwrNy",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 160305,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "b47d4197cbee4ab6bf4bee10f5511cc0.jpg",
+          "dimensions": {
+            "width": 1440,
+            "height": 720
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "PLAY NOW",
+            "postback": {
+              "data": "PLAY NOW||25125_hc100round_rcs::2217377766701542274#3#2#0#0#410118750125150307929606#1737802213939#2617378022131710091"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "http://1kx.in/w5rNCX02UPH",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

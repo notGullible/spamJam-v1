@@ -1,0 +1,45 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "For You Sale",
+        "description": "Enjoy up to 60% off on makeup, skincare \u0026 more",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/m65zujk0x6FW0FVIVlSSUFkz",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 62938,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "richcard-tira1.jpg",
+          "dimensions": {
+            "width": 1274,
+            "height": 546
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Shop now on Tira",
+            "postback": {
+              "data": "{\"orgMsgId\":\"9d4aa61d-0141-4d0c-a89e-22d7e9c62c40\",\"orgMsgSendTime\":\"2025-01-21T10:48:46.043519Z\",\"campaignId\":\"678f4b6994b1f73f7eb7a740\",\"postback\":\"SA1L1C1\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://tirabeauty.onelink.me/grRk/53avplta?utm_source\u003dRCS\u0026utm_medium\u003dRCS_SMS_TIRA\u0026utm_campaign\u003dRCS_FORYOU_MAINBANNER_EXTERNAL",
+                "application": "browser"
+              }
+            }
+          }
+        }, {
+          "reply": {
+            "displayText": "Explore The Sale",
+            "postback": {
+              "data": "{\"orgMsgId\":\"9d4aa61d-0141-4d0c-a89e-22d7e9c62c40\",\"orgMsgSendTime\":\"2025-01-21T10:48:46.043549Z\",\"campaignId\":\"678f4b6994b1f73f7eb7a740\",\"postback\":\"SR1L1C1\"}"
+            }
+          }
+        }]
+      }
+    }
+  }
+}

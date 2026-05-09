@@ -1,0 +1,38 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "Last Day to Grab Mangalam Right Issue – Act Fast!",
+        "description": "Today is your final chance to buy MANGIN-RE shares and become eligible for the Mangalam Industrial Finance Ltd Right Issue @ ₹1/share (CMP ₹1.80).\n\nInvestors are rushing in — this first come, first serve offer closes soon!\n\nBuy minimum 10 RE shares and apply before 14 Nov 2025 for huge potential gains.",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/334852147892/mhob4bpdDIdO9Bq8n46IdlKm",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 95365,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "adfb8facff4043b19fde32b0310c11b3.jpeg",
+          "dimensions": {
+            "width": 1280,
+            "height": 640
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Apply Now",
+            "postback": {
+              "data": "Apply Now||Mangalam7nov::2217624863491519274#3#2#0#0#410161651107092322400090#1762488437890#2617624884371557707"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://rightissueindia.in/",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

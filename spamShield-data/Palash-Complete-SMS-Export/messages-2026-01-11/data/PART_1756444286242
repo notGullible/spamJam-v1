@@ -1,0 +1,38 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "✨🎬 Want to talk to Janhvi? Book \u0026 Upload Ticket Now!",
+        "description": "Param Sundari is in theatres near you! 🍿🎥 Here’s how you can get closer to your very own Sundari💃 – Janhvi Kapoor\n\n✅Step 1: Book your ticket! 🎟️\n✅Step 2: Upload your ticket screenshot here\n✅Step 3: Be among the first 20,000 fans to be a part of an exclusive conversation with Sundari! 💬✨!",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/mewdj3atvpSAJfLAykSAk2Mm",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 116988,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "1756216908401.jpeg",
+          "dimensions": {
+            "width": 1274,
+            "height": 546
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Book Now!",
+            "postback": {
+              "data": "{\"orgMsgId\":\"d78e5e45-d54e-4a3f-bac0-2d742490c06d\",\"orgMsgSendTime\":\"2025-08-29T05:11:24.354003Z\",\"campaignId\":\"68b12a00ec220d7409d897e6\",\"postback\":\"SR1L1C1\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://in.bookmyshow.com/movies/param-sundari-hindi/ET00426409",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

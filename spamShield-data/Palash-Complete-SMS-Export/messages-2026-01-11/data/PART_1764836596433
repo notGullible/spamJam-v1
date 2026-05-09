@@ -1,0 +1,94 @@
+{
+  "message": {
+    "generalPurposeCardCarousel": {
+      "layout": {
+        "cardWidth": "MEDIUM_WIDTH"
+      },
+      "content": [{
+        "title": "Traffic + YT ads \u003d Peak Frustration",
+        "description": "But what if you didn\u0027t have to see even the video ads?",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/miecbrsmZq2aMAeYHkj4MNFR",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 75661,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "1764060361208.jpeg",
+          "dimensions": {
+            "width": 960,
+            "height": 720
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Swipe to know how",
+            "postback": {
+              "data": "{\"orgMsgId\":\"941928kqZVce@2034@0\",\"orgMsgSendTime\":\"2025-12-04T08:23:15.511036Z\",\"campaignId\":\"2034\",\"postback\":\"SA1L1C1\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://jfxv.akamaized.net/JBMCampaigns/userAgent/urlrd5.html?m\u003dVZt7cy1QBze4crNRBrIkhcmCP5jUy9qPUYxPUVP2SgJ/nx/qGmuKLG4\u003d\u0026rv\u003daHR0cHM6Ly9qaW9zcGhlcmUucGFnZS5saW5rL1JDU1BXQQ\u003d\u003d\u0026lak\u003doiruhndkjdhteosjysj",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }, {
+        "title": "Screen timeout \u003d no music",
+        "description": "But what if you could listen to songs/podcasts with a locked screen?",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/miecbrrnnEgYavGKXzDN3iLB",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 60142,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "1764060426263.jpeg",
+          "dimensions": {
+            "width": 960,
+            "height": 720
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Swipe to know how",
+            "postback": {
+              "data": "{\"orgMsgId\":\"941928kqZVce@2034@0\",\"orgMsgSendTime\":\"2025-12-04T08:23:15.511043Z\",\"campaignId\":\"2034\",\"postback\":\"SA1L1C2\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://jfxv.akamaized.net/JBMCampaigns/userAgent/urlrd5.html?m\u003dVZt7cy1QBze4crNRBrIkhcmCP5jUy9qPUYxPUVP2SgJ/nx/qGmuKLG4\u003d\u0026rv\u003daHR0cHM6Ly9qaW9zcGhlcmUucGFnZS5saW5rL1JDU1BXQQ\u003d\u003d\u0026lak\u003doiruhndkjdhteosjysj",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }, {
+        "title": "Enjoy YouTube premium features for free",
+        "description": "Connect your mobile to your car and use web-app feature of JioSphere.",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/miecbrumTs6WMq5SZyiesS5O",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 66679,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "1764060509767.jpeg",
+          "dimensions": {
+            "width": 960,
+            "height": 720
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Download Now",
+            "postback": {
+              "data": "{\"orgMsgId\":\"941928kqZVce@2034@0\",\"orgMsgSendTime\":\"2025-12-04T08:23:15.511058Z\",\"campaignId\":\"2034\",\"postback\":\"SA1L1C3\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://jfxv.akamaized.net/JBMCampaigns/userAgent/urlrd5.html?m\u003dVZt7cy1QBze4crNRBrIkhcmCP5jUy9qPUYxPUVP2SgJ/nx/qGmuKLG4\u003d\u0026rv\u003daHR0cHM6Ly9qaW9zcGhlcmUucGFnZS5saW5rL1JDU1BXQQ\u003d\u003d\u0026lak\u003doiruhndkjdhteosjysj",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }]
+    }
+  }
+}

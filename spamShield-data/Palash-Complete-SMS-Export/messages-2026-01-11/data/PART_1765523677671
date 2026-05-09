@@ -1,0 +1,38 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "💰 Lock 8.15% Returns – Safe, Simple \u0026 Stable!",
+        "description": "Start your FD in minutes 💸\n100% digital | Trusted by 30+ lakh Indians | ₹5L insured by RBI’s DICGC 🏦",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/mizgbiznmKrEAjmGecy3wgxY",
+          "mediaContentType": "image/png",
+          "mediaFileSize": 767523,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "1762846456323.png",
+          "dimensions": {
+            "width": 1274,
+            "height": 546
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Book Now",
+            "postback": {
+              "data": "{\"orgMsgId\":\"76278WAuCvce@2315@0\",\"orgMsgSendTime\":\"2025-12-12T07:14:36.363952Z\",\"campaignId\":\"2315\",\"postback\":\"SA1L1C1\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://jfxv.akamaized.net/JBMCampaigns/userAgent/urlrd5.html?m\u003dGzth9/5Q/bczlBpSBMSwz6KH+ZLXDuQu63SUh0AMMrTJSu3aI4TFVRY\u003d\u0026rv\u003daHR0cHM6Ly9zdGFibGVtb25leS5vbmVsaW5rLm1lL3JrV0w/cGlkPWppb2Fkc19pbnQmYz1KaW9SQ1NfRkRfY2FtcGFpZ24mYWZfY2hhbm5lbD1KaW9SQ1MmYWZfYWRzZXQ9UkNTX0NvbW11bmljYXRpb25zJmFmX2FkPUFtaXRhYmhfY3JlYXRpdmUmYWZfYWRfaWQ9U3RhdGljX2Jhbm5lciZhZl9jbGlja19sb29rYmFjaz03ZA\u003d\u003d\u0026lak\u003doiruhndkjdhteosjysj",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL",
+        "imageAlignment": "LEFT"
+      },
+      "content": {
+        "title": "હમણાં જ ₹3,00,000 મંજૂર થયું – પ્રોસેસ શરૂ કરો",
+        "description": "—\u003e અત્યારે જ વેરિફાય કરી બેંક વિગતો સબમિટ કરો\r\n\r\n—\u003e ફક્ત 3 મિનિટમાં પૈસા બેંકમાં મેળવો\r\n\r\nTo \u0027Opt-Out\u0027 reply STOP\u2028",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/920082519307/mg32yvczDHtnXXXPVz2M47is",
+          "mediaContentType": "image/png",
+          "mediaFileSize": 415739,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "9269_da196bc792e1d98369aaa1d76451ef26.png",
+          "dimensions": {
+            "width": 1440,
+            "height": 720
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "કેશ મેળવો",
+            "postback": {
+              "data": "{\"clientId\":\"eSldI1Lb8gkBFRi7\",\"postback\":\"{\\\"action\\\":\\\"url_action\\\",\\\"templateType\\\":\\\"rich_card\\\",\\\"postBackData\\\":\\\"Custom\\\",\\\"action_index\\\":0,\\\"suggested_text\\\":\\\"કેશ મેળવો\\\",\\\"msg_id\\\":\\\"eSldI1Lb8gkBFRi7vxs06ElLnL_546396_68714_6098540\\\",\\\"a2p_msg_date\\\":\\\"2025-09-28T02:29:44.481\\\",\\\"template_id\\\":\\\"Gujarati_S16_\\\"}\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://op2.in/s/vxs06ElLnL",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

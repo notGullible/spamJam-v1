@@ -1,0 +1,38 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": " ₹529 Rewards + ₹20 Bonus – Grab Now!",
+        "description": "🎲 Play Ludo for ₹1 – Win ₹1 Lakh!\n💸 Withdraw Instantly – No Delays!\n🏆 100+ Games | 12 Languages | 200M+ Players\n🔥 Start Playing \u0026 Winning!",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/mc018b49i7WhjwXvWxn0Swnp",
+          "mediaContentType": "image/png",
+          "mediaFileSize": 614367,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "1750091122676.png",
+          "dimensions": {
+            "width": 1274,
+            "height": 576
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Download Now",
+            "postback": {
+              "data": "{\"orgMsgId\":\"03be90c1-7e0e-4800-8297-057d636a5793\",\"orgMsgSendTime\":\"2025-06-27T06:04:04.87281Z\",\"campaignId\":\"685e2872fed30199afeb6f86\",\"postback\":\"SA1L1C1\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://winzo.onelink.me/Iytn?pid\u003djioads_int\u0026af_siteid\u003d%7Bpublisher_id%7D\u0026c\u003dRCS\u0026af_sub_siteid\u003d%7Bsource%7D\u0026af_click_lookback\u003d7d\u0026clickid\u003d%7Bclick_id%7D",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

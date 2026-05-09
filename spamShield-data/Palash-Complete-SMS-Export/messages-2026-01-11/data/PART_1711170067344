@@ -1,0 +1,38 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "A Great Price For Your CAR In A Click!",
+        "description": "⏳-Online Quotes in Minutes\n📃-Hassel Free Documentation\n🏃‍♀️-Quick RC Transfer\n💸-Instant Payment\n\nTo Optout type STOP\nT\u0026C* Apply",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/920082519307/ltgrrtiaztLGEXnFF6RzRVWg",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 118617,
+          "height": "SHORT_HEIGHT",
+          "contentDescription": "ULJ8L5JCZ0E62F3J5M5F.jpeg",
+          "dimensions": {
+            "width": 1440,
+            "height": 480
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "SELL NOW",
+            "postback": {
+              "data": "{\"clientId\":\"uHM41s1wSxNs4RzC\",\"postback\":\"{\\\"action\\\":\\\"url_action\\\",\\\"templateType\\\":\\\"rich_card\\\",\\\"postBackData\\\":\\\"SELL NOW\\\",\\\"action_index\\\":0,\\\"suggested_text\\\":\\\"SELL NOW\\\",\\\"msg_id\\\":\\\"uHM41s1wSxNs4RzC410176040323045923621824\\\",\\\"a2p_msg_date\\\":\\\"2024-03-23T05:01:06.442\\\",\\\"template_id\\\":\\\"CARS24_MARCH02\\\"}\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "http://1kx.in/wO2DYFTdicW",
+                "application": "BROWSER"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

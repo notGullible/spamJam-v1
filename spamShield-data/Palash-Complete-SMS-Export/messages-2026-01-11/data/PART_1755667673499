@@ -1,0 +1,38 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "પાકની દરેક નિશાની હવે તમારા નિર્ણયની શક્તિ બનશે",
+        "description": "આજે જિયોકૃષિ સાથે જોડાઓ અને 30 દિવસની મફત પાક સંબધિત સલાહ મેળવો",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/me9j3i1z1LjvGmuELX9qNZc9",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 141592,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "1753355500389.jpeg",
+          "dimensions": {
+            "width": 1274,
+            "height": 546
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Download",
+            "postback": {
+              "data": "{\"orgMsgId\":\"9ae4632b-3acc-4d40-a7d2-4fa4517fdb5d\",\"orgMsgSendTime\":\"2025-08-20T05:27:53.076724Z\",\"campaignId\":\"68a54cae7fb0dc3e26d9b30f\",\"postback\":\"SA1L1C1\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://bit.ly/4cK5Wqo",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

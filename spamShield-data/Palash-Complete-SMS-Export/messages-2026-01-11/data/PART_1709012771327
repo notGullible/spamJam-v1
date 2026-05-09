@@ -1,0 +1,37 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "Laptop with lifetime office suite included",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/lssy79vpJvD5CPZB1DVmMuQJ",
+          "mediaContentType": "image/png",
+          "mediaFileSize": 297220,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "jio_book.png",
+          "dimensions": {
+            "width": 1274,
+            "height": 546
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Buy Now",
+            "postback": {
+              "data": "SA1L1C1"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://www.amazon.in/JioBook-NB1112MM-BLU-Mediatek-Octa-core/dp/B0CCDRPGD8",
+                "application": "BROWSER"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

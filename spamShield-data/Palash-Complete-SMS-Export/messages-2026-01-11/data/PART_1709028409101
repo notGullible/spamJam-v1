@@ -1,0 +1,45 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "Watch the Free Fire Grand Finale of Esportz Premier Series",
+        "description": "The year long Free Fire MAX series finally culminates with the clash of the titans!",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/lt2vp2gxvi0Apww5dcNsvk7C",
+          "mediaContentType": "image/png",
+          "mediaFileSize": 473238,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "first_card.png",
+          "dimensions": {
+            "width": 1274,
+            "height": 546
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Catch The Action",
+            "postback": {
+              "data": "SA1L1C1"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://bit.ly/3Ov436v",
+                "application": "BROWSER"
+              }
+            }
+          }
+        }, {
+          "reply": {
+            "displayText": "Tell me More",
+            "postback": {
+              "data": "SR1L1C1"
+            }
+          }
+        }]
+      }
+    }
+  }
+}

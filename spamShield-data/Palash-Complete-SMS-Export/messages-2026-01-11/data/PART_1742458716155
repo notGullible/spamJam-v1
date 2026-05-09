@@ -1,0 +1,38 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "0% losers, 100% winners in KKR vs RCB! 🏏",
+        "description": "First Match of the T20 Season 🏆Prize Pool - ₹165 Crore 🤑First Prize - ₹3 Crore + Rohit ki Lamborghini 🏎️Join before 22nd March | 7:30 PM 🔴",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/334852147892/m8gwjyx1CMkPgfDgj3cLjUr5",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 153456,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "249a951998484f93bc8574bfad605f0f.jpeg",
+          "dimensions": {
+            "width": 1440,
+            "height": 720
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "PLAY NOW",
+            "postback": {
+              "data": "PLAY NOW||190325_rcsret_eng::2217424062691286071#3#2#0#0#410126750320134152478886#1742458714877#2617424587141174298"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "http://1kx.in/SsDdab0dAot",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

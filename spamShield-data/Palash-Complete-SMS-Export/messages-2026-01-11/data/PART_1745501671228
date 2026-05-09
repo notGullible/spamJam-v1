@@ -1,0 +1,66 @@
+{
+  "message": {
+    "generalPurposeCardCarousel": {
+      "layout": {
+        "cardWidth": "MEDIUM_WIDTH"
+      },
+      "content": [{
+        "title": "Fuel Your Fitness The Smart Way | JioFit",
+        "description": "With JioFit, track your workouts, take on exciting challenges and unlock exclusive offers on fitness and health brands",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/m9v5hmhmCd0QfT1BWoTCbiYp",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 66898,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "1745483778863.png",
+          "dimensions": {
+            "width": 800,
+            "height": 539
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Download JioFit Now!",
+            "postback": {
+              "data": "{\"orgMsgId\":\"a066e1a0-9053-417c-88ad-ccc55066488d\",\"orgMsgSendTime\":\"2025-04-24T13:34:29.412564Z\",\"campaignId\":\"680a0bbe1462b81e0b6849c9\",\"postback\":\"SA1L1C1\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://play.google.com/store/apps/details?id\u003dcom.jio.jiofit\u0026referrer\u003dutm_source%3DJioRCS%26utm_medium%3Drcs_card_1%26utm_term%3Dtryjiofit%26utm_content%3Dtryjiofit%26utm_campaign%3Djiofit_download_card1%26anid%3Daarki%26aclid%3D%7Bclick_id%7D%26cp1%3D%7Bapp_id%7D",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }, {
+        "title": "Upgrade Your Fit Lifestyle with JioFit",
+        "description": "Track your movement, activities and more. Also, earn exclusive wellness rewards as you build your healthiest self",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/m9uy3is2sFohABl3gguk4Lkn",
+          "mediaContentType": "image/png",
+          "mediaFileSize": 475300,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "1745411114785.png",
+          "dimensions": {
+            "width": 960,
+            "height": 647
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Install JioFit Now!",
+            "postback": {
+              "data": "{\"orgMsgId\":\"a066e1a0-9053-417c-88ad-ccc55066488d\",\"orgMsgSendTime\":\"2025-04-24T13:34:29.412594Z\",\"campaignId\":\"680a0bbe1462b81e0b6849c9\",\"postback\":\"SA2L1C2\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://play.google.com/store/apps/details?id\u003dcom.jio.jiofit\u0026referrer\u003dutm_source%3DJioRCS%26utm_medium%3Drcs_card_1%26utm_term%3Dtryjiofit%26utm_content%3Dtryjiofit%26utm_campaign%3Djiofit_download_card1%26anid%3Daarki%26aclid%3D%7Bclick_id%7D%26cp1%3D%7Bapp_id%7D",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }]
+    }
+  }
+}

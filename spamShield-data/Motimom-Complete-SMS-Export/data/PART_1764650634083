@@ -1,0 +1,38 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "Footwear Deals 👟",
+        "description": "Shoes, slippers, sandals, boots \u0026 more, shop top styles at big savings and upgrade your closet for less.💫",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/mio2qqtpEVjxnJerZXM7GZSm",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 84416,
+          "height": "TALL_HEIGHT",
+          "contentDescription": "1764597506219.jpeg",
+          "dimensions": {
+            "width": 960,
+            "height": 720
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Shop Now!",
+            "postback": {
+              "data": "{\"orgMsgId\":\"RCS0151428_932240546\",\"orgMsgSendTime\":\"2025-12-02T04:43:49.806637Z\",\"campaignId\":\"\",\"postback\":\"RCS0151428_BTN1\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://www.jiomart.com/c/fashion/best-deals/rfcfut/38008?utm_source\u003drra\u0026utm_medium\u003drcs\u0026utm_campaign\u003dn1pg_crm_bau_fsh_fow_02dec25_632",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

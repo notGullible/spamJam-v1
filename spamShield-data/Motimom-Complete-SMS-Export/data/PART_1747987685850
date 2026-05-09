@@ -1,0 +1,38 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "💳 India’s BEST RuPay Card! Get 1.5% BACK on UPI – No Catch!",
+        "description": "Save 10% every time you shop*\n\nUnlock BIG savings with the Tata Neu HDFC Bank Credit Card – ZERO joining fee, MAXIMUM rewards!\n\n💰 1.5% cashback on UPI payments 💳\n💸 10% savings on Tata Brands 🛍\n🧾 5% off on Bills \u0026 Insurance 💡\n🛫 12 FREE Airport Lounge Access per year ✈\n🌟 EXCLUSIVE BONUS! Get a FREE 1-Year Lenskart Gold Membership 👓\n⏳ Hurry! Apply Now \u0026 Start Earning!",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/mamcmp0otXVMz4mYhazy3SJ8",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 95778,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "1744620960354.jpeg",
+          "dimensions": {
+            "width": 1274,
+            "height": 546
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Apply Now",
+            "postback": {
+              "data": "{\"orgMsgId\":\"fe75742c-4b99-4ae4-a13e-e243bf800163\",\"orgMsgSendTime\":\"2025-05-23T08:00:59.592216Z\",\"campaignId\":\"68300359df39d03283aeaaa6\",\"postback\":\"SA1L1C1\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://www.tatadigital.com/v2/finance/creditcard/product-detail?utm_source\u003dPartnerships_external\u0026utm_medium\u003dJBM\u0026utm_campaign\u003dUPI",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

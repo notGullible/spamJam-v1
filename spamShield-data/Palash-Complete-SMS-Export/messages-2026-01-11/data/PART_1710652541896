@@ -1,0 +1,45 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "Savor the Season with Holi Grocery Sale!",
+        "description": "Get ready to celebrate Holi with our amazing grocery sale! Stock up on all your festive essentials and save big!",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/ltsd95jir5bTtxoXywe6EzB5",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 105988,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "Holi-2.png",
+          "dimensions": {
+            "width": 1274,
+            "height": 546
+          }
+        },
+        "suggestions": [{
+          "reply": {
+            "displayText": "Holi Deals Live Now!",
+            "postback": {
+              "data": "SR1L1C1"
+            }
+          }
+        }, {
+          "action": {
+            "displayText": "Start Shopping on JioMart",
+            "postback": {
+              "data": "SA1L1C1"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://www.jiomart.com/holi?utm_source\u003djiomart\u0026utm_medium\u003dRCS\u0026utm_campaign\u003d1pg_crm_holi_fmc_gen_17mar24_488",
+                "application": "BROWSER"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

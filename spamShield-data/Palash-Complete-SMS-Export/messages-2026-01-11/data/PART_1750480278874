@@ -1,0 +1,38 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "Don\u0027t let your FREE cash fly away💸",
+        "description": "Blink and you\u0027ll miss the FREEEEEE cash—coz it expires tomorrow!😲\nMake use of your ₹125 Zepto Cash now and shop anything you like🤑🤑\nGrab the chance to save big while shopping🤩",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/334852147892/mc3h5zo5VjG7S2N1hMoWrG3A",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 83553,
+          "height": "SHORT_HEIGHT",
+          "contentDescription": "024c6f9aad674e269be55ecdf1ed9565.jpg",
+          "dimensions": {
+            "width": 1440,
+            "height": 480
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Use your FREE cash!",
+            "postback": {
+              "data": "freecash||c_fly_125_21J::2217501733161239874#3#2#0#0#410151950621092405889268#1750480276022#2617504802761835309"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://zepto-prod.onelink.me/tC90/7uujkok2",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

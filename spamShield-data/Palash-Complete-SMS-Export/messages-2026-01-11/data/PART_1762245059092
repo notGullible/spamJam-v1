@@ -1,0 +1,38 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "સચોટ બીજદાન (AI)- વધુ ફાયદો",
+        "description": "ફાર્મના બ્રિડીંગ મેનેજમેન્ટ સુધારવા અને પશુ સારવાર ખર્ચ ઘટાડવા, આજે જ JioGauSamriddhi ટેગ ઓર્ડર કરો",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/mhk3px21gOh54qy68i8dPw9C",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 177867,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "1762232165472.jpeg",
+          "dimensions": {
+            "width": 1274,
+            "height": 546
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Inquiry Now",
+            "postback": {
+              "data": "{\"orgMsgId\":\"57808aabIrce@943@0\",\"orgMsgSendTime\":\"2025-11-04T08:30:57.906943Z\",\"campaignId\":\"943\",\"postback\":\"SA1L1C1\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://jfxv.akamaized.net/JBMCampaigns/userAgent/urlrd5.html?m\u003dfQb1qlZjkGKwOmF9pdJiLJHTUqVnSMqdJFSOd0OUkULgK5G07IBmoLU\u003d\u0026rv\u003daHR0cHM6Ly9mb3Jtcy5nbGUvNGJ5Y2ZzTlF4WDJlc1hxZDc\u003d\u0026lak\u003doiruhndkjdhteosjysj",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

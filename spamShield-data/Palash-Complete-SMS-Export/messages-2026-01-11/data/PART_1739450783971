@@ -1,0 +1,38 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "Car Insurance Starting at Rs. 2094* Only",
+        "description": "Why Choose Acko?\n\n✅ 100% Digital – No paperwork, no hassle!\n⏳ Instant Policy – Get covered in just a few clicks.\n⚡ Renew in 2 Minutes – Fast, easy, and seamless.\n🛠 Hassle-Free Claims – Quick \u0026 simple claim process.\n🚘 Drive with confidence—switch to smarter car insurance today! 🚀",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/m6iynwm9Xi5myUstnhKBkPHm",
+          "mediaContentType": "image/png",
+          "mediaFileSize": 533201,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "acko-jan30.png",
+          "dimensions": {
+            "width": 1274,
+            "height": 546
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Car Insurance",
+            "postback": {
+              "data": "{\"orgMsgId\":\"0754cd9e-7eed-482d-9dfb-88f54f1056d5\",\"orgMsgSendTime\":\"2025-02-13T12:46:21.524172Z\",\"campaignId\":\"67adc08f703c791384047950\",\"postback\":\"SA1L1C1\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://www.acko.com/gi/lp/new-car-comprehensive?utm_source\u003dpartnership\u0026utm_campaign\u003djioads",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

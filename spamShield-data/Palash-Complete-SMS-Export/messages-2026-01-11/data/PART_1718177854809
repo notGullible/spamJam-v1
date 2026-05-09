@@ -1,0 +1,38 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "Withdraw Upto ₹1 L Daily at Mega Poker",
+        "description": "Withdraw up to ₹1 Lakh Daily Without Any Fees Only on Mega Poker App and also get 100% GST cashback",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/lxbilwol3cXXr02xZkuojjK8",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 106741,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "MegaPoker.jpg",
+          "dimensions": {
+            "width": 1274,
+            "height": 546
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Play Now",
+            "postback": {
+              "data": "SA1L1C1"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://app.appsflyer.com/com.mega.app?pid\u003djioads_int\u0026af_siteid\u003d%7Bsiteid_value%7D\u0026c\u003dJioads_JBM\u0026advertising_id\u003d%7Bgoogle_aid%7D\u0026af_click_lookback\u003d7d\u0026clickid\u003d%7Bcid%7D\u0026af_r\u003dhttps%3A%2F%2Fwww.getmega.com/install/poker-affiliates/%2F",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

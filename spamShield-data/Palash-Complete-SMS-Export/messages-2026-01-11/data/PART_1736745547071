@@ -1,0 +1,150 @@
+{
+  "message": {
+    "generalPurposeCardCarousel": {
+      "layout": {
+        "cardWidth": "SMALL_WIDTH"
+      },
+      "content": [{
+        "title": "Chennai Singams",
+        "description": "Let’s welcome our Singams to the battlefield! The 2nd season of the ISPL is here, and our warriors are ready to roar louder than ever. Let’s back them to bring the trophy home!\n#Roar2Rule",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/920082519307/m5giq4rmjeqTuxITFpnmNyof",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 127945,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "O6CB40LCFNDA2L1LX8XK.jpg",
+          "dimensions": {
+            "width": 576,
+            "height": 720
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Visit Insta Page",
+            "postback": {
+              "data": "{\"clientId\":\"gLUvaDTsUjBs1Plh\",\"postback\":\"{\\\"action\\\":\\\"url_action\\\",\\\"templateType\\\":\\\"carousel\\\",\\\"postBackData\\\":\\\"Visit Insta Page\\\",\\\"card_index\\\":0,\\\"action_index\\\":0,\\\"suggested_text\\\":\\\"Visit Insta Page\\\",\\\"msg_id\\\":\\\"gLUvaDTsUjBs1Plhc379022c-d16d-11ef-8bd1-0a58a9feac02\\\",\\\"a2p_msg_date\\\":\\\"2025-01-13T05:19:04.888\\\",\\\"template_id\\\":\\\"CSCarauselE\\\"}\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://www.instagram.com/chennai_singams/",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }, {
+        "title": "Baahubali",
+        "description": "Baahubali of Tennis Cricket - Sumeet Dhekele",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/920082519307/m5giq4rmU2ymQajTcm7pzRYG",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 68273,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "NBR4X7QBGZRCJJXMLWY4.jpg",
+          "dimensions": {
+            "width": 576,
+            "height": 720
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Visit Insta Page",
+            "postback": {
+              "data": "{\"clientId\":\"gLUvaDTsUjBs1Plh\",\"postback\":\"{\\\"action\\\":\\\"url_action\\\",\\\"templateType\\\":\\\"carousel\\\",\\\"postBackData\\\":\\\"Visit Insta Page2\\\",\\\"card_index\\\":1,\\\"action_index\\\":0,\\\"suggested_text\\\":\\\"Visit Insta Page\\\",\\\"msg_id\\\":\\\"gLUvaDTsUjBs1Plhc379022c-d16d-11ef-8bd1-0a58a9feac02\\\",\\\"a2p_msg_date\\\":\\\"2025-01-13T05:19:04.888\\\",\\\"template_id\\\":\\\"CSCarauselE\\\"}\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://www.instagram.com/chennai_singams/",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }, {
+        "title": "Superstar",
+        "description": "Superstar from the South - R. Thavith Kuma",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/920082519307/m5giq4rmmEhlc871TJ5JbdPc",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 56408,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "8B483UPLTF0FROPWQB52.jpg",
+          "dimensions": {
+            "width": 576,
+            "height": 720
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Visit Insta Page",
+            "postback": {
+              "data": "{\"clientId\":\"gLUvaDTsUjBs1Plh\",\"postback\":\"{\\\"action\\\":\\\"url_action\\\",\\\"templateType\\\":\\\"carousel\\\",\\\"postBackData\\\":\\\"Visit Insta Page3\\\",\\\"card_index\\\":2,\\\"action_index\\\":0,\\\"suggested_text\\\":\\\"Visit Insta Page\\\",\\\"msg_id\\\":\\\"gLUvaDTsUjBs1Plhc379022c-d16d-11ef-8bd1-0a58a9feac02\\\",\\\"a2p_msg_date\\\":\\\"2025-01-13T05:19:04.888\\\",\\\"template_id\\\":\\\"CSCarauselE\\\"}\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://www.instagram.com/chennai_singams/",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }, {
+        "title": "Baadshah",
+        "description": "Our Baadshah - Ketan Mhatre",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/920082519307/m5giq4rmCtx7AR0Foz8Dg5rX",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 72832,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "VVCJWZZS0FX7SLTDGHGB.jpg",
+          "dimensions": {
+            "width": 576,
+            "height": 720
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Visit Insta Page",
+            "postback": {
+              "data": "{\"clientId\":\"gLUvaDTsUjBs1Plh\",\"postback\":\"{\\\"action\\\":\\\"url_action\\\",\\\"templateType\\\":\\\"carousel\\\",\\\"postBackData\\\":\\\"Visit Insta Page4\\\",\\\"card_index\\\":3,\\\"action_index\\\":0,\\\"suggested_text\\\":\\\"Visit Insta Page\\\",\\\"msg_id\\\":\\\"gLUvaDTsUjBs1Plhc379022c-d16d-11ef-8bd1-0a58a9feac02\\\",\\\"a2p_msg_date\\\":\\\"2025-01-13T05:19:04.888\\\",\\\"template_id\\\":\\\"CSCarauselE\\\"}\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://www.instagram.com/chennai_singams/",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }, {
+        "title": "Our fans",
+        "description": "Our fans roaring loud",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/920082519307/m5giq4rmTMxoGgnpvN6KYMvq",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 126667,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "SUY9D6L212F0N7IVF6CH.jpg",
+          "dimensions": {
+            "width": 576,
+            "height": 720
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Visit Insta Page",
+            "postback": {
+              "data": "{\"clientId\":\"gLUvaDTsUjBs1Plh\",\"postback\":\"{\\\"action\\\":\\\"url_action\\\",\\\"templateType\\\":\\\"carousel\\\",\\\"postBackData\\\":\\\"Visit Insta Page5\\\",\\\"card_index\\\":4,\\\"action_index\\\":0,\\\"suggested_text\\\":\\\"Visit Insta Page\\\",\\\"msg_id\\\":\\\"gLUvaDTsUjBs1Plhc379022c-d16d-11ef-8bd1-0a58a9feac02\\\",\\\"a2p_msg_date\\\":\\\"2025-01-13T05:19:04.888\\\",\\\"template_id\\\":\\\"CSCarauselE\\\"}\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://www.instagram.com/chennai_singams/",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }]
+    }
+  }
+}

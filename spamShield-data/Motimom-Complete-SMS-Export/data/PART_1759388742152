@@ -1,0 +1,38 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "10% back on Amazon, Myntra, Zomato, Blinkit, District \u0026 more",
+        "description": "Introducing the YES BANK POP-CLUB RuPay Credit Card\n⚡ Unlimited 5% cashback on all POP UPI spends\n⚡ Unlimited 10% POPcoins on every online spend\n⚡ Unlimited vouchers from Zomato, Blinkit, Cleartrip \u0026 more via POPcoins\n✨ Apply now for the POP-CLUB RuPay Card! 💳",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/mg92ly1vHBG2Ji7GkYMlkseJ",
+          "mediaContentType": "image/png",
+          "mediaFileSize": 1226211,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "1758340818356.png",
+          "dimensions": {
+            "width": 1274,
+            "height": 546
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Apply now",
+            "postback": {
+              "data": "{\"orgMsgId\":\"9346e40f-3eea-4dbb-8c2a-8194c55b1106\",\"orgMsgSendTime\":\"2025-10-02T07:05:20.312238Z\",\"campaignId\":\"68de1eba979ecc6bf527fdbd\",\"postback\":\"SA1L1C1\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://jio.getpopcard.co/?utm_source\u003dJIO_ADS\u0026utm_campaign\u003dAUGC1\u0026utm_medium\u003dJIO_RCS",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "Curated Deals, 30% Off ✨🛒",
+        "description": "One code. Big savings! Use 𝐒𝐀𝐕𝐄𝟑𝟎𝐍𝐎𝐖 \u0026 unlock extra 30% Off—shop smart, shop stylish, save big! ✨ Don’t wait—offer ending soon! 🔥",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/mj1cpzogHoW5sQuaYMh4G0ya",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 50520,
+          "height": "TALL_HEIGHT",
+          "contentDescription": "176537272995.jpeg",
+          "dimensions": {
+            "width": 960,
+            "height": 720
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "SHOP NOW",
+            "postback": {
+              "data": "{\"orgMsgId\":\"RCS0152239_1146675997\",\"orgMsgSendTime\":\"2025-12-11T11:46:37.417513Z\",\"campaignId\":\"\",\"postback\":\"RCS0152239_BTN1\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://www.jiomart.com/all-topdeals?section_id\u003d29690?section_id\u003d29691?utm_source\u003drra\u0026utm_medium\u003drcs\u0026utm_campaign\u003dn1pg_crm_bau_coupon_gen_11Dec25_540_save30now",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

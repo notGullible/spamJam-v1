@@ -1,0 +1,38 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "Amazing is here and it is calling you! 🥳",
+        "description": "Upgrade to the all-new iPhone 16 now with TRiBE and get ₹5,000 instant cashback on credit cards of banks like ICICI, Kotak, SBI and easy EMI starting ₹3,329/m* + Exchange bonus of up to ₹12,000!*\n\nWith iPhone 16 enjoy:\n• Controlling the camera with ease\n• The all-new powerful A18 Chip\n• A big boost in the battery!\n\nThat is not all,\nFlat 15% off on select Apple Accessories and 5% off on AppleCare+ and Protect+ with AppleCare services! 😮\n\nVisit your nearest TRiBE store today to get iPhone16 with awesome offers! 💸",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/334852147892/m1gel30uBJHyGkdIDPf48Ss6",
+          "mediaContentType": "image/png",
+          "mediaFileSize": 709226,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "0c559e594f394fd882600992fc8a3638.png",
+          "dimensions": {
+            "width": 1440,
+            "height": 720
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Find a store near me",
+            "postback": {
+              "data": "Find a store near me||remtribe_20sep24_new::2172683910716580096#3#2#0#0#410103340924195115667742#1727187676348"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "http://1kx.in/wFEXN2QpsCs",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

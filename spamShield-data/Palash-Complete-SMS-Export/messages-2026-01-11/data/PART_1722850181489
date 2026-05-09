@@ -1,0 +1,178 @@
+{
+  "message": {
+    "generalPurposeCardCarousel": {
+      "layout": {
+        "cardWidth": "MEDIUM_WIDTH"
+      },
+      "content": [{
+        "title": "JioGames X GameSnacks",
+        "description": "🎮 Enjoy the new games collection! #MiniGamesMegaFun",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/lzb0q3xl4pG7ap1nzHJQalI0",
+          "mediaContentType": "image/png",
+          "mediaFileSize": 175781,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "1.png",
+          "dimensions": {
+            "width": 676,
+            "height": 507
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Play Now",
+            "postback": {
+              "data": "SA1L1C1"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://jiogames.page.link/k8LL",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }, {
+        "title": "Daily Sudoku",
+        "description": "💡 Think You Can Solve It? Join Daily Sudoku Fun!",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/lzb0q3xnbcSf3j1VplYutT52",
+          "mediaContentType": "image/png",
+          "mediaFileSize": 77561,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "2.png",
+          "dimensions": {
+            "width": 676,
+            "height": 507
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Play Now",
+            "postback": {
+              "data": "SA2L1C2"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://jiogames.page.link/ySdp",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }, {
+        "title": "Om Nom Run",
+        "description": "🔥 Run, Jump, and Slide! Dodge obstacles on the run and have fun.",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/lzb0q3xkqQaOqafsdvfCtZoI",
+          "mediaContentType": "image/png",
+          "mediaFileSize": 107744,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "3.png",
+          "dimensions": {
+            "width": 676,
+            "height": 507
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Play Now",
+            "postback": {
+              "data": "SA3L1C3"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://jiogames.page.link/MNyM",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }, {
+        "title": "Bolly Beat",
+        "description": "♫ Let the beats bounce on the magic of music!",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/lzb0q3xnalAR4jUCfRQUBLX8",
+          "mediaContentType": "image/png",
+          "mediaFileSize": 105133,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "4.png",
+          "dimensions": {
+            "width": 676,
+            "height": 507
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Play Now",
+            "postback": {
+              "data": "SA4L1C4"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://jiogames.page.link/KJEp",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }, {
+        "title": "Traffic Tom",
+        "description": "⚡ Find space and ace the traffic like it\u0027s a race!",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/lzb0q3xpPsYM4CwjWph3sc60",
+          "mediaContentType": "image/png",
+          "mediaFileSize": 95528,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "5.png",
+          "dimensions": {
+            "width": 676,
+            "height": 507
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Play Now",
+            "postback": {
+              "data": "SA5L1C5"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://jiogames.page.link/Ga7i",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }, {
+        "title": "Panda Pizza Parlor",
+        "description": "🍕 Freshly served pizza and entertainment for you!",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/lzb0q3xqF8g6vV7ctWuDTyX7",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 52903,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "Esports.jpg",
+          "dimensions": {
+            "width": 676,
+            "height": 507
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Play Now",
+            "postback": {
+              "data": "SA6L1C6"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://jiogames.page.link/Zs3e",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }]
+    }
+  }
+}

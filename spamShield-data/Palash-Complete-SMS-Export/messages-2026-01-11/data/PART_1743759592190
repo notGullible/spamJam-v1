@@ -1,0 +1,38 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "Going away: Opportunity to watch a match with Film Stars 🌟",
+        "description": "Top 5 ranks today get to watch live match screening with Ranbir Kapoor and Kriti Sanon 🔥\n\nLSG vs. MI\nPrize Pool \u003d ₹70 Crore+\n\nand here is something more:\nRank 1 gets ₹3 Crore 🤑\nRank 2 - 101 \u003d Lakhpatis\n\nJoin before 7:30 PM today 🕢",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/334852147892/m92k11uvU0vb2KVyeKuDs8QW",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 158169,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "54ed35c650394c69ae14407e8a657499.jpg",
+          "dimensions": {
+            "width": 1440,
+            "height": 720
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "PLAY NOW",
+            "postback": {
+              "data": "PLAY NOW||040425_retb_eng::2217436954171415675#3#2#0#0#410174950404143913495738#1743759590981#2617437595901348532"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "http://1kx.in/wBvnVmQvJaP",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

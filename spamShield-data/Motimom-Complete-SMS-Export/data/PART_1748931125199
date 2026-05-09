@@ -1,0 +1,38 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "Get Reward worth ₹529 – Play \u0026 Win Now!",
+        "description": "🎲 Play Ludo for ₹1 \u0026 win up to ₹1 Lakh!\n\n💸 Instant Withdrawals – No wait, get your cash!\n\n🏆 100+ Games | 12 Languages | 200M+ Users\n\n👉 Start Playing \u0026 Winning Today!",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/mb8ya21pTbGAPOy4g8v8tbiE",
+          "mediaContentType": "image/png",
+          "mediaFileSize": 624313,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "Winzo_02Apr25.png",
+          "dimensions": {
+            "width": 1274,
+            "height": 576
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Download Now",
+            "postback": {
+              "data": "{\"orgMsgId\":\"82290e09-56f9-4d89-95c2-33d4a8ffc525\",\"orgMsgSendTime\":\"2025-06-03T06:07:40.576593Z\",\"campaignId\":\"683e860edf39d03283dc2968\",\"postback\":\"SA1L1C1\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://winzo.onelink.me/Iytn?pid\u003djioads_int\u0026af_siteid\u003d%7Bpublisher_id%7D\u0026c\u003dRCS\u0026af_sub_siteid\u003d%7Bsource%7D\u0026af_click_lookback\u003d7d\u0026clickid\u003d%7Bclick_id%7D",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

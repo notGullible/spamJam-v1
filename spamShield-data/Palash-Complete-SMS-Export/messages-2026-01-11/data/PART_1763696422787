@@ -1,0 +1,38 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "Open an EASY ACCESS Digital Saving Account",
+        "description": "and get ₹500 shopping voucher \u0026 exciting cashback offers.",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/mhwwylvsZsvqu8LNhTudraH8",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 84437,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "1745820138354.jpeg",
+          "dimensions": {
+            "width": 1274,
+            "height": 546
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Open Now",
+            "postback": {
+              "data": "{\"orgMsgId\":\"89621oz4rQce@1496@0\",\"orgMsgSendTime\":\"2025-11-21T03:38:09.763361Z\",\"campaignId\":\"1496\",\"postback\":\"SA1L1C1\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://jfxv.akamaized.net/JBMCampaigns/userAgent/urlrd5.html?m\u003dueYsvnmkMULQVDucrW97Sgew0r7awl7kZ/aNfG7sxC+QN1IL3i/vVt0\u003d\u0026rv\u003daHR0cHM6Ly9sZWFwLmF4aXMuYmFuay5pbi92ZXJpZmljYXRpb24/cXVlcnk9NWVlMzY1NDdjMGNlMGRkNmMwYTI4MTJkJnV0bV9zb3VyY2U9amlvJnV0bV9tZWRpdW09Y3BjJnV0bV9jYW1wYWlnbj1kYmdfZHNhX2ppb18xNG9jdDI0JnV0bV9jb250ZW50PWRzYV9jYWRpZ19jb2hvcnQmdXRtX3Rlcm09ZWFzeWFjY2VzczE\u003d\u0026lak\u003doiruhndkjdhteosjysj",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

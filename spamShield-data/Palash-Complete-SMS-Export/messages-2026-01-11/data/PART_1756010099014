@@ -1,0 +1,38 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "Earn up to 7% p.a. on Savings",
+        "description": "Open your savings account in 5 mins and enjoy monthly interest payout.",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/mep6wki1dJ1rZYn0MLKKFcH5",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 83235,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "1754631971607.jpeg",
+          "dimensions": {
+            "width": 1274,
+            "height": 546
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Open Savings Account",
+            "postback": {
+              "data": "{\"orgMsgId\":\"df03f9be-d6fd-4efa-8bae-caad04ed0cfa\",\"orgMsgSendTime\":\"2025-08-24T04:34:55.982997Z\",\"campaignId\":\"68aa0386ec220d7409d85517\",\"postback\":\"SA1L1C1\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://digital.idfcfirstbank.com/apply/savings?utm_source\u003djio\u0026utm_medium\u003dpublisher\u0026utm_campaign\u003djio_Ads_aug25",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "Enjoy special deals on your 1st purchase with Myntra",
+        "description": "Shop on Myntra \u0026 unlock more perks!\n\n⚡Get 40% Off, Save Up To ₹300\n⚡Free Shipping On All Orders\n⚡Zero Platform Fee On 1st Order\n⚡Easy Exchange \u0026 Returns\n⚡Trendy Styles At Amazing Prices",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/m7lvnxmpJ75NpbPb7PHYXBt6",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 89085,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "richcard-myntra.jpg",
+          "dimensions": {
+            "width": 1274,
+            "height": 546
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Shop now",
+            "postback": {
+              "data": "{\"orgMsgId\":\"861b3cbf-ae4c-42d9-8b57-2f64bbd4b865\",\"orgMsgSendTime\":\"2025-03-03T07:36:46.778186Z\",\"campaignId\":\"67c55a9a0204cf059a10867b\",\"postback\":\"SA1L1C1\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://myntra.onelink.me/gzqm/7x9nrji5",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

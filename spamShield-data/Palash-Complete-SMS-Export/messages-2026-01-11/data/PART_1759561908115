@@ -1,0 +1,199 @@
+{
+  "message": {
+    "generalPurposeCardCarousel": {
+      "layout": {
+        "cardWidth": "MEDIUM_WIDTH"
+      },
+      "content": [{
+        "description": "The Pantaloons Festive Collection curated by Rhea Kapoor is now available at a Pantaloons store near you and/or online.\r\nDon’t miss it! T\u0026C",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/334852147892/mgbxpblpPporpF643XSwEv9B",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 166887,
+          "height": "SHORT_HEIGHT",
+          "contentDescription": "db1c99568fd24a5b9e56cea526247654.jpeg",
+          "dimensions": {
+            "width": 1800,
+            "height": 720
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Shop Now",
+            "postback": {
+              "data": "Shop Now||Message5_041025::2217595373531519392#4#2#0#0#30625ba5-2970-475c-9b20-75bb17e130a3#1759561907748#2617595619071297477"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "http://bit.ly/3Kz5HVA",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }, {
+        "description": "Every festive look begins with a spark✨",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/334852147892/mgbxpblpMCMlkiaCiNncy8qz",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 133859,
+          "height": "SHORT_HEIGHT",
+          "contentDescription": "2425265a26264a95a80a791ba1814e07.jpeg",
+          "dimensions": {
+            "width": 1800,
+            "height": 720
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Shop Now",
+            "postback": {
+              "data": "Shop Now||Message5_041025::2217595373531519392#4#2#1#0#30625ba5-2970-475c-9b20-75bb17e130a3#1759561907748#2617595619071297477"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "http://bit.ly/3Kz5HVA",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }, {
+        "description": "Looks that feel new, yet timeless",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/334852147892/mgbxpbltmNTN0HMgxIluUO8y",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 154020,
+          "height": "SHORT_HEIGHT",
+          "contentDescription": "577bcb1ec14f47368a9a5db73d28ba05.jpeg",
+          "dimensions": {
+            "width": 1800,
+            "height": 720
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Shop Now",
+            "postback": {
+              "data": "Shop Now||Message5_041025::2217595373531519392#4#2#2#0#30625ba5-2970-475c-9b20-75bb17e130a3#1759561907748#2617595619071297477"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "http://bit.ly/3Kz5HVA",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }, {
+        "description": "Step into the festive spotlight",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/334852147892/mgbxpblsm3C0o2YpldqAUieP",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 124604,
+          "height": "SHORT_HEIGHT",
+          "contentDescription": "02f029acc864467b8892a5b103e15fcf.jpeg",
+          "dimensions": {
+            "width": 1800,
+            "height": 720
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Shop Now",
+            "postback": {
+              "data": "Shop Now||Message5_041025::2217595373531519392#4#2#3#0#30625ba5-2970-475c-9b20-75bb17e130a3#1759561907748#2617595619071297477"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "http://bit.ly/3Kz5HVA",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }, {
+        "description": "Every festive look begins with a spark✨",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/334852147892/mgbxpblp3dTATuuruOxRSosx",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 154699,
+          "height": "SHORT_HEIGHT",
+          "contentDescription": "7c9fbdec1329425b88434c848ca6ff33.jpeg",
+          "dimensions": {
+            "width": 1800,
+            "height": 720
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Shop Now",
+            "postback": {
+              "data": "Shop Now||Message5_041025::2217595373531519392#4#2#4#0#30625ba5-2970-475c-9b20-75bb17e130a3#1759561907748#2617595619071297477"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "http://bit.ly/3Kz5HVA",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }, {
+        "description": "Looks that feel new, yet timeless",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/334852147892/mgbxpblpcXMizZ21UpgknnFe",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 128871,
+          "height": "SHORT_HEIGHT",
+          "contentDescription": "281e41875ff744f58db7c932a71e3169.jpeg",
+          "dimensions": {
+            "width": 1800,
+            "height": 720
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Shop Now",
+            "postback": {
+              "data": "Shop Now||Message5_041025::2217595373531519392#4#2#5#0#30625ba5-2970-475c-9b20-75bb17e130a3#1759561907748#2617595619071297477"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "http://bit.ly/3Kz5HVA",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }, {
+        "description": "Step into the festive spotlight",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/334852147892/mgbxpblx2IsDu2MQowG2MLCj",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 164334,
+          "height": "SHORT_HEIGHT",
+          "contentDescription": "b75949604f2643f7ab3b3946a3b66219.jpeg",
+          "dimensions": {
+            "width": 1800,
+            "height": 720
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Shop Now",
+            "postback": {
+              "data": "Shop Now||Message5_041025::2217595373531519392#4#2#6#0#30625ba5-2970-475c-9b20-75bb17e130a3#1759561907748#2617595619071297477"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "http://bit.ly/3Kz5HVA",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }]
+    }
+  }
+}

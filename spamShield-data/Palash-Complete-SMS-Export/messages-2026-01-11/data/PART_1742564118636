@@ -1,0 +1,38 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "Rohit Sharma\u0027s Lamborghini is almost gone now..🏎️",
+        "description": "..because the contest is filling fast 🔥",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/334852147892/m8ioorpv0T6jfZtaHbPz6Mzu",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 143416,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "301e5419331a4d18ab9632efca187254.jpeg",
+          "dimensions": {
+            "width": 1440,
+            "height": 720
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "PLAY NOW",
+            "postback": {
+              "data": "PLAY NOW||210325_rcsret_eng::2217425535241286109#3#2#0#0#410135050321181440882993#1742564119003#2617425641191679538"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "http://1kx.in/SRKyq6UyXl0",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

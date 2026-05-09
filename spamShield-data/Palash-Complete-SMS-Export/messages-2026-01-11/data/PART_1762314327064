@@ -1,0 +1,38 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "🥦 Freshness you can’t miss!",
+        "description": "Fruits \u0026 veggies only at ₹9 😲\nGet them fresh, fast \u0026 at the lowest prices — with FREE delivery!*",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/334852147892/mhk2bhqdEMXupdqoD7aXQlUz",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 98923,
+          "height": "SHORT_HEIGHT",
+          "contentDescription": "e2dfd13268bb487798a0135e25a44a38.jpg",
+          "dimensions": {
+            "width": 1440,
+            "height": 480
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "🛒 Shop Now",
+            "postback": {
+              "data": "🛒 Shop Now||fnv_rs9::2217621961641519751#3#2#0#0#410156151105091436185601#1762314326478#2617623143261311759"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://zepto-prod.onelink.me/tC90/w26ta2hv",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

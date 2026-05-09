@@ -1,0 +1,38 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "Did your utensil just quit on you?😂",
+        "description": "Your kitchen tools are tired of your “adjust karlo” energy. 💀🍽️\n\nCookers, pans \u0026 tools from ₹119 🤯\n\nHOME20 → extra 20% Off* above ₹149 ✨\n\nTap now before your cookware files a complaint. 📢🍳🔥",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/mj2u9bkjt6iBvDFt7Fpqrdc8",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 103774,
+          "height": "TALL_HEIGHT",
+          "contentDescription": "1765536787545.jpeg",
+          "dimensions": {
+            "width": 960,
+            "height": 720
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Shop Now!",
+            "postback": {
+              "data": "{\"orgMsgId\":\"RCS0152445_1203972990\",\"orgMsgSendTime\":\"2025-12-14T06:36:17.177156Z\",\"campaignId\":\"\",\"postback\":\"RCS0152445_BTN1\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://www.jiomart.com/sections/kitchen-and-dining-gm-scroll?utm_source\u003drra\u0026utm_medium\u003drcs\u0026utm_campaign\u003dn1pg_crm_bau_gme_kit_14dec25_711",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

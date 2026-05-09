@@ -1,0 +1,39 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL",
+        "imageAlignment": "LEFT"
+      },
+      "content": {
+        "title": "Sell Your Car From Your Doorstep",
+        "description": "- Free Car Inspection From Home\r\n- Great Price\r\n- Hassle-Free Documentation\r\n- Instant Payment",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/920082519307/lyjo5cro6ZwraMwAa8B2CHYv",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 178011,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "5275_1786f0200185c18a93c8ccc4fba8c93a.jpg",
+          "dimensions": {
+            "width": 1440,
+            "height": 720
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Book An Appointment!",
+            "postback": {
+              "data": "{\"clientId\":\"sa8V57soWXDZKStb\",\"postback\":\"{\\\"action\\\":\\\"url_action\\\",\\\"templateType\\\":\\\"rich_card\\\",\\\"postBackData\\\":\\\"Custom\\\",\\\"action_index\\\":0,\\\"suggested_text\\\":\\\"Book An Appointment!\\\",\\\"msg_id\\\":\\\"sa8V57soWXDZKStbvV30KUZ9LU_392861_89380_4763590\\\",\\\"a2p_msg_date\\\":\\\"2024-07-23T04:54:10.517\\\",\\\"template_id\\\":\\\"Linkcars24\\\"}\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://vl.gl/s/vV30KUZ9LU",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

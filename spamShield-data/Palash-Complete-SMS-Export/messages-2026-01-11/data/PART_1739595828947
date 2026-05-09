@@ -1,0 +1,45 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL",
+        "imageAlignment": "LEFT"
+      },
+      "content": {
+        "description": "Exclusive Cashback Offer!!\r\n\r\nAs a Greencard member, you have unlocked a special offer: Get a Rs 300 cashback on shopping from Pantaloons for Rs 2500 or more in a single bill\r\n\r\nLtd period offer so make the most of it!!\r\n\r\nTC. Cashback credit as reward points on 10 Apr\u002725 to your Greencard a/c",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/920082519307/m74n6wtxXs1jyymr8MgVWiLj",
+          "mediaContentType": "image/png",
+          "mediaFileSize": 685970,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "mediaFiles_1739529512_RCS_FEBRUARY.png",
+          "dimensions": {
+            "width": 1440,
+            "height": 720
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Shop Online",
+            "postback": {
+              "data": "{\"clientId\":\"LMFoHqeePofdePR4\",\"postback\":\"{\\\"action\\\":\\\"url_action\\\",\\\"templateType\\\":\\\"rich_card\\\",\\\"postBackData\\\":\\\"Shop Online\\\",\\\"action_index\\\":0,\\\"suggested_text\\\":\\\"Shop Online\\\",\\\"msg_id\\\":\\\"aba2eff6-b35c-4d1c-b845-55ce94a8f680\\\",\\\"a2p_msg_date\\\":\\\"2025-02-15T05:03:47.806\\\",\\\"template_id\\\":\\\"seg2\\\"}\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://bit.ly/3CRSAeC",
+                "application": "browser"
+              }
+            }
+          }
+        }, {
+          "reply": {
+            "displayText": "STOP",
+            "postback": {
+              "data": "{\"clientId\":\"LMFoHqeePofdePR4\",\"postback\":\"{\\\"action\\\":\\\"reply\\\",\\\"templateType\\\":\\\"rich_card\\\",\\\"postBackData\\\":\\\"STOP\\\",\\\"action_index\\\":1,\\\"suggested_text\\\":\\\"STOP\\\",\\\"msg_id\\\":\\\"aba2eff6-b35c-4d1c-b845-55ce94a8f680\\\",\\\"a2p_msg_date\\\":\\\"2025-02-15T05:03:47.806\\\",\\\"template_id\\\":\\\"seg2\\\"}\"}"
+            }
+          }
+        }]
+      }
+    }
+  }
+}

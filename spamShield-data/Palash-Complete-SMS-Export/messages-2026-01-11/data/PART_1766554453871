@@ -1,0 +1,38 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "Your Lifetime Free LIT Credit Card Awaits!😍",
+        "description": "🎁 Up to 10X Reward Points* on Online \u0026 Offline spends\n🛫 Domestic Airport Lounge Access*\n⛽ 1% Fuel Surcharge Waiver\n🎁 5% Additional Cashback* on Grocery \u0026 Apparel\n🥳 ₹200 Amazon Pay voucher in ₹ 50*",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/mjh26bmzzzzEfkjB200Nxzat",
+          "mediaContentType": "image/gif",
+          "mediaFileSize": 818135,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "1766402032284.gif",
+          "dimensions": {
+            "width": 1200,
+            "height": 628
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Apply Now",
+            "postback": {
+              "data": "{\"orgMsgId\":\"44160J81Ike1@2883@0\",\"orgMsgSendTime\":\"2025-12-24T05:34:13.570325Z\",\"campaignId\":\"2883\",\"postback\":\"SA1L1C1\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://jfxv.akamaized.net/JBMCampaigns/userAgent/urlrd5.html?m\u003d1GMxBQtq9sgBe3spMT8zO/KcDrxmUfNX1TLLEohJrpSWcz2xFEFaNrY\u003d\u0026rv\u003daHR0cHM6Ly9iaXQubHkvM1k1aWFVQQ\u003d\u003d\u0026lak\u003doiruhndkjdhteosjysj",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

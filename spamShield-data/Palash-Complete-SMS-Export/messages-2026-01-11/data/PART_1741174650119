@@ -1,0 +1,122 @@
+{
+  "message": {
+    "generalPurposeCardCarousel": {
+      "layout": {
+        "cardWidth": "MEDIUM_WIDTH"
+      },
+      "content": [{
+        "title": "JioGames Cricket League ⭐",
+        "description": "Let the Cricket fever take over🏏💚",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/m7t0rwjtpusen3yIBeusPCeW",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 81083,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "RCS_001.jpg",
+          "dimensions": {
+            "width": 678,
+            "height": 507
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Play Now",
+            "postback": {
+              "data": "{\"orgMsgId\":\"b7a0980e-e6e7-4dfa-849c-b13bfcc24469\",\"orgMsgSendTime\":\"2025-03-05T11:37:26.444077Z\",\"campaignId\":\"67c8168df2b67342ee8f32b0\",\"postback\":\"SA1L1C1\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://jiogames.page.link/4LAt",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }, {
+        "title": "Quick-play games ⚡",
+        "description": "Instant play games for Cricket lovers 🔥",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/m7t0rwjiJqRbESZ8dplOh0RI",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 88894,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "RCS_002 .jpg",
+          "dimensions": {
+            "width": 678,
+            "height": 507
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Quick Plays",
+            "postback": {
+              "data": "{\"orgMsgId\":\"b7a0980e-e6e7-4dfa-849c-b13bfcc24469\",\"orgMsgSendTime\":\"2025-03-05T11:37:26.444116Z\",\"campaignId\":\"67c8168df2b67342ee8f32b0\",\"postback\":\"SA2L1C2\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://jiogames.page.link/GWpi",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }, {
+        "title": "Conquer rewards🎁",
+        "description": "Top leaderboards to win cool prizes😉",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/m7t0rwjtOr0IjskuXBxvYoWi",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 90371,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "RCS_003.jpg",
+          "dimensions": {
+            "width": 678,
+            "height": 507
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Play to Win",
+            "postback": {
+              "data": "{\"orgMsgId\":\"b7a0980e-e6e7-4dfa-849c-b13bfcc24469\",\"orgMsgSendTime\":\"2025-03-05T11:37:26.444138Z\",\"campaignId\":\"67c8168df2b67342ee8f32b0\",\"postback\":\"SA3L1C3\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://jiogames.page.link/mkLH",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }, {
+        "title": "Play with Passion 👌",
+        "description": "Show your Fantasy 🏏 expertise",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/m7t0rwjh8KsBPHPUf0GQcaCm",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 83521,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "RCS_004.jpg",
+          "dimensions": {
+            "width": 678,
+            "height": 507
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Join Contest",
+            "postback": {
+              "data": "{\"orgMsgId\":\"b7a0980e-e6e7-4dfa-849c-b13bfcc24469\",\"orgMsgSendTime\":\"2025-03-05T11:37:26.444153Z\",\"campaignId\":\"67c8168df2b67342ee8f32b0\",\"postback\":\"SA4L1C4\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://jiogames.page.link/bn9g",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }]
+    }
+  }
+}

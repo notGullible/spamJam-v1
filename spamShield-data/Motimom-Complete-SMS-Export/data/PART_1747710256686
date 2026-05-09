@@ -1,0 +1,39 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL",
+        "imageAlignment": "LEFT"
+      },
+      "content": {
+        "title": "रम्मी खेलें और ₹5 लाख तक जीतें!",
+        "description": "→ ₹550 कैश बोनस का इस्तेमाल करके रम्मी खेलना शुरू करें।\r\n\r\n→ नीचे दिए गए लिंक से रजिस्टर करें और ₹550 अपने वॉलेट में पाएं\r\n\r\nTo opt-out reply STOP",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/920082519307/mauvzbsu98ODDa3dpKyBA4yc",
+          "mediaContentType": "image/png",
+          "mediaFileSize": 778987,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "9266_7f30e95881883378f32afe3739b64888.png",
+          "dimensions": {
+            "width": 1440,
+            "height": 720
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Get ₹550",
+            "postback": {
+              "data": "{\"clientId\":\"j3wXrKRtdblpXJ9MgH\",\"postback\":\"{\\\"action\\\":\\\"url_action\\\",\\\"templateType\\\":\\\"rich_card\\\",\\\"postBackData\\\":\\\"Custom\\\",\\\"action_index\\\":0,\\\"suggested_text\\\":\\\"Get ₹550\\\",\\\"msg_id\\\":\\\"j3wXrKRtdblpXJ9MgHGx40R0g2Ng_469699_44333_7773420\\\",\\\"a2p_msg_date\\\":\\\"2025-05-20T02:41:18.880\\\",\\\"template_id\\\":\\\"WR_HIN_M19_5L\\\"}\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://vl.gl/s/Gx40R0g2Ng",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

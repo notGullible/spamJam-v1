@@ -1,0 +1,94 @@
+{
+  "message": {
+    "generalPurposeCardCarousel": {
+      "layout": {
+        "cardWidth": "MEDIUM_WIDTH"
+      },
+      "content": [{
+        "title": "Toys at Just ₹149 🧸💥",
+        "description": "Big fun for little prices—entire collection at ₹149 | Soft Toys, Puzzles \u0026 Much More!",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/mjqlgqshLlgpGmqcTFiqIly5",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 68324,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "1766945783151.jpeg",
+          "dimensions": {
+            "width": 676,
+            "height": 507
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Shop Now!",
+            "postback": {
+              "data": "{\"orgMsgId\":\"RCS0154089_1365374319\",\"orgMsgSendTime\":\"2025-12-29T07:44:08.150947Z\",\"campaignId\":\"\",\"postback\":\"RCS0154089_BTN1\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://www.jiomart.com/c/bestdeals/toys-store-1p-clerance-store/36660?utm_source\u003drra\u0026utm_medium\u003drcs\u0026utm_campaign\u003dn1pg_crm_bau_gme_stl_29dec25_668",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }, {
+        "title": "Year-End Toy Bestsellers 🎁🔥",
+        "description": "Top-selling toys kids love—limited-time year-end deals | 20% Off on orders above Rs. 149, Use Code: HOME20",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/mjqlgqsjKyV92y4Ww8ZetNtb",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 76222,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "1766945785122.jpeg",
+          "dimensions": {
+            "width": 676,
+            "height": 507
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Shop Now!",
+            "postback": {
+              "data": "{\"orgMsgId\":\"RCS0154089_1365374319\",\"orgMsgSendTime\":\"2025-12-29T07:44:08.150954Z\",\"campaignId\":\"\",\"postback\":\"RCS0154089_BTN1\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://www.jiomart.com/c/bestdeals/toys-newcoupon3p/44749?utm_source\u003drra\u0026utm_medium\u003drcs\u0026utm_campaign\u003dn1pg_crm_bau_gme_stl_29dec25_669",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }, {
+        "title": "Hamleys Toy Bestsellers ⭐🎠",
+        "description": "Shop Hamleys’ most-loved toys—perfect year-end picks  | 20% Off on orders above Rs. 149, Use Code: HOME20",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/mjqlgqsjaIHigCjclQMOZQI1",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 73113,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "1766945787644.jpeg",
+          "dimensions": {
+            "width": 676,
+            "height": 507
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Shop Now!",
+            "postback": {
+              "data": "{\"orgMsgId\":\"RCS0154089_1365374319\",\"orgMsgSendTime\":\"2025-12-29T07:44:08.150959Z\",\"campaignId\":\"\",\"postback\":\"RCS0154089_BTN1\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://www.jiomart.com/c/bestdeals/hamleys-store-hpmc-best-of-hamleys/35003?utm_source\u003drra\u0026utm_medium\u003drcs\u0026utm_campaign\u003dn1pg_crm_bau_gme_stl_29dec25_670",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }]
+    }
+  }
+}

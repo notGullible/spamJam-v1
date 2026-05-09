@@ -1,0 +1,38 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "Still thinking? Get your Lifetime FREE Credit Card now!",
+        "description": "•\t✅ No CIBIL score needed\n•\t🎁 ₹250 Amazon Pay Gift Card\n•\t🍿 OTTplay subscription at ₹1\n\nOpen your Kotak811 A/c now and apply for the Credit Card",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/mk6k7fq0xPYbJXp0WCseFDVN",
+          "mediaContentType": "image/png",
+          "mediaFileSize": 484991,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "1758272749217.png",
+          "dimensions": {
+            "width": 1274,
+            "height": 546
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Open Account",
+            "postback": {
+              "data": "{\"orgMsgId\":\"18380n6Y6Dce@3526@0\",\"orgMsgSendTime\":\"2026-01-09T07:35:19.332687Z\",\"campaignId\":\"3526\",\"postback\":\"SA1L1C1\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://jfxv.akamaized.net/JBMCampaigns/userAgent/urlrd5.html?m\u003d0+PJPS/WsO+29yqgkgI4LBHs3DRaX0DhCj6R0ReqBy9OXYkywAJHXdM\u003d\u0026rv\u003daHR0cHM6Ly90aW55dXJsLmNvbS9rOHhuNHp3cA\u003d\u003d\u0026lak\u003doiruhndkjdhteosjysj",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

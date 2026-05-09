@@ -1,0 +1,45 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "Ajio All Stars Sale is waiting for YOU!",
+        "description": "Fashion\u0027s biggest sale ever is here. Sign up and get Flat 500 OFF* on your first order.",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/lthdp0w6A0aB6P2gNLOhKcgD",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 72531,
+          "height": "TALL_HEIGHT",
+          "contentDescription": "welcome.jpg",
+          "dimensions": {
+            "width": 676,
+            "height": 507
+          }
+        },
+        "suggestions": [{
+          "reply": {
+            "displayText": "Explore the best deals!",
+            "postback": {
+              "data": "SR1L1C1"
+            }
+          }
+        }, {
+          "action": {
+            "displayText": "Download the APP!",
+            "postback": {
+              "data": "SA1L1C1"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://ajioapps.onelink.me/2ic3/ShopNow",
+                "application": "BROWSER"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

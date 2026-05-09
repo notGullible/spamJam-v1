@@ -1,0 +1,38 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "Only ₹1 to Ride Away a Sports Bike!",
+        "description": "🎲 Play Ludo for just ₹1 \u0026 stand a chance to win a Sports Bike!\n💸 Instant bonus awaits—deposit ₹100, get ₹250!\n✅ Fair gameplay | 💵 Win real cash | 🔄 Easy withdrawals\n👉 Join now and start winning big!",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/mbue1vlc4CoX0ZoHgNUIgUfT",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 148710,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "1749621160916.jpeg",
+          "dimensions": {
+            "width": 1274,
+            "height": 546
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Download \u0026 Play now!",
+            "postback": {
+              "data": "{\"orgMsgId\":\"45783a86-33c2-45c2-bafb-279fc5d523ef\",\"orgMsgSendTime\":\"2025-06-28T06:42:22.985279Z\",\"campaignId\":\"685f88b1517f346910ef1467\",\"postback\":\"SA1L1C1\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://wowzy-game.onelink.me/janA?pid\u003djioads_int\u0026af_click_lookback\u003d7d\u0026clickid\u003d%7Bcid%7D\u0026af_r\u003dhttps://www.wowzy.com/app-af-b-bluetheme-s2-ph-dis.html\u0026utm_source\u003dludo_blink_jiorcs\u0026af_channel\u003dludo_blink_jiorcs\u0026utm_medium\u003drcs_sms\u0026af_adset\u003drcs_sms\u0026utm_term\u003dclick_id_here\u0026af_sub2\u003dclick_id_here\u0026utm_campaign\u003dsportsBike_1\u0026c\u003dsportsBike_1\u0026af_ad\u003dharsh\u0026utm_content\u003dharsh\u0026af_pmod_priority\u003dequal\u0026af_pmod_lookback_window\u003d2d\u0026is_retargeting\u003dtrue\u0026af_reengagement_window\u003d7d",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "0% GST on Life Insurance – Save More Today!",
+        "description": "✅ Get ₹2 Cr Life Cover @ ₹804/month with Tata AIA\n✅ 0% GST\n✅ 10% Digital Discount\n✅ 8.5% Salaried Discount",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/mhluvmqznTAqsOR2dsyfWen6",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 138695,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "1762338478691.jpeg",
+          "dimensions": {
+            "width": 960,
+            "height": 720
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Get Quote",
+            "postback": {
+              "data": "{\"orgMsgId\":\"49382qwkzLce@1445@0\",\"orgMsgSendTime\":\"2025-11-19T09:07:31.042736Z\",\"campaignId\":\"1445\",\"postback\":\"SA1L1C1\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://jfxv.akamaized.net/JBMCampaigns/userAgent/urlrd5.html?m\u003dZZHrgAVvgqpyQ/se/2CPDmsYWxn4AzNtEBNqEh+JjuywPv2Z7VJ+17o\u003d\u0026rv\u003daHR0cHM6Ly93d3cudGF0YWFpYS5jb20vY2FtcGFpZ24vVEFUQS1BSUEtTGlmZS1JbnN1cmFuY2UtSE5JLVRlcm0tUGxhbi1DYWxjdWxhdG9yLVNhbXBvb3JuLVJha3NoYS1Qcm9taXNlLmh0bWw/dXRtX2NvZGU9TkxBQ1JGQkhOSUxBTFNSUzI1JmNhbWNvZGU9MTcwNSZjaWQ9cmNzOnBhaWQtcmNzOmlwX2JvZnVfcmNzX2NhbXBhaWduX2JvX25vdjI1OmJvZnVfc3JwX3Jjc19ub3YyNV9ibzpzcnBfemVyb19wZXJjZW50X3N0YXRpYzoxNzA1JnV0bV9zb3VyY2U9cmNzJnV0bV9tZWRpdW09cGFpZC1yY3MmdXRtX2NhbXBhaWduPWlwX2JvZnVfcmNzX2NhbXBhaWduX2JvX25vdjI1JnV0bV9hZGdyb3VwPWJvZnVfc3JwX3Jjc19ub3YyNV9ibyZ1dG1fY29udGVudD1zcnBfemVyb19wZXJjZW50X3N0YXRpYyZjY2Zsb3c9Qk8\u003d\u0026lak\u003doiruhndkjdhteosjysj",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

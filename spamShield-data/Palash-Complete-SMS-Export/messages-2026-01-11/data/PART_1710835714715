@@ -1,0 +1,39 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL",
+        "imageAlignment": "LEFT"
+      },
+      "content": {
+        "title": "🙌 The Unmissable Sale - DREAM SALE - is HERE! 🙌",
+        "description": "11 Crorepatis💰💰 Every Match... for the First 5️⃣ Matches...\nRank 1-11 win 1 Crore EACH!\n50% off on Mega Contest 🤑🤑\n111 iPhones 📱 + 11 VIP match tickets 🏟️ + much more\n\nContests are filling fast ⏳\nUse your discount and join the MEGA Contest now!",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/920082519307/ltxxn16e3PumgKpyO72qb8b5",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 185183,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "KC3R1ZJ6PJ90SYV5S5DT.jpeg",
+          "dimensions": {
+            "width": 1440,
+            "height": 720
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "PLAY NOW",
+            "postback": {
+              "data": "{\"clientId\":\"pYb9zkFAtrCYyIp1\",\"postback\":\"{\\\"action\\\":\\\"url_action\\\",\\\"templateType\\\":\\\"rich_card\\\",\\\"postBackData\\\":\\\"#tc:dreamsale_19Mar_1\\\",\\\"action_index\\\":0,\\\"suggested_text\\\":\\\"PLAY NOW\\\",\\\"msg_id\\\":\\\"pYb9zkFAtrCYyIp13mElWQLWMUD6vzWh83b54d5e-eaf1-4768-bab3-f6f17904d6d2\\\",\\\"a2p_msg_date\\\":\\\"2024-03-19T08:08:33.656\\\",\\\"template_id\\\":\\\"dreamsale_19Mar_1\\\"}\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://www.dream11.com/cricket/leagues/match/4027/81939",
+                "application": "BROWSER"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

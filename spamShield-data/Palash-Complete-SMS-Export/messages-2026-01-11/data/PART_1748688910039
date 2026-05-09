@@ -1,0 +1,38 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "Last Two Matches.. Last Two Opportunities to Win BIG!",
+        "description": "Top Prizes - ₹5 Crore and ₹4 Crore 🔥\n\n🔴 PBKS vs. MI 🔵\nDeadline - 1-June, 7:30 PM\n\nContests are filling fast ⏳",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/334852147892/mbbztjfmPwoprJ40Yded74T9",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 223644,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "f195da7814084f58b2bdbb3798ed3f74.jpg",
+          "dimensions": {
+            "width": 1440,
+            "height": 720
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "JOIN NOW",
+            "postback": {
+              "data": "JOIN NOW||310525_ret_eng::2217486686261625507#3#2#0#0#410106550531161603234862#1748688907913#2617486889071219264"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "http://1kx.in/SRMfSZNEl8S",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

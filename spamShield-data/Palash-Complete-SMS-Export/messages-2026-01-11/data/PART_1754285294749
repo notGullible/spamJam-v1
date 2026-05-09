@@ -1,0 +1,38 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "The only free credit card with unlimited travel benefits – Scapia Federal Credit Card!",
+        "description": "✈️ Unlimited domestic lounge access\n🌍 Zero forex markup on spends abroad\n🚫 0 joining and 0 annual fees\n🍔 Food | 🛍️ Shopping | 💆 Spa up to ₹1000 at domestic airports",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/md47m6pziNUENWoarIJom7A3",
+          "mediaContentType": "image/png",
+          "mediaFileSize": 329830,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "1751526103438.png",
+          "dimensions": {
+            "width": 1274,
+            "height": 546
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Apply Now",
+            "postback": {
+              "data": "{\"orgMsgId\":\"c0b54f3d-4d1f-450b-a18b-05afff1a1303\",\"orgMsgSendTime\":\"2025-08-04T05:28:11.596396Z\",\"campaignId\":\"68903e71ec220d7409d7680a\",\"postback\":\"SA1L1C1\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://apply.scapia.cards/landing_page?utm_source\u003dJio+RCS\u0026utm_campaign\u003dSMS+campaign",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

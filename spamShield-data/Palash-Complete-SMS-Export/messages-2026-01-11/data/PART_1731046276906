@@ -1,0 +1,38 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "Win ₹1 CRORE On My11Circle",
+        "description": "Ends in 24 hours! Offer valid for new users on all T20 Matches.",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/m35orhf4lJPI1wCYXKkmdzcz",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 182041,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "1CR.jpg",
+          "dimensions": {
+            "width": 1274,
+            "height": 546
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Play Now",
+            "postback": {
+              "data": "{\"orgMsgId\":\"39da8d9e-278d-43ab-82b0-ca21a0f02b3b\",\"orgMsgSendTime\":\"2024-11-08T06:11:15.135915Z\",\"campaignId\":\"672cf88e36ec20c81dc1c685\",\"postback\":\"SA1L1C1\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://app.appsflyer.com/com.games24x7.my11circle.fantasycricket?pid\u003djioads_int\u0026af_siteid\u003d{siteidvalue}\u0026af_click_lookback\u003d7d\u0026clickid\u003d{cid}\u0026is_retargeting\u003dtrue\u0026af_reengagement_window\u003d7d\u0026c\u003dopen_brand_ps_android_panindia_newCh\u0026af_pmod_priority\u003dequal\u0026af_pmod_lookback_window\u003d7d\u0026af_channel\u003dm1c_mediabuy_blinkdigital_jioads\u0026utm_source\u003dm1c_mediabuy_blinkdigital_jioads\u0026af_adset\u003d1stprize1cr_INDvsSA_t20i\u0026utm_medium\u003d1stprize1cr_INDvsSA_t20i\u0026utm_campaign\u003dopen_brand_ps_android_panindia_newCh\u0026utm_content\u003dSMS_CPC_Eng\u0026af_ad\u003dSMS_CPC_Eng",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

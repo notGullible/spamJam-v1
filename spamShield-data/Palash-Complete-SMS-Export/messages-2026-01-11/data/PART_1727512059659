@@ -1,0 +1,58 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "Big Beauty Party",
+        "description": "Enjoy up to 60% off on makeup, skincare \u0026 more",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/m1lla2a3f7xOY8fFf3X1aMVX",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 76080,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "Main2.jpg",
+          "dimensions": {
+            "width": 1274,
+            "height": 546
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Shop now on Tira",
+            "postback": {
+              "data": "66f77b2073cdcca2a9bbfbf4$$SA1L1C1"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://tirabeauty.onelink.me/grRk/6qes8e7z",
+                "application": "browser"
+              }
+            }
+          }
+        }, {
+          "action": {
+            "displayText": "Download Cheat Sheet",
+            "postback": {
+              "data": "66f77b2073cdcca2a9bbfbf4$$SA2L1C1"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://cdn.pixelbin.io/v2/billowing-snowflake-434234/original/Banners/Tira_s_Big_Beauty_Party_Cheatsheet.pdf",
+                "application": "browser"
+              }
+            }
+          }
+        }, {
+          "reply": {
+            "displayText": "Explore The Sale",
+            "postback": {
+              "data": "66f77b2073cdcca2a9bbfbf4$$SR1L1C1"
+            }
+          }
+        }]
+      }
+    }
+  }
+}

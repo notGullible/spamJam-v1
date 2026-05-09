@@ -1,0 +1,150 @@
+{
+  "message": {
+    "generalPurposeCardCarousel": {
+      "layout": {
+        "cardWidth": "MEDIUM_WIDTH"
+      },
+      "content": [{
+        "title": "More Chocolates for you",
+        "description": "Get Additional 10% Off on Chocolates on your Quick Order\n\nOnly 1 coupon per order\nValid till 24th Aug 2025",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/memw86vlJIlT8m8YVhADXQTK",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 105567,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "1755778136251.jpeg",
+          "dimensions": {
+            "width": 920,
+            "height": 720
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Shop Now",
+            "postback": {
+              "data": "{\"orgMsgId\":\"RCS0210825_10524448_oracle\",\"orgMsgSendTime\":\"2025-08-22T13:57:38.677822Z\",\"campaignId\":\"\",\"postback\":\"RCS0210825_BTN1\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://www.jiomart.com/",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }, {
+        "title": "Clean more Save More",
+        "description": "Get Additional 10% Off on Household Care on your Quick Order\n\nOnly 1 coupon per order\nValid till 24th Aug 2025",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/memw86rfvxSR9WuPEkRV47YG",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 92471,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "1755778138193.jpeg",
+          "dimensions": {
+            "width": 920,
+            "height": 720
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Show Now",
+            "postback": {
+              "data": "{\"orgMsgId\":\"RCS0210825_10524448_oracle\",\"orgMsgSendTime\":\"2025-08-22T13:57:38.67784Z\",\"campaignId\":\"\",\"postback\":\"RCS0210825_BTN1\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://www.jiomart.com/",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }, {
+        "title": "Now Cook More",
+        "description": "Get Additional 10% Off on Cooking Essential on your Quick Order\n\nOnly 1 coupon per order\nValid till 24th Aug 2025",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/memw86vbPnzGq2KVmmurpbzl",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 107083,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "1755778139525.jpeg",
+          "dimensions": {
+            "width": 920,
+            "height": 720
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Shop Now",
+            "postback": {
+              "data": "{\"orgMsgId\":\"RCS0210825_10524448_oracle\",\"orgMsgSendTime\":\"2025-08-22T13:57:38.677852Z\",\"campaignId\":\"\",\"postback\":\"RCS0210825_BTN1\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://www.jiomart.com/",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }, {
+        "title": "More to Breakfast",
+        "description": "Get Additional 10% Off on Breakfast Essential on your Quick Order\n\nOnly 1 coupon per order\nValid till 24th Aug 2025",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/memw86v72xLb8eaJPxajZ17h",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 89697,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "1755778141345.jpeg",
+          "dimensions": {
+            "width": 920,
+            "height": 720
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Shop Now",
+            "postback": {
+              "data": "{\"orgMsgId\":\"RCS0210825_10524448_oracle\",\"orgMsgSendTime\":\"2025-08-22T13:57:38.67786Z\",\"campaignId\":\"\",\"postback\":\"RCS0210825_BTN1\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://www.jiomart.com/",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }, {
+        "title": "More Snacking",
+        "description": "Get Additional 10% Off on Biscuits \u0026 Snacks on your Quick Order\n\nOnly 1 coupon per order\nValid till 24th Aug 2025",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/memw86v7HC1GWvc9xhR0adDA",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 120111,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "1755778142912.jpeg",
+          "dimensions": {
+            "width": 920,
+            "height": 720
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Shop Now",
+            "postback": {
+              "data": "{\"orgMsgId\":\"RCS0210825_10524448_oracle\",\"orgMsgSendTime\":\"2025-08-22T13:57:38.677869Z\",\"campaignId\":\"\",\"postback\":\"RCS0210825_BTN1\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://www.jiomart.com/",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }]
+    }
+  }
+}

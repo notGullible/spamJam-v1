@@ -1,0 +1,38 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "Give ₹15K Monthly, Get ₹3.2 crore",
+        "description": "•\tLaunching India Consumption Opportunities Fund\n•\tAvail NAV at just ₹10 | Offer valid 14th–26th Oct’25\n•\tBacked by proven 21.4% benchmark performance\n•\tTax-efficient, growth-driven, and time-bound\n•\tInvest in India’s fast-growing consumption sectors\n•\tAvailable with Axis Max Life ULIPs\nLimited Period Offer — Invest Smart with Axis Max Life Today!",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/mguyu435vUjy23pNnqVsnbQX",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 148296,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "17606904979.jpeg",
+          "dimensions": {
+            "width": 1274,
+            "height": 546
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Buy Now",
+            "postback": {
+              "data": "{\"orgMsgId\":\"35017XX5jdce@830@0\",\"orgMsgSendTime\":\"2025-10-30T07:03:55.339692Z\",\"campaignId\":\"830\",\"postback\":\"SA1L1C1\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://jfxv.akamaized.net/JBMCampaigns/userAgent/urlrd5.html?m\u003ddXOFqzBwpWcfyxYsBcUd6FnxivFeXczfDpV3QBdQm9CU6q+JXvaziAI\u003d\u0026rv\u003daHR0cHM6Ly93d3cuYXhpc21heGxpZmUuY29tL2ludmVzdG1lbnQtcGxhbnMvaW52ZXN0bWVudC1jYWxjdWxhdG9yP3V0bUNvZGU9MTQzNzEyNjcyJnV0bV9zb3VyY2U9UGFydG5lcnNoaXBfSmlvX1NhdmluZ3MmdXRtX21lZGl1bT1TdGF0aWNCYW5uZXImdXRtX2NvbnRlbnQ9QUJUZXN0MSZ1dG1fdGhlbWU9VUxJUCZ1dG1fdGVybT1TdGF0aWNfTkZPT2N0X0NHSUNPRkNHU2l0dGluZ05BVkRhdGVfQ2VsZWJfUm9oaXRfRU5HX0xlZnRfV2hpdGVfMTUxMDIwMjU\u003d\u0026lak\u003doiruhndkjdhteosjysj",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

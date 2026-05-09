@@ -1,0 +1,253 @@
+{
+  "message": {
+    "generalPurposeCardCarousel": {
+      "layout": {
+        "cardWidth": "MEDIUM_WIDTH"
+      },
+      "content": [{
+        "description": "💞 Celebrate Love with Bagline’s Valentine’s Day Special! 💞\r\n\r\n🫶🏽 Show your loved ones how much they mean to you with our exclusive collection, now at UP TO 50% OFF. Discover premium essentials from top brands like Tommy Hilfiger, United Colors of Benetton, and Aeropostale. 👜\r\n\r\nChoose gifts that embody the thoughtfulness and depth of your cherished relationships—treasures they’ll appreciate every day. 🥰\r\n\r\n⏳ Don’t wait—this offer is for a limited time only!",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/334852147892/m6vk5n7aa7UlUVmFkKFRd5vM",
+          "mediaContentType": "image/png",
+          "mediaFileSize": 252934,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "b8257d47faae49ce9b0cda5200ae9178.png",
+          "dimensions": {
+            "width": 1440,
+            "height": 1080
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Shop Now",
+            "postback": {
+              "data": "Shop Now||template_sms2::2217389339741644898#4#2#0#0#ip-bagline_rcs_ext5outx5bcn-panel~~p29c1644028ehn1615rK6d61#1739083605867#2617390836051950954"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://www.bagline.com/collections/valentines?utm_source\u003drcs_message\u0026utm_medium\u003dmessage_tweet\u0026utm_campaign\u003dValentines%20campigen",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }, {
+        "description": "Tommy Hilfiger Bitterroot Gift A stylish set designed for those who appreciate timeless fashion.",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/334852147892/m6vk5n7bsGJ02KhMXTlDlK63",
+          "mediaContentType": "image/png",
+          "mediaFileSize": 203604,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "3182ef2608834082991802b35141013b.png",
+          "dimensions": {
+            "width": 1440,
+            "height": 1080
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Shop Now",
+            "postback": {
+              "data": "Shop Now||template_sms2::2217389339741644898#4#2#1#0#ip-bagline_rcs_ext5outx5bcn-panel~~p29c1644028ehn1615rK6d61#1739083605867#2617390836051950954"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://www.bagline.com/collections/gift-set/products/tommy-hilfiger-bitterroot-gift-set?utm_source\u003drcs_message\u0026utm_medium\u003dmessage_tweet\u0026utm_campaign\u003dValentines%20campigen",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }, {
+        "description": "United Colors of Benetton Signore Gift Set: An elegant set that exudes charm and grace, ideal for any occasion.",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/334852147892/m6vk5n7abmrIoWw5FEaMiXWp",
+          "mediaContentType": "image/png",
+          "mediaFileSize": 195879,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "b843e52df43a49199d368c626cf2ef37.png",
+          "dimensions": {
+            "width": 1440,
+            "height": 1080
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Shop Now",
+            "postback": {
+              "data": "Shop Now||template_sms2::2217389339741644898#4#2#2#0#ip-bagline_rcs_ext5outx5bcn-panel~~p29c1644028ehn1615rK6d61#1739083605867#2617390836051950954"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://www.bagline.com/collections/valentines/products/united-colors-of-benetton-signore-gift-set?utm_source\u003drcs_message\u0026utm_medium\u003dmessage_tweet\u0026utm_campaign\u003dValentines%20campigen",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }, {
+        "description": "United Colors of Benetton Greda Women’s Shoulder Bag: A sleek and contemporary shoulder bag that adds a touch of elegance to your ensemble.",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/334852147892/m6vk5n7exPjlntG2J1asr7uD",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 214783,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "1f89390a94474e8bbafd81646d62023c.jpeg",
+          "dimensions": {
+            "width": 1440,
+            "height": 1080
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Shop Now",
+            "postback": {
+              "data": "Shop Now||template_sms2::2217389339741644898#4#2#3#0#ip-bagline_rcs_ext5outx5bcn-panel~~p29c1644028ehn1615rK6d61#1739083605867#2617390836051950954"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://www.bagline.com/collections/valentines/products/united-colors-of-benetton-greda-women-s-shoulder-bag-white?utm_source\u003drcs_message\u0026utm_medium\u003dmessage_tweet\u0026utm_campaign\u003dValentines%20campigen",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }, {
+        "description": "United Colors of Benetton Karlla Women’s Sling: A compact and stylish sling bag for the fashion-forward individual.",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/334852147892/m6vk5n744CxpbiG3wOn2usSG",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 219202,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "7993d250c17247598db1f2dffb54d7da.jpeg",
+          "dimensions": {
+            "width": 1440,
+            "height": 1080
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Shop Now",
+            "postback": {
+              "data": "Shop Now||template_sms2::2217389339741644898#4#2#4#0#ip-bagline_rcs_ext5outx5bcn-panel~~p29c1644028ehn1615rK6d61#1739083605867#2617390836051950954"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://www.bagline.com/collections/united-colors-of-benetton-handbag/products/united-colors-of-benetton-karlla-women-s-sling-black?utm_source\u003drcs_message\u0026utm_medium\u003dmessage_tweet\u0026utm_campaign\u003dValentines%20campigen",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }, {
+        "description": "United Colors of Benetton Elsa Women’s Tote: A spacious and trendy tote, perfect for daily use.",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/334852147892/m6vk5n7liVeGxfFu5kcjIXeg",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 111992,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "199afa04db1d4e939b3f83c65d00dd7d.jpeg",
+          "dimensions": {
+            "width": 1440,
+            "height": 1080
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Shop Now",
+            "postback": {
+              "data": "Shop Now||template_sms2::2217389339741644898#4#2#5#0#ip-bagline_rcs_ext5outx5bcn-panel~~p29c1644028ehn1615rK6d61#1739083605867#2617390836051950954"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://www.bagline.com/collections/united-colors-of-benetton-handbag/products/united-colors-of-benetton-elsa-women-s-tote-white?utm_source\u003drcs_message\u0026utm_medium\u003dmessage_tweet\u0026utm_campaign\u003dValentines%20campigen",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }, {
+        "description": "Aeropostale Trista Women’s Tote: A vibrant and roomy tote that combines practicality with style.",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/334852147892/m6vk5n7hHGBb14QzUfsBlX0D",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 101267,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "e80b5606fcca4d8a93ba44f7b54a9b09.jpeg",
+          "dimensions": {
+            "width": 1440,
+            "height": 1080
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Shop Now",
+            "postback": {
+              "data": "Shop Now||template_sms2::2217389339741644898#4#2#6#0#ip-bagline_rcs_ext5outx5bcn-panel~~p29c1644028ehn1615rK6d61#1739083605867#2617390836051950954"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://www.bagline.com/collections/aeropostale-handbags/products/aeropostale-trista-womens-tote-sage-green?utm_source\u003drcs_message\u0026utm_medium\u003dmessage_tweet\u0026utm_campaign\u003dValentines%20campigen",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }, {
+        "description": "Aeropostale Darcy Women’s Tote: A classic tote in a neutral shade, suitable for any wardrobe.",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/334852147892/m6vk5n7gM1LDqIsYcBcKd3bb",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 332949,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "1b6aba167c4e4e17939f07054e42b386.jpeg",
+          "dimensions": {
+            "width": 1440,
+            "height": 1080
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Shop Now",
+            "postback": {
+              "data": "Shop Now||template_sms2::2217389339741644898#4#2#7#0#ip-bagline_rcs_ext5outx5bcn-panel~~p29c1644028ehn1615rK6d61#1739083605867#2617390836051950954"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://www.bagline.com/collections/aeropostale-handbags/products/aeropostale-darcy-women-s-tote-beige?utm_source\u003drcs_message\u0026utm_medium\u003dmessage_tweet\u0026utm_campaign\u003dValentines%20campigen",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }, {
+        "description": "Aeropostale Sumire Women’s Satchel: A charming satchel that adds a pop of color to your look.",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/334852147892/m6vk5n78JCAYoBpyWSTLsUhs",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 310890,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "fc38dd9346e9405883870717a9bdfb9c.jpeg",
+          "dimensions": {
+            "width": 1440,
+            "height": 1080
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Shop Now",
+            "postback": {
+              "data": "Shop Now||template_sms2::2217389339741644898#4#2#8#0#ip-bagline_rcs_ext5outx5bcn-panel~~p29c1644028ehn1615rK6d61#1739083605867#2617390836051950954"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://www.bagline.com/products/aeropostale-sumire-women-s-satchel-pink?utm_source\u003drcs_message\u0026utm_medium\u003dmessage_tweet\u0026utm_campaign\u003dValentines%20campigen",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }]
+    }
+  }
+}

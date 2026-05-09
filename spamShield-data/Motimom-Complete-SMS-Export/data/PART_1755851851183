@@ -1,0 +1,38 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "Car Insurance Starting at Rs. 2094* Only",
+        "description": "Get your car insurance on ACKO!\n\n🔹 Instant policy\n🔹 No commission\n🔹 Quick and stress-free claim process\n🔹 24/7 customer support\n\nTo opt out, reply with “STOP”",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/me8f0i332m3VPB2Aczzp1QFR",
+          "mediaContentType": "image/png",
+          "mediaFileSize": 496289,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "1754909462479.png",
+          "dimensions": {
+            "width": 1274,
+            "height": 546
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Car Insurance",
+            "postback": {
+              "data": "{\"orgMsgId\":\"718d6220-cf82-493b-a6af-808292db7768\",\"orgMsgSendTime\":\"2025-08-22T08:34:28.659946Z\",\"campaignId\":\"68a806d37fb0dc3e26d9cc4b\",\"postback\":\"SA1L1C1\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://www.acko.com/gi/lp/car-insurance/new/?utm_source\u003dpartnership\u0026utm_campaign\u003djioads",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

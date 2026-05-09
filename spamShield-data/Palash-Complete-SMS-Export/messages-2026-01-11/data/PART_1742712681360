@@ -1,0 +1,46 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL",
+        "imageAlignment": "LEFT"
+      },
+      "content": {
+        "title": "Rs.1 to Win ₹3 Crore Every Day – Join the Mega Contest! 💥💸",
+        "description": "🏆 Tata IPL - 💥 Enter the Mega Contest with just Rs.1!\n₹3 Crore First Prize every day – Don’t miss out! 💸\nHYD vs RAJ T20 – Who will win the battle? 🏏\nPrize Pool – Rs.15.45 Crore 🏆",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/334852147892/m8l9t6ze3TBbGJfKkwYbBg4y",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 166798,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "dfcd05bfa4234134ab9452b16605db96.jpg",
+          "dimensions": {
+            "width": 1440,
+            "height": 720
+          }
+        },
+        "suggestions": [{
+          "reply": {
+            "displayText": "STOP",
+            "postback": {
+              "data": "STOP||Maincall_Mega1::2217425699221324005#3#1#0#0#25074b33-673e-4380-b0cf-cc5205a4d579#1742712679302#2617427126791652287"
+            }
+          }
+        }, {
+          "action": {
+            "displayText": "Download Now",
+            "postback": {
+              "data": "NA||Maincall_Mega1::2217425699221324005#3#2#0#1#25074b33-673e-4380-b0cf-cc5205a4d579#1742712679302#2617427126791652287"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "http://gmg.im/zsVcNM",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

@@ -1,0 +1,150 @@
+{
+  "message": {
+    "generalPurposeCardCarousel": {
+      "layout": {
+        "cardWidth": "MEDIUM_WIDTH"
+      },
+      "content": [{
+        "title": "Quick groceries at your door",
+        "description": "Time is precious, enjoy quick delivery with no extra charges",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/m9xsh8o7odGgDozOqOXyCCWX",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 169139,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "image-1745582232452.jpg",
+          "dimensions": {
+            "width": 1440,
+            "height": 720
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Shop Now",
+            "postback": {
+              "data": "{\"orgMsgId\":\"RCS26042026_6170389\",\"orgMsgSendTime\":\"2025-04-26T07:01:06.32884Z\",\"campaignId\":\"\",\"postback\":\"RCS26042026\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://jiomart.page.link/cayx",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }, {
+        "title": "Beat the Heat",
+        "description": "Get Flat 20% Off on Coca-Cola with Quick Free Home Delivery",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/m9xsh8o8gSEZfcyE15TPpRru",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 134868,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "image-1745582232587.jpg",
+          "dimensions": {
+            "width": 1440,
+            "height": 720
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Shop Now",
+            "postback": {
+              "data": "{\"orgMsgId\":\"RCS26042026_6170389\",\"orgMsgSendTime\":\"2025-04-26T07:01:06.328862Z\",\"campaignId\":\"\",\"postback\":\"RCS26042026\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://jiomart.page.link/eY7r",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }, {
+        "title": "Frozen feast ahead",
+        "description": "Get McCain French fries at 33% OFF, with No extra charges",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/m9xsh8o8bbSOBzI6s33AwXP4",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 165997,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "image-1745582232675.jpg",
+          "dimensions": {
+            "width": 1440,
+            "height": 720
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Shop Now",
+            "postback": {
+              "data": "{\"orgMsgId\":\"RCS26042026_6170389\",\"orgMsgSendTime\":\"2025-04-26T07:01:06.328874Z\",\"campaignId\":\"\",\"postback\":\"RCS26042026\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://jiomart.page.link/i7nj",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }, {
+        "title": "Choc-full of savings",
+        "description": "33% Off on Nestle KitKat with quick free home delivery",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/m9xsh8o8eRFGEYXPYsrOP88c",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 155543,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "image-1745582232774.jpg",
+          "dimensions": {
+            "width": 1440,
+            "height": 720
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Shop Now",
+            "postback": {
+              "data": "{\"orgMsgId\":\"RCS26042026_6170389\",\"orgMsgSendTime\":\"2025-04-26T07:01:06.328892Z\",\"campaignId\":\"\",\"postback\":\"RCS26042026\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://jiomart.page.link/Ce1Q",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }, {
+        "title": "Deep clean, Deep Savings",
+        "description": "25% OFF on Lizol citrus, with no extra charges",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/m9xsh8o7eKBwLqPlpNFi23le",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 146337,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "image-1745582232857.jpg",
+          "dimensions": {
+            "width": 1440,
+            "height": 720
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Shop Now",
+            "postback": {
+              "data": "{\"orgMsgId\":\"RCS26042026_6170389\",\"orgMsgSendTime\":\"2025-04-26T07:01:06.328904Z\",\"campaignId\":\"\",\"postback\":\"RCS26042026\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://jiomart.page.link/15pJ",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }]
+    }
+  }
+}

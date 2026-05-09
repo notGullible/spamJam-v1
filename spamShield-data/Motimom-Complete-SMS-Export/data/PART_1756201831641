@@ -1,0 +1,38 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "An offer from JioMart you can’t resist",
+        "description": "Only 1 Coupon Per Order\nValid till 26th Aug 2025. T\u0026CA",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/mesbmn7uIYvwKzJ9O7XRNyqa",
+          "mediaContentType": "image/png",
+          "mediaFileSize": 143824,
+          "height": "TALL_HEIGHT",
+          "contentDescription": "1756190903285.png",
+          "dimensions": {
+            "width": 960,
+            "height": 720
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Shop Now",
+            "postback": {
+              "data": "{\"orgMsgId\":\"RCS0260825_2313375_oracle\",\"orgMsgSendTime\":\"2025-08-26T09:07:52.75796Z\",\"campaignId\":\"\",\"postback\":\"RCS0260825_BTN1\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://relianceretail.com/JioMart/?offer\u003d10",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

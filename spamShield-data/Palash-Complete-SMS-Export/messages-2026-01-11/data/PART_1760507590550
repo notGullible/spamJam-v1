@@ -1,0 +1,38 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "NFO Closes Today, 15th October 2025",
+        "description": "Motilal Oswal Consumption Fund – focuses on Hi-growth luxury \u0026 discretionary consumption.",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/mgrfgua7dAeNLibYjiO4TDw3",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 98756,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "1760498217977.jpeg",
+          "dimensions": {
+            "width": 1274,
+            "height": 546
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Invest Now",
+            "postback": {
+              "data": "{\"orgMsgId\":\"84054B5GFGe1@264@0\",\"orgMsgSendTime\":\"2025-10-15T05:53:09.013566Z\",\"campaignId\":\"264\",\"postback\":\"SA1L1C1\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://jfxv.akamaized.net/JBMCampaigns/userAgent/urlrd5.html?m\u003dxg24orQzafK7eDW1uXZHB2tk86+lySbvSJKFeLH775VWgLYa8RMNeCk\u003d\u0026rv\u003daHR0cHM6Ly93d3cubW90aWxhbG9zd2FsbWYuY29tL211dHVhbC1mdW5kcy9tb3RpbGFsLW9zd2FsLWNvbnN1bXB0aW9uLWZ1bmQ/dXRtX3NvdXJjZT1qaW9fcmNzJnV0bV9tZWRpdW09cmNzJnV0bV9jYW1wYWlnbj1jb25zdW1wdGlvbg\u003d\u003d\u0026lak\u003doiruhndkjdhteosjysj",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

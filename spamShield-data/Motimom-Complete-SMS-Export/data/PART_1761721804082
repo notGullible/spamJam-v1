@@ -1,0 +1,38 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "Open Your Kotak811 Savings Account in Just 3 Minutes!",
+        "description": "Say goodbye to queues and paperwork.\nOpen your Kotak811 Savings Account digitally in just 3 minutes and enjoy seamless banking from the comfort of your home.",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/mgrk3wfrdH4H7ERAQ9EEhovQ",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 76662,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "1754554826662.jpeg",
+          "dimensions": {
+            "width": 1274,
+            "height": 546
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Open Now",
+            "postback": {
+              "data": "{\"orgMsgId\":\"99962TQe1Pce@791@0\",\"orgMsgSendTime\":\"2025-10-29T07:09:59.986229Z\",\"campaignId\":\"791\",\"postback\":\"SA1L1C1\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://jfxv.akamaized.net/JBMCampaigns/userAgent/urlrd5.html?m\u003dEz+umG/+LbZD04KL9BM0iF5JifVfy8SUC+ZxzNdwgW+B/Uco9x12Fyo\u003d\u0026rv\u003daHR0cHM6Ly90cmFja2luZy5pY3ViZXN3aXJlLmNvL2FmZl9jP29mZmVyX2lkPTY0MjkmYWZmX2lkPTk1MDg\u003d\u0026lak\u003doiruhndkjdhteosjysj",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

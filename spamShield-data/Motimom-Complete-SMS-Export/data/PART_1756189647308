@@ -1,0 +1,39 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL",
+        "imageAlignment": "LEFT"
+      },
+      "content": {
+        "title": "ગણેશ ચતુર્થી સ્પેશ્યલ – 2 મિનિટમાં મેળવો ₹20,000!",
+        "description": "—\u003e સરળ પ્રક્રિયા, ફક્ત 2 મિનિટમાં પૈસા મેળવો\r\n\r\n—\u003e નંબર વેરીફાય કરો અને બેંક ડીટેલ્સ આપો\r\n\r\nTo \u0027Opt-Out\u0027 reply STOP",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/920082519307/mes5vtxnnryeXPIfTUxO25C6",
+          "mediaContentType": "image/png",
+          "mediaFileSize": 882491,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "9267_e8eb65a93b12b550e2869f73fa4bda39.png",
+          "dimensions": {
+            "width": 1440,
+            "height": 720
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "રકમ મેળવો",
+            "postback": {
+              "data": "{\"clientId\":\"j3O7q0UVjMKP26b1yQ\",\"postback\":\"{\\\"action\\\":\\\"url_action\\\",\\\"templateType\\\":\\\"rich_card\\\",\\\"postBackData\\\":\\\"Custom\\\",\\\"action_index\\\":0,\\\"suggested_text\\\":\\\"રકમ મેળવો\\\",\\\"msg_id\\\":\\\"j3O7q0UVjMKP26b1yQxhy03PTaOt_531599_57002_4098970\\\",\\\"a2p_msg_date\\\":\\\"2025-08-26T06:27:19.936\\\",\\\"template_id\\\":\\\"Gujrati_K21\\\"}\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://op2.in/s/xhy03PTaOt",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

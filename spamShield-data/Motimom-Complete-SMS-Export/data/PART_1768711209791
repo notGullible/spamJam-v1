@@ -1,0 +1,38 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "Are you a Graduate? It\u0027s time to secure your future",
+        "description": "Axis Max Life has designed a special term plan just for you -- don\u0027t miss it!\n✅ 100% premium return\n✅ 3-Hour InstaClaim \n✅ ₹876/month premium\n✅ Salaried? Get 15% extra off\n👉 Click to Buy Now",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/mk5asrghIBip1vEE7HC1Q0QQ",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 97116,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "176786751852.jpeg",
+          "dimensions": {
+            "width": 1274,
+            "height": 546
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Buy Now",
+            "postback": {
+              "data": "{\"orgMsgId\":\"74880kgZrqce@3969@0\",\"orgMsgSendTime\":\"2026-01-18T04:39:58.293905Z\",\"campaignId\":\"3969\",\"postback\":\"SA1L1C1\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://jfxv.akamaized.net/JBMCampaigns/userAgent/urlrd5.html?m\u003dD1OpNJOlc1hkDpY+njI3dU2J4YIa3u2mxCH3901jY14IdJlMH/muF/w\u003d\u0026rv\u003daHR0cHM6Ly93d3cuYXhpc21heGxpZmUuY29tL3Rlcm0taW5zdXJhbmNlLXBsYW5zL3ByZW1pdW0tY2FsY3VsYXRvcj91dG1Db2RlPTE0MzcxMjY2NCZ1dG1fc291cmNlPVBhcnRuZXJzaGlwX0ppbyZ1dG1fbWVkaXVtPVJDUyZ1dG1fY2FtcGFpZ249VGllcjImdXRtX2NvbnRlbnQ9QkZTSSZ1dG1fdGhlbWU9MkNyb3JlJnV0bV90ZXJtPTJDcl84NzZfU2FsYXJ5RGlzY291bnRfMDgwMTI2\u0026lak\u003doiruhndkjdhteosjysj",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

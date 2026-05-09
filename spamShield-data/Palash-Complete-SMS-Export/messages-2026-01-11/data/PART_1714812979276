@@ -1,0 +1,45 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "Full Paisa Vasool Deals!!!",
+        "description": "Super savings on groceries essentials",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/lvnx3ak0R6DnRIUJzHtWnFiR",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 160392,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "Welcome5.jpg",
+          "dimensions": {
+            "width": 1274,
+            "height": 546
+          }
+        },
+        "suggestions": [{
+          "reply": {
+            "displayText": "Top Deals",
+            "postback": {
+              "data": "SR1L1C1"
+            }
+          }
+        }, {
+          "action": {
+            "displayText": "Don\u0027t Miss Out",
+            "postback": {
+              "data": "SA1L1C1"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://www.jiomart.com/full-paisa-vasool-sale?utm_source\u003djiomart\u0026utm_medium\u003drcs\u0026utm_campaign\u003dg1p_crm_fpvs_gen_gen_01may24_513",
+                "application": "BROWSER"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

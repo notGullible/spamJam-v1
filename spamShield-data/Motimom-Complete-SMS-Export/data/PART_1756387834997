@@ -1,0 +1,38 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "🎬✨ In Theatres Near You! – Book Now",
+        "description": "Param Sundari hits theatres on 29th August! Here’s how you can get closer to your very own Sundari💃 – Janhvi Kapoor\n\n✅Step 1: Book your ticket! 🎟️\n✅Step 2: Upload your ticket screenshot here\n✅Step 3: Be among the first 20,000 fans to be a part of an exclusive conversation with Sundari! 💬✨!",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/mevfyabaL1cW5ZITFMLVkeWh",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 116988,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "1756216908401.jpeg",
+          "dimensions": {
+            "width": 1274,
+            "height": 546
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Book Now!",
+            "postback": {
+              "data": "{\"orgMsgId\":\"c5bf747c-61ea-4190-bead-6ac2fc19ed1b\",\"orgMsgSendTime\":\"2025-08-28T13:30:28.598002Z\",\"campaignId\":\"68b05165ec220d7409d88fb3\",\"postback\":\"SR1L1C1\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://in.bookmyshow.com/movies/param-sundari-hindi/ET00426409",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

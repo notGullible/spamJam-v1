@@ -1,0 +1,39 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL",
+        "imageAlignment": "LEFT"
+      },
+      "content": {
+        "title": "Join Mega Contest With 2 Teams - Entry Fee - 1Rs/Team",
+        "description": "✨Special offer only for you!✨\n\n🏆Join Mega Contest With 2 Teams🏆\nEntry Fee - 1Rs/Team\nContest filling up soon⏰!\n\nMake your team now!\n\n💰 Prize Pool: A whopping Rs 7,43,00,000 💰\n\n🥇 1st Prize: A staggering Rs.1,00,00,000 awaits the champion! 🥇\n\n🚙 Ranks 2-10 stand a chance to win the iconic Mahindra Thar! 🚙\n\n💸 New User Entry Fee: Only Rs.1 for 2 contests! 💸",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/920082519307/lxswy9g5mDetstFtSYdUAVwA",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 236200,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "9RZRV7IJXA8DZNR7QLDG.jpg",
+          "dimensions": {
+            "width": 1440,
+            "height": 720
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Download Now",
+            "postback": {
+              "data": "{\"clientId\":\"BR41OuC7MHv4Ympx\",\"postback\":\"{\\\"action\\\":\\\"url_action\\\",\\\"templateType\\\":\\\"rich_card\\\",\\\"postBackData\\\":\\\"NA\\\",\\\"action_index\\\":0,\\\"suggested_text\\\":\\\"Download Now\\\",\\\"msg_id\\\":\\\"BR41OuC7MHv4Ympx270c39e1-b525-4781-8eee-f32f2eae86a0\\\",\\\"a2p_msg_date\\\":\\\"2024-06-24T11:51:35.397\\\",\\\"template_id\\\":\\\"Dada_1Rupee_WCM_2\\\"}\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "http://gmg.im/oiQusO",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "JioMart saves both Time and Money!",
+        "description": "Get up to 50% off on all your groceries with Quick Free Home Delivery, Low Price Guarantee and Zero Extra Charges!",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/mamjcj03MbODNgWZDh1UZtPr",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 122960,
+          "height": "TALL_HEIGHT",
+          "contentDescription": "image-1747142024552.jpg",
+          "dimensions": {
+            "width": 1440,
+            "height": 720
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Shop Now",
+            "postback": {
+              "data": "{\"orgMsgId\":\"RCS13052025_28406079\",\"orgMsgSendTime\":\"2025-05-13T16:03:17.082893Z\",\"campaignId\":\"\",\"postback\":\"RCS13052025\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://www.jiomart.com/?tab\u003dgroceries\u0026utm_source\u003drra\u0026utm_medium\u003drcs\u0026utm_campaign\u003dg1p_crm_ind_bau_gen_grocery_13may25_149",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

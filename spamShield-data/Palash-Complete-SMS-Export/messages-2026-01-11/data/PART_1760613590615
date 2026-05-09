@@ -1,0 +1,38 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "Delicious food in minutes",
+        "description": "Get your favourite snacks delivered within minutes",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/mgt6b9v9BQTzCb4ylfMcCO9v",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 111874,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "176060400264.jpeg",
+          "dimensions": {
+            "width": 1274,
+            "height": 546
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Order Now",
+            "postback": {
+              "data": "{\"orgMsgId\":\"86586IEGowce@353@0\",\"orgMsgSendTime\":\"2025-10-16T11:19:46.928875Z\",\"campaignId\":\"353\",\"postback\":\"SA1L1C1\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://jfxv.akamaized.net/JBMCampaigns/userAgent/urlrd5.html?m\u003diViKrydRTjxb5eCMESZAa0iZ+RcHu4UvcwtRKwY/7oIhWMj3FqqaHDM\u003d\u0026rv\u003daHR0cHM6Ly9iaXN0cm8ub25lbGluay5tZS9SZ1RlL3NvNGY5NG9v\u0026lak\u003doiruhndkjdhteosjysj",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

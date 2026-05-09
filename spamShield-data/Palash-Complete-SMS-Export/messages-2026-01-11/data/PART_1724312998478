@@ -1,0 +1,38 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "India\u0027s Only Skill-Reward Rummy App",
+        "description": "Get 200% Welcome Bonus Upto Rs.2000 \u0026 Instant Cashback of Rs.100 on your 1st deposit. 100% GST Off on deposits.",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/lzwio7hc87efK5tejty2Bp5U",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 140357,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "RCS1.jpg",
+          "dimensions": {
+            "width": 1274,
+            "height": 546
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Download Now",
+            "postback": {
+              "data": "SA1L1C1"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://rummyjax.app.link/119?%243p\u003da_jio\u0026~click_id\u003d{cid}",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

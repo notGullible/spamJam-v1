@@ -1,0 +1,38 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "Free cash goes poof tonight!💸💨",
+        "description": "₹125 Zepto cash is waiting but not for long⌛\nUse it now or miss out forever — no second chances😲\nThis free Zepto Cash officially vanishes by midnight!!!!!💸",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/334852147892/mcoxrei6jqGhGr2dSHbYLgQ7",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 88290,
+          "height": "SHORT_HEIGHT",
+          "contentDescription": "3502f36ff41442a8bbfbe4d84827c65f.jpg",
+          "dimensions": {
+            "width": 1440,
+            "height": 480
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Use your FREE cash",
+            "postback": {
+              "data": "Use your FREE cash||exp_125_6ju_bank::2217516345501055602#3#2#0#0#410170350706112021778075#1751789070914#2617517890701209897"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://zepto-prod.onelink.me/tC90/yg3m994a",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

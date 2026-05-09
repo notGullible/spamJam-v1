@@ -1,0 +1,133 @@
+{
+  "message": {
+    "generalPurposeCardCarousel": {
+      "layout": {
+        "cardWidth": "MEDIUM_WIDTH"
+      },
+      "content": [{
+        "title": "#FestiveFomo ❤️Zudio",
+        "description": "SURPRISE FANZ TREATS await you at the store!\nFestive fits just dropped 🔥 100+ new Menswear styles to light up your Diwali look. \nPull up this weekend \u0026 flex your vibe!\nFollow @MyZudio \u0026 stay ahead 👇",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/mgkup3bsYWiFwT7bzf3FhSqO",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 344531,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "img_d23.jpg",
+          "dimensions": {
+            "width": 1440,
+            "height": 1080
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Follow Now",
+            "postback": {
+              "data": "{\"orgMsgId\":\"6740261909\",\"orgMsgSendTime\":\"2025-10-10T12:57:43.237658Z\",\"campaignId\":\"\",\"postback\":\"{\\\"user_id\\\":345632,\\\"message_id\\\":\\\"6740261909\\\",\\\"campaign_id\\\":345941,\\\"batch_id\\\":144911,\\\"sourceId\\\":\\\"CAMPAIGN\\\",\\\"routeId\\\":351879,\\\"cardId\\\":1,\\\"communicationType\\\":\\\"CAROUSEL\\\",\\\"rcsTemplateId\\\":354046,\\\"attributes\\\":{\\\"isWebEng\\\":\\\"false\\\"},\\\"action\\\":{\\\"postBack\\\":{\\\"data\\\":\\\"[C1S1CRID]\\\"},\\\"plainText\\\":\\\"Follow Now\\\",\\\"openUrl\\\":{\\\"url\\\":\\\"https://www.instagram.com/reel/DPlpfdHkwOd/?utm_source\u003dig_web_copy_link\\u0026igsh\u003dMzRlODBiNWFlZA\u003d\u003d\\\"},\\\"shareLocation\\\":false}}\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://www.instagram.com/reel/DPlpfdHkwOd/?utm_source\u003dig_web_copy_link\u0026igsh\u003dMzRlODBiNWFlZA\u003d\u003d",
+                "application": "browser"
+              }
+            }
+          }
+        }, {
+          "action": {
+            "displayText": "Store Locator",
+            "postback": {
+              "data": "{\"orgMsgId\":\"6740261909\",\"orgMsgSendTime\":\"2025-10-10T12:57:43.237681Z\",\"campaignId\":\"\",\"postback\":\"{\\\"user_id\\\":345632,\\\"message_id\\\":\\\"6740261909\\\",\\\"campaign_id\\\":345941,\\\"batch_id\\\":144911,\\\"sourceId\\\":\\\"CAMPAIGN\\\",\\\"routeId\\\":351879,\\\"cardId\\\":1,\\\"communicationType\\\":\\\"CAROUSEL\\\",\\\"rcsTemplateId\\\":354046,\\\"attributes\\\":{\\\"isWebEng\\\":\\\"false\\\"},\\\"action\\\":{\\\"postBack\\\":{\\\"data\\\":\\\"[C1S2CRID]\\\"},\\\"plainText\\\":\\\"Store Locator\\\",\\\"openUrl\\\":{\\\"url\\\":\\\"https://www.zudio.com/apps/s/storelocators\\\"},\\\"shareLocation\\\":false}}\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://www.zudio.com/apps/s/storelocators",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }, {
+        "title": "#FestiveFomo ❤️Zudio",
+        "description": "SURPRISE FANZ TREATS await you at the store!\nNew drops. Bold fits. All eyes on you this Diwali 😎 100+ Menswear styles just landed—grab yours before it’s gone!\nFollow @MyZudio \u0026 stay ahead 👇",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/mgkup3bsdowuA5mmMeXr7GHq",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 347086,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "img_11e.jpg",
+          "dimensions": {
+            "width": 1440,
+            "height": 1080
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Follow Now",
+            "postback": {
+              "data": "{\"orgMsgId\":\"6740261909\",\"orgMsgSendTime\":\"2025-10-10T12:57:43.237708Z\",\"campaignId\":\"\",\"postback\":\"{\\\"user_id\\\":345632,\\\"message_id\\\":\\\"6740261909\\\",\\\"campaign_id\\\":345941,\\\"batch_id\\\":144911,\\\"sourceId\\\":\\\"CAMPAIGN\\\",\\\"routeId\\\":351879,\\\"cardId\\\":2,\\\"communicationType\\\":\\\"CAROUSEL\\\",\\\"rcsTemplateId\\\":354046,\\\"attributes\\\":{\\\"isWebEng\\\":\\\"false\\\"},\\\"action\\\":{\\\"postBack\\\":{\\\"data\\\":\\\"[C2S1CRID]\\\"},\\\"plainText\\\":\\\"Follow Now\\\",\\\"openUrl\\\":{\\\"url\\\":\\\"https://www.instagram.com/reel/DPlRkgHjAAw/?utm_source\u003dig_web_copy_link\\u0026igsh\u003dMzRlODBiNWFlZA\u003d\u003d\\\"},\\\"shareLocation\\\":false}}\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://www.instagram.com/reel/DPlRkgHjAAw/?utm_source\u003dig_web_copy_link\u0026igsh\u003dMzRlODBiNWFlZA\u003d\u003d",
+                "application": "browser"
+              }
+            }
+          }
+        }, {
+          "action": {
+            "displayText": "Store Locator",
+            "postback": {
+              "data": "{\"orgMsgId\":\"6740261909\",\"orgMsgSendTime\":\"2025-10-10T12:57:43.237719Z\",\"campaignId\":\"\",\"postback\":\"{\\\"user_id\\\":345632,\\\"message_id\\\":\\\"6740261909\\\",\\\"campaign_id\\\":345941,\\\"batch_id\\\":144911,\\\"sourceId\\\":\\\"CAMPAIGN\\\",\\\"routeId\\\":351879,\\\"cardId\\\":2,\\\"communicationType\\\":\\\"CAROUSEL\\\",\\\"rcsTemplateId\\\":354046,\\\"attributes\\\":{\\\"isWebEng\\\":\\\"false\\\"},\\\"action\\\":{\\\"postBack\\\":{\\\"data\\\":\\\"[C2S2CRID]\\\"},\\\"plainText\\\":\\\"Store Locator\\\",\\\"openUrl\\\":{\\\"url\\\":\\\"https://www.zudio.com/apps/s/storelocators\\\"},\\\"shareLocation\\\":false}}\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://www.zudio.com/apps/s/storelocators",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }, {
+        "title": "#FestiveFomo ❤️Zudio",
+        "description": "SURPRISE FANZ TREATS await you at the store!\nYour festive squad deserves a fit check 💥 100+ new Menswear styles to match every mood this Diwali weekend.\nFollow @MyZudio \u0026 stay ahead 👇",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/mgkup3bsDqFxlYm4LXxxOuWX",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 395065,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "img_780.jpg",
+          "dimensions": {
+            "width": 1440,
+            "height": 1080
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Follow Now",
+            "postback": {
+              "data": "{\"orgMsgId\":\"6740261909\",\"orgMsgSendTime\":\"2025-10-10T12:57:43.237734Z\",\"campaignId\":\"\",\"postback\":\"{\\\"user_id\\\":345632,\\\"message_id\\\":\\\"6740261909\\\",\\\"campaign_id\\\":345941,\\\"batch_id\\\":144911,\\\"sourceId\\\":\\\"CAMPAIGN\\\",\\\"routeId\\\":351879,\\\"cardId\\\":3,\\\"communicationType\\\":\\\"CAROUSEL\\\",\\\"rcsTemplateId\\\":354046,\\\"attributes\\\":{\\\"isWebEng\\\":\\\"false\\\"},\\\"action\\\":{\\\"postBack\\\":{\\\"data\\\":\\\"[C3S1CRID]\\\"},\\\"plainText\\\":\\\"Follow Now\\\",\\\"openUrl\\\":{\\\"url\\\":\\\"https://www.instagram.com/myzudio/\\\"},\\\"shareLocation\\\":false}}\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://www.instagram.com/myzudio/",
+                "application": "browser"
+              }
+            }
+          }
+        }, {
+          "action": {
+            "displayText": "Store Locator",
+            "postback": {
+              "data": "{\"orgMsgId\":\"6740261909\",\"orgMsgSendTime\":\"2025-10-10T12:57:43.237745Z\",\"campaignId\":\"\",\"postback\":\"{\\\"user_id\\\":345632,\\\"message_id\\\":\\\"6740261909\\\",\\\"campaign_id\\\":345941,\\\"batch_id\\\":144911,\\\"sourceId\\\":\\\"CAMPAIGN\\\",\\\"routeId\\\":351879,\\\"cardId\\\":3,\\\"communicationType\\\":\\\"CAROUSEL\\\",\\\"rcsTemplateId\\\":354046,\\\"attributes\\\":{\\\"isWebEng\\\":\\\"false\\\"},\\\"action\\\":{\\\"postBack\\\":{\\\"data\\\":\\\"[C3S2CRID]\\\"},\\\"plainText\\\":\\\"Store Locator\\\",\\\"openUrl\\\":{\\\"url\\\":\\\"https://www.zudio.com/apps/s/storelocators\\\"},\\\"shareLocation\\\":false}}\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://www.zudio.com/apps/s/storelocators",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }]
+    }
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "Your All-Access Pass to 1000+ Companies with Flexi Cap Funds",
+        "description": "Invest in Flexi Cap Funds to take advantage of opportunities across Large, Mid, and Small Cap Companies!",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/mg39zoj3UxjKALFcPS4rIF3N",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 139319,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "17580176456.jpeg",
+          "dimensions": {
+            "width": 1274,
+            "height": 546
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Know More",
+            "postback": {
+              "data": "{\"orgMsgId\":\"f4ceda94-c3e2-433a-a4a7-a633acd10504\",\"orgMsgSendTime\":\"2025-09-28T05:48:28.80278Z\",\"campaignId\":\"68d82e67979ecc6bf527c474\",\"postback\":\"SA1L1C1\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://www.icicipruamc.com/flexicap-funds?utm_source\u003dMS_JioRCS_FlexiCapFunds\u0026utm_medium\u003dcpc\u0026utm_campaign\u003dMS_JioRCS_FlexiCapFunds_otherTrackingParametersIFAny",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

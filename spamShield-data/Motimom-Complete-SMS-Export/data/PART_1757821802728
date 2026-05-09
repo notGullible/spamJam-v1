@@ -1,0 +1,39 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL",
+        "imageAlignment": "LEFT"
+      },
+      "content": {
+        "title": "₹30,000 प्रोसेस होने के लिए तैयार है\u2028\u2028",
+        "description": "→ डिटेल्स सबमिट करें और बैंक में पैसा पाएं\u2028\r\n\r\n→ यह आसान, सुरक्षित और भरोसेमंद प्रोसेस है\u2028\u2028\r\n\r\nTo \u0027Opt-Out\u0027 reply STOP\u2028",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/920082519307/mfj5mgmaYXAwmCiUgWnaJSRW",
+          "mediaContentType": "image/png",
+          "mediaFileSize": 626404,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "9266_e5ba7cf46cd855b33633438c374ff1b5.png",
+          "dimensions": {
+            "width": 1440,
+            "height": 720
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "कैश पाएं",
+            "postback": {
+              "data": "{\"clientId\":\"13fgyeexT26dUcsG\",\"postback\":\"{\\\"action\\\":\\\"url_action\\\",\\\"templateType\\\":\\\"rich_card\\\",\\\"postBackData\\\":\\\"Custom\\\",\\\"action_index\\\":0,\\\"suggested_text\\\":\\\"कैश पाएं\\\",\\\"msg_id\\\":\\\"13fgyeexT26dUcsGhVc04RUD51_538724_57254_8248450\\\",\\\"a2p_msg_date\\\":\\\"2025-09-14T03:49:49.923\\\",\\\"template_id\\\":\\\"Hin_EK4\\\"}\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://op2.in/s/hVc04RUD51",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

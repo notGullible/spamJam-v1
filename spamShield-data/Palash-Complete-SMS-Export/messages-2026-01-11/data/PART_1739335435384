@@ -1,0 +1,66 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL",
+        "imageAlignment": "LEFT"
+      },
+      "content": {
+        "title": "HARE KRISHNA | EKADASHI",
+        "description": "Dear Well-Wisher, Today is a sacred day of JAYA EKADASHI. \n\nWe offer our prayers for the safety and well-being of you and your family. \n\nOn this auspicious day, please support ISKCON to SERVE SOCIETY through ANNA-DAAN \u0026 various other activities. \n\nEKADASHI DAAN - https://www.iskconattapur.com/jaya-ekadashi \n\nAVAIL TAX EXEMPTION \n\nCharity done today has immense significance. \n\nMay the Lord\u0027s blessings fill your life with joy, peace, and prosperity. \n\nYours in service of Sri Krishna \nISKCON",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/920082519307/m6vlsc0teW6c2xbZQrkttGqu",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 193870,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "5TNB45PLZKNT84KA2Z17.jpeg",
+          "dimensions": {
+            "width": 1440,
+            "height": 720
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Ekadashi Daan",
+            "postback": {
+              "data": "{\"clientId\":\"Cn6b2pirtwj5g3Gz\",\"postback\":\"{\\\"action\\\":\\\"url_action\\\",\\\"templateType\\\":\\\"rich_card\\\",\\\"postBackData\\\":\\\"Hare Krishna\\\",\\\"action_index\\\":0,\\\"suggested_text\\\":\\\"Ekadashi Daan\\\",\\\"msg_id\\\":\\\"Cn6b2pirtwj5g3Gz222f8819-0701-4a3f-9e9b-172e701546eb\\\",\\\"a2p_msg_date\\\":\\\"2025-02-12T04:43:53.309\\\",\\\"template_id\\\":\\\"Jaya_Ekadashi_Un\\\"}\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://www.iskconattapur.com/jaya-ekadashi",
+                "application": "browser"
+              }
+            }
+          }
+        }, {
+          "action": {
+            "displayText": "Kumba Mela Daan",
+            "postback": {
+              "data": "{\"clientId\":\"Cn6b2pirtwj5g3Gz\",\"postback\":\"{\\\"action\\\":\\\"url_action\\\",\\\"templateType\\\":\\\"rich_card\\\",\\\"postBackData\\\":\\\"Hare Krishna\\\",\\\"action_index\\\":1,\\\"suggested_text\\\":\\\"Kumba Mela Daan\\\",\\\"msg_id\\\":\\\"Cn6b2pirtwj5g3Gz222f8819-0701-4a3f-9e9b-172e701546eb\\\",\\\"a2p_msg_date\\\":\\\"2025-02-12T04:43:53.309\\\",\\\"template_id\\\":\\\"Jaya_Ekadashi_Un\\\"}\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://www.iskconattapur.com/maha-kumbha-mela",
+                "application": "browser"
+              }
+            }
+          }
+        }, {
+          "reply": {
+            "displayText": "Pray for my Family",
+            "postback": {
+              "data": "{\"clientId\":\"Cn6b2pirtwj5g3Gz\",\"postback\":\"{\\\"action\\\":\\\"reply\\\",\\\"templateType\\\":\\\"rich_card\\\",\\\"postBackData\\\":\\\"May Krishna bless your family\\\",\\\"action_index\\\":2,\\\"suggested_text\\\":\\\"Pray for my Family\\\",\\\"msg_id\\\":\\\"Cn6b2pirtwj5g3Gz222f8819-0701-4a3f-9e9b-172e701546eb\\\",\\\"a2p_msg_date\\\":\\\"2025-02-12T04:43:53.309\\\",\\\"template_id\\\":\\\"Jaya_Ekadashi_Un\\\"}\"}"
+            }
+          }
+        }, {
+          "reply": {
+            "displayText": "Unsubscribe / STOP",
+            "postback": {
+              "data": "{\"clientId\":\"Cn6b2pirtwj5g3Gz\",\"postback\":\"{\\\"action\\\":\\\"reply\\\",\\\"templateType\\\":\\\"rich_card\\\",\\\"postBackData\\\":\\\"Please mail your number to support@iskconattapur.com\\\",\\\"action_index\\\":3,\\\"suggested_text\\\":\\\"Unsubscribe / STOP\\\",\\\"msg_id\\\":\\\"Cn6b2pirtwj5g3Gz222f8819-0701-4a3f-9e9b-172e701546eb\\\",\\\"a2p_msg_date\\\":\\\"2025-02-12T04:43:53.309\\\",\\\"template_id\\\":\\\"Jaya_Ekadashi_Un\\\"}\"}"
+            }
+          }
+        }]
+      }
+    }
+  }
+}

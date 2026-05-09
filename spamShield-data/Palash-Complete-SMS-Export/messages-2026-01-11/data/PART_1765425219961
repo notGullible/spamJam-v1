@@ -1,0 +1,38 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "Earn up to 7% p.a. on Savings",
+        "description": "Open your savings account in 5 mins and enjoy monthly interest payout.",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/mizsjtgw68ZSdPEaojX5CuAj",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 83235,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "1765357763112.jpeg",
+          "dimensions": {
+            "width": 1274,
+            "height": 546
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Open Savings Account",
+            "postback": {
+              "data": "{\"orgMsgId\":\"81501GkugBce@2298@0\",\"orgMsgSendTime\":\"2025-12-11T03:53:35.64506Z\",\"campaignId\":\"2298\",\"postback\":\"SA1L1C1\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://jfxv.akamaized.net/JBMCampaigns/userAgent/urlrd5.html?m\u003dy2ZbyjUaqVaIo6ULvAt143gpOOEkadO0M0SMszkFykLaRyhD6f1+25M\u003d\u0026rv\u003daHR0cHM6Ly9kaWdpdGFsLmlkZmNmaXJzdC5iYW5rLmluL2FwcGx5L3NhdmluZ3M/dXRtX3NvdXJjZT1qaW8mdXRtX21lZGl1bT1wdWJsaXNoZXImdXRtX2NhbXBhaWduPWppb19BZHNfYXVnMjU\u003d\u0026lak\u003doiruhndkjdhteosjysj",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

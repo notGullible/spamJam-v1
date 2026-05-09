@@ -1,0 +1,38 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "Happy Hour Coupons! (For Limited Time)",
+        "description": "Get ₹100 OFF on your next JioMart Quick order!",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/mfdvphqvtWv6SVSfbQTvxrOg",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 42461,
+          "height": "TALL_HEIGHT",
+          "contentDescription": "1757497606744.jpeg",
+          "dimensions": {
+            "width": 632,
+            "height": 368
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "View Coupon",
+            "postback": {
+              "data": "{\"orgMsgId\":\"RCS0404044_704104157910-SEP-25_oracle\",\"orgMsgSendTime\":\"2025-09-10T11:11:52.594905Z\",\"campaignId\":\"\",\"postback\":\"RCS0404044_BTN1\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://relianceretail.com/JioMart/?cpn\u003d69b870b7868c275ff46f98947d7d1799",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

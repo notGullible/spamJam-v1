@@ -1,0 +1,39 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL",
+        "imageAlignment": "LEFT"
+      },
+      "content": {
+        "title": "₹20,000 milne ke liye taiyaar hai!",
+        "description": "👉 नंबर verify करो और bank details भरो\r\n\r\n👉 सिर्फ़ 3 मिनट में पैसा सीधा खाते में!\r\n\r\nOpt-Out के लिए जवाब दें: STOP",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/920082519307/mb96ud5gZPNPsEjI0LAfiXxp",
+          "mediaContentType": "image/png",
+          "mediaFileSize": 583167,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "9266_c198d6d241636a696f6339331a6024cf.png",
+          "dimensions": {
+            "width": 1440,
+            "height": 720
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Get Cash",
+            "postback": {
+              "data": "{\"clientId\":\"j368nI5AzCWwQiscUN\",\"postback\":\"{\\\"action\\\":\\\"url_action\\\",\\\"templateType\\\":\\\"rich_card\\\",\\\"postBackData\\\":\\\"Custom\\\",\\\"action_index\\\":0,\\\"suggested_text\\\":\\\"Get Cash\\\",\\\"msg_id\\\":\\\"j368nI5AzCWwQiscUNhnc0SARUcD_474487_46617_6934940\\\",\\\"a2p_msg_date\\\":\\\"2025-05-29T11:52:55.784\\\",\\\"template_id\\\":\\\"RAM_HIN_MAY29_W1\\\"}\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://vl.gl/s/hnc0SARUcD",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

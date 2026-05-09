@@ -1,0 +1,39 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL",
+        "imageAlignment": "LEFT"
+      },
+      "content": {
+        "title": "Travel made DEALightful with Adani One!",
+        "description": "Hello DEAL-magnet👋,  \n\nUnlock exclusive perks with Adani One and elevate your airport experience:  \n\n🛍️ Shop Duty Free \nEnjoy extra 10% off when you pre-order Online.  \n\n🙏 Upgrade your journey with Pranaam \nGet 20% off on your first Pranaam Meet \u0026 Greet Service booking. \nUse Code: PRNM20 \n \n🅿️ Hassle-free Parking \nReserve your Airport car parking spot starting at just ₹50.  \n\n🍽️ Indulge at the Airport \nSave up to ₹100 on your favourite meals at the airport. \nUse Code: FNB10  \n\nExperience all this and more with Adani One—your all-in-one platform for seamless travel.",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/920082519307/m5oytt41I53NmNosMGfqa03l",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 146614,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "M7MDFE8KE12SQM7IBFF2.jpg",
+          "dimensions": {
+            "width": 1440,
+            "height": 720
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Explore Adani One",
+            "postback": {
+              "data": "{\"clientId\":\"XDBQI5jdSFDdT0rp\",\"postback\":\"{\\\"action\\\":\\\"url_action\\\",\\\"templateType\\\":\\\"rich_card\\\",\\\"postBackData\\\":\\\"rcs_airport_users_v1\\\",\\\"action_index\\\":0,\\\"suggested_text\\\":\\\"Explore Adani One\\\",\\\"msg_id\\\":\\\"XDBQI5jdSFDdT0rp35333768814303638721\\\",\\\"a2p_msg_date\\\":\\\"2025-01-15T15:22:16.701\\\",\\\"template_id\\\":\\\"rcs_airport_users_v2\\\"}\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://weurl.co/weurl.co/CL3mzh",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

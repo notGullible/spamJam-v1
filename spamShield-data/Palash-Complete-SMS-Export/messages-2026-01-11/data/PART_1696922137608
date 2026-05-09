@@ -1,0 +1,118 @@
+{
+  "message": {
+    "generalPurposeCardCarousel": {
+      "layout": {
+        "cardWidth": "MEDIUM_WIDTH"
+      },
+      "content": [{
+        "title": "Indian LAN Gaming S04",
+        "description": "Witness the ultimate LAN gaming showdown!",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/lnitx8760NimC36XKDA5zuXn",
+          "mediaContentType": "image/png",
+          "mediaFileSize": 369065,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "1stCaro_card1.png",
+          "dimensions": {
+            "width": 676,
+            "height": 507
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Catch the Action",
+            "postback": {
+              "data": "SA1L1C1"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://watch.jiogames.com/section?elementId\u003d3b4a5f66-bbf5-4f5a-bda7-79e62b6b25b1\u0026type\u003dILG"
+              }
+            }
+          }
+        }]
+      }, {
+        "title": "Valorant LIVE",
+        "description": "Watch pros make plays which keep you at the edge of your seat!",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/lnitx873huMFynus7B2qAvio",
+          "mediaContentType": "image/png",
+          "mediaFileSize": 339904,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "1stCaro_card2.png",
+          "dimensions": {
+            "width": 676,
+            "height": 507
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Join the Fight",
+            "postback": {
+              "data": "SA2L1C2"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://jiogames.page.link/C998AL83EwhyAdqq6?rf\u003d7033117108"
+              }
+            }
+          }
+        }]
+      }, {
+        "title": "CSGO LIVE",
+        "description": "Tune in to watch CSGO pros frag their way to victory!",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/lnitx86aWzCNZu7H3MJ7F3y8",
+          "mediaContentType": "image/png",
+          "mediaFileSize": 277806,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "1stCaro_card3.png",
+          "dimensions": {
+            "width": 676,
+            "height": 507
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Watch the Pros",
+            "postback": {
+              "data": "SA3L1C3"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://jiogames.page.link/TAT3ThQDj5YYB1bm6?rf\u003d7033117108"
+              }
+            }
+          }
+        }]
+      }, {
+        "title": "Tekken LIVE",
+        "description": "Get ready for jaw-dropping combos that lead to epic knockdowns!",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/lnitx86gi2K6b6lod4Pmvg0B",
+          "mediaContentType": "image/png",
+          "mediaFileSize": 416578,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "1stCaro_card4.png",
+          "dimensions": {
+            "width": 676,
+            "height": 507
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Watch Insane Combos",
+            "postback": {
+              "data": "SA4L1C4"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://jiogames.page.link/k16oXhWRwZktuETt6?rf\u003d7033117108"
+              }
+            }
+          }
+        }]
+      }]
+    }
+  }
+}

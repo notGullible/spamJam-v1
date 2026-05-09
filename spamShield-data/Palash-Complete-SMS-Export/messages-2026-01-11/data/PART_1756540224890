@@ -1,0 +1,38 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "Make your car festive-ready with the care of Maruti Suzuki Service",
+        "description": "🎉 Festival Celebration Campaign 🎉\r\n🗓️ 25th Aug – 28th Sep 2025\r\n \r\nCelebrate the festive season with a smoother ride! 🚗✨\r\nEnjoy exciting discounts on Periodic Maintenance Service Labor Charges during our campaign period.\r\n \r\n✅ Keep your vehicle in top shape\r\n✅ Save more with our festive offer\r\n✅ Limited time only!\r\n \r\nMaruti Suzuki Service\r\nT\u0026C Apply",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/334852147892/mexyovoeVLc2H5wiPvMZTNVW",
+          "mediaContentType": "image/png",
+          "mediaFileSize": 1187500,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "8a0e29992f2044a4a526b712d83f5348.png",
+          "dimensions": {
+            "width": 1440,
+            "height": 720
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "BOOK NOW",
+            "postback": {
+              "data": "BOOK NOW||car_festival::2217564760491828150#3#2#0#0#410117450830131954472676#1756540222229#2617565402221607974"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://www.marutisuzuki.com/service/book-service-appointment",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

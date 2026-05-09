@@ -1,0 +1,38 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "Give ₹15K Monthly, Get ₹3.65 Crore",
+        "description": "Launching BSE 500 Dividend Leaders 50 Index Fund\nAvail NAV at just ₹10 | Offer valid 10th–20th Nov’25\nBacked by 7-year benchmark returns of 22.3%\nTax-efficient, dividend-driven, and time-bound\nAvailable with Axis Max Life ULIPs\nLimited Period Offer — Invest Smart with Axis Max Life Today!",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/mhtal2zenB2THzMOHI9v6QhY",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 112583,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "176278803931.jpeg",
+          "dimensions": {
+            "width": 1274,
+            "height": 546
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Buy Now",
+            "postback": {
+              "data": "{\"orgMsgId\":\"31053xswHDce@1577@0\",\"orgMsgSendTime\":\"2025-11-23T05:57:11.255391Z\",\"campaignId\":\"1577\",\"postback\":\"SA1L1C1\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://jfxv.akamaized.net/JBMCampaigns/userAgent/urlrd5.html?m\u003dRKG2Lo0esA+Wk9d3iOtvzkGPEgEwAn2IFl7HfrI0OnZq8fyRZWcdLkA\u003d\u0026rv\u003daHR0cHM6Ly93d3cuYXhpc21heGxpZmUuY29tL2ludmVzdG1lbnQtcGxhbnMvaW52ZXN0bWVudC1jYWxjdWxhdG9yP3V0bUNvZGU9MTQzNzEyNjcyJnV0bV9zb3VyY2U9UGFydG5lcnNoaXBfSmlvX1NhdmluZ3MmdXRtX21lZGl1bT1TdGF0aWNCYW5uZXImdXRtX2NvbnRlbnQ9QUJUZXN0MSZ1dG1fdGhlbWU9VUxJUCZ1dG1fdGVybT1TdGF0aWNfTkZPT2N0X0NHSUNPRkNHU2l0dGluZ05BVkRhdGVfQ2VsZWJfUm9oaXRfRU5HX0xlZnRfV2hpdGVfMTUxMDIwMjU\u003d\u0026lak\u003doiruhndkjdhteosjysj",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

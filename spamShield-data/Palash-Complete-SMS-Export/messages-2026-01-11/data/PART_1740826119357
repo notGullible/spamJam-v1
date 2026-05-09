@@ -1,0 +1,38 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "₹75 Zepto Cash is yours💵",
+        "description": "Use it now to shop all your essentials from Zepto🤑\nGet up to 30% off on fruits \u0026 veggies, electronics, cooking essentials, and more🤩\nGet it delivered in 10 mins🚀",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/334852147892/m7k79rr0RkLisdwW20IidjrJ",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 100977,
+          "height": "SHORT_HEIGHT",
+          "contentDescription": "9deaa79ac1514ed38cfebc7c14fd736e.jpg",
+          "dimensions": {
+            "width": 1440,
+            "height": 480
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Order Now",
+            "postback": {
+              "data": "ordernow||wlt_75_general::2217404535061514029#3#2#0#0#410189750301161838270139#1740826118611#2617408261181952882"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://zepto-prod.onelink.me/tC90/hp06f1w5",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

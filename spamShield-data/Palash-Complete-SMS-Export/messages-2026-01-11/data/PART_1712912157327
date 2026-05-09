@@ -1,0 +1,39 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL",
+        "imageAlignment": "LEFT"
+      },
+      "content": {
+        "title": "🏏#TATAIPL 15.5 करोड़ प्राइज पूल के साथ लाइव है।🏆🚨",
+        "description": "🔥वाह!! क्या बात है🔥\r\n\r\n🥇 प्रथम पुरस्कार- 1.5 करोड़ रुपये 💸+ कार🚘\r\n🥈 दूसरा पुरस्कार : 10 लाख 💵 + कार🚘\r\n💰 पुरस्कार पूल- 15.5 करोड़ 💵\r\n\r\nसिर्फ ₹1* रुपये में अपनी ड्रीम टीम बनाएं 💵\r\n\r\nजल्दी करो🚨 स्लॉट कम हैं 🔥 अभी शामिल हों\r\n\r\n*T\u0026C Apply",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/920082519307/luwclqmgQODK0hSBcScraEYD",
+          "mediaContentType": "image/png",
+          "mediaFileSize": 646662,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "1_0aa99d63619f4b57015789582064eb68.png",
+          "dimensions": {
+            "width": 1440,
+            "height": 720
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Click Here",
+            "postback": {
+              "data": "{\"clientId\":\"Bb4tvjCjJa0q5via\",\"postback\":\"{\\\"action\\\":\\\"url_action\\\",\\\"templateType\\\":\\\"rich_card\\\",\\\"postBackData\\\":\\\"Custom\\\",\\\"action_index\\\":0,\\\"suggested_text\\\":\\\"Click Here\\\",\\\"msg_id\\\":\\\"Bb4tvjCjJa0q5viaK720JLqHln\\\",\\\"a2p_msg_date\\\":\\\"2024-04-12T08:55:56.479\\\",\\\"template_id\\\":\\\"MEC_hin_12apr_1\\\"}\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://vl.gl/s/K720JLqHln",
+                "application": "BROWSER"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

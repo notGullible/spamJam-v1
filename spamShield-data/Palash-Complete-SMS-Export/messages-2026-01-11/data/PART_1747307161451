@@ -1,0 +1,94 @@
+{
+  "message": {
+    "generalPurposeCardCarousel": {
+      "layout": {
+        "cardWidth": "MEDIUM_WIDTH"
+      },
+      "content": [{
+        "title": "Fuel Your Fitness The Smart Way | JioFit",
+        "description": "With JioFit, track your workouts, take on exciting challenges and unlock exclusive offers on fitness and health brands",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/map0pbih4Pb0pH8wppWIoiaq",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 66898,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "1747291195157.png",
+          "dimensions": {
+            "width": 800,
+            "height": 539
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Download JioFit Now!",
+            "postback": {
+              "data": "{\"orgMsgId\":\"6d20ba85-6998-487d-9384-28b58a74f023\",\"orgMsgSendTime\":\"2025-05-15T11:06:00.483162Z\",\"campaignId\":\"6825c018294fdad2ed47c04d\",\"postback\":\"SA1L1C1\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://play.google.com/store/apps/details?id\u003dcom.jio.jiofit\u0026referrer\u003dutm_source%3DJioRCS%26utm_medium%3Drcs_card_1%26utm_term%3Dtryjiofit%26utm_content%3Dtryjiofit%26utm_campaign%3Djiofit_download_card1%26anid%3Daarki%26aclid%3D%7Bclick_id%7D%26cp1%3D%7Bapp_id%7D",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }, {
+        "title": " Discover top health \u0026 fitness brands—all in one place!",
+        "description": "🧘‍♀️ Discover wellness deals\n👟 Curated health \u0026 fitness picks\n💡 Your next favorite brand is a tap away",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/map0pbifhLw8wvBNH2bPAhIG",
+          "mediaContentType": "image/png",
+          "mediaFileSize": 3787412,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "174729122379.png",
+          "dimensions": {
+            "width": 2880,
+            "height": 1941
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Explore Fithub on JioFit",
+            "postback": {
+              "data": "{\"orgMsgId\":\"6d20ba85-6998-487d-9384-28b58a74f023\",\"orgMsgSendTime\":\"2025-05-15T11:06:00.483187Z\",\"campaignId\":\"6825c018294fdad2ed47c04d\",\"postback\":\"SA2L1C2\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://jiofit.jio.com/fithub",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }, {
+        "title": "Ready to move? Run, ride \u0026 win!",
+        "description": "Join Now \u0026 Win Exciting Prizes sponsored by India\u0027s leading Fitness, Health \u0026 Wellness brands",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/map0pbigTBmiv72SNXEUrzNx",
+          "mediaContentType": "image/png",
+          "mediaFileSize": 4516647,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "1747291254858.png",
+          "dimensions": {
+            "width": 2880,
+            "height": 1941
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Join Sponsored Challenges",
+            "postback": {
+              "data": "{\"orgMsgId\":\"6d20ba85-6998-487d-9384-28b58a74f023\",\"orgMsgSendTime\":\"2025-05-15T11:06:00.483209Z\",\"campaignId\":\"6825c018294fdad2ed47c04d\",\"postback\":\"SA3L1C3\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://jiofit.jio.com/challenge/680b551901bc0cb6eba95aa8",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }]
+    }
+  }
+}

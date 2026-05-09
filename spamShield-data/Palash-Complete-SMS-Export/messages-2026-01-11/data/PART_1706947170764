@@ -1,0 +1,37 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "Laptop designed for all ages",
+        "description": "All-in-one solution for productivity, entertainment, and upskilling",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/ls3f8pzjkNewltrVH2TZ7odC",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 141341,
+          "height": "TALL_HEIGHT",
+          "contentDescription": "RCS_Final.jpg",
+          "dimensions": {
+            "width": 960,
+            "height": 720
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Buy Now",
+            "postback": {
+              "data": "SA1L1C1"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://www.amazon.in/JioBook-NB1112MM-BLU-Mediatek-Octa-core/dp/B0CCDRPGD8"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

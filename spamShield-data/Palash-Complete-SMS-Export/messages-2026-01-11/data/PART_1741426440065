@@ -1,0 +1,39 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "HORIZONTAL",
+        "imageAlignment": "LEFT"
+      },
+      "content": {
+        "title": "Rs.5,500 Bonus is available in your wallet !!",
+        "description": "ફક્ત ₹20 લગાવો અને ₹30 લાખ સુધી જીતી શકો! 🚀\r\n\r\nSend STOP to Unsubscribe.",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/920082519307/m7zveyalEUHWZjBmb7Yc2EGr",
+          "mediaContentType": "image/png",
+          "mediaFileSize": 72084,
+          "height": "SHORT_HEIGHT",
+          "contentDescription": "6559_c1bd2820628e0829657ae37a07029049.png",
+          "dimensions": {
+            "width": 768,
+            "height": 1024
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Download \u0026 Get ₹5500",
+            "postback": {
+              "data": "{\"clientId\":\"j3GLY0kf8HBI1chBnL\",\"postback\":\"{\\\"action\\\":\\\"url_action\\\",\\\"templateType\\\":\\\"rich_card\\\",\\\"postBackData\\\":\\\"Custom\\\",\\\"action_index\\\":0,\\\"suggested_text\\\":\\\"Download \u0026 Get ₹5500\\\",\\\"msg_id\\\":\\\"j3GLY0kf8HBI1chBnLjSN0OJEoD3_443571_458509_6630160\\\",\\\"a2p_msg_date\\\":\\\"2025-03-08T09:33:59.693\\\",\\\"template_id\\\":\\\"TR_GJ_Mar8\\\"}\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://vl.gl/s/jSN0OJEoD3",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

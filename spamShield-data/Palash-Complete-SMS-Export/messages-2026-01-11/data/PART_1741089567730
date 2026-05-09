@@ -1,0 +1,38 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "₹75 Zepto Cash is yours💵",
+        "description": "Use it now to shop and save on cleaning essentials🥳\nAlso get up to 50% off now on B.I.G Sale✨\n👉BAY6 White Phenyl at ₹49 ₹̶8̶0̶\n👉Vim Proclean Dishwash Liquid at ₹549 ₹̶6̶9̶9̶\nGet it in 10 mins🚀",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/334852147892/m7u58vgeykFDPVMLTbbtjGmU",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 108158,
+          "height": "SHORT_HEIGHT",
+          "contentDescription": "e81bef3a77634f67a1b7c18fe89a6a75.jpg",
+          "dimensions": {
+            "width": 1440,
+            "height": 480
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Order Now",
+            "postback": {
+              "data": "ordernow||wlt_75_big_cleaning::2217409759041514177#3#2#0#0#410198950304170859861638#1741089566236#2617410895661510036"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://zepto-prod.onelink.me/tC90/jlrp54h9",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

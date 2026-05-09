@@ -1,0 +1,38 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "Happy Hour Coupon for You (valid for today)",
+        "description": "Get Rs 100/- off on your next JioMart Quick Order of Rs 199/- and above. (Offer not applicable on Fresh Milk, Baby food, Oil and Ghee. T\u0026C A)",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/mffhnv51X870VkO3LmfG3dig",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 42461,
+          "height": "TALL_HEIGHT",
+          "contentDescription": "1757584346572.jpeg",
+          "dimensions": {
+            "width": 632,
+            "height": 368
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "View  Coupon",
+            "postback": {
+              "data": "{\"orgMsgId\":\"RCSJM110925_14486909\",\"orgMsgSendTime\":\"2025-09-11T14:13:46.536501Z\",\"campaignId\":\"\",\"postback\":\"RCSJM110925\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://relianceretail.com/JioMart/?jm100\u003d4324b70cf771454aef5e3bacf8eb9ccf",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

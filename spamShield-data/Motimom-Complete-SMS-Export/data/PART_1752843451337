@@ -1,0 +1,51 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "WEEKEND is HERE!",
+        "description": "Start off your weekend with FLAT 33% off on Pringles Potato Chips!\n\nGet it with Quick Free Home Delivery \u0026 Zero Extra Charges - only on JioMart!\n\n*T\u0026C Apply",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/334852147892/md7b8ybjbKT5r5vNtAAGhnTv",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 112850,
+          "height": "SHORT_HEIGHT",
+          "contentDescription": "cb23c279ab1a48a6b9e9b531c5a0e40b.jpg",
+          "dimensions": {
+            "width": 1440,
+            "height": 480
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Shop Now",
+            "postback": {
+              "data": "Shop Now||17thjuly_jiomart::2217527501491055213#3#2#0#0#ip-jiomartinfinito7xbr2saul-panel~~p7ih1436592ak9m913h7IL61#1752840088488#2617528400881864280"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://www.jiomart.com/sections/weekend-party-scroll?utm_source\u003dclevertap\u0026utm_medium\u003drcs\u0026utm_campaign\u003dg1p_crm_ind_bau_fmc_chips_18jul25_300",
+                "application": "browser"
+              }
+            }
+          }
+        }, {
+          "action": {
+            "displayText": "Explore other offers!",
+            "postback": {
+              "data": "Explore other offers!||17thjuly_jiomart::2217527501491055213#3#2#0#1#ip-jiomartinfinito7xbr2saul-panel~~p7ih1436592ak9m913h7IL61#1752840088488#2617528400881864280"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://www.jiomart.com/?tab\u003dgroceries\u0026utm_source\u003dclevertap\u0026utm_medium\u003drcs\u0026utm_campaign\u003dg1p_crm_ind_bau_gen_grocery_18jul25_301",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "Jackpot deals unlocked ⚡",
+        "description": "Time to upgrade your tech without breaking the bank.\n• Smartphones, TVs, appliances \u0026 more\n• Up to 85% off on hot picks\n• Lowest prices you’ll spot today 🔥🛒",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/mivp42ohpX6zCrohaWct1rrs",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 89675,
+          "height": "TALL_HEIGHT",
+          "contentDescription": "1764759235637.jpeg",
+          "dimensions": {
+            "width": 960,
+            "height": 720
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Shop Now!",
+            "postback": {
+              "data": "{\"orgMsgId\":\"RCS0151582_1053835869\",\"orgMsgSendTime\":\"2025-12-07T12:51:28.673887Z\",\"campaignId\":\"\",\"postback\":\"RCS0151582_BTN1\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://www.jiomart.com/sections/electronics-savings-sale?utm_source\u003drra\u0026utm_medium\u003drcs\u0026utm_campaign\u003dn1pg_crm_bau_cdi_ele_07dec25_502",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

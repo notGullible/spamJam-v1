@@ -1,0 +1,38 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "🎉 Join Free. 💸 Save More. 💳 Tata NeuCard is Here!",
+        "description": "Unlock Tata NeuCard—Zero Joining Fee, All Rewards 🎉\n\n 🔥 10% off Zomato \u0026 other top brands\n 💳 1.5% savings on every UPI payment\n ✅ 4 months Spotify Premium + 30% off TAJ voucher\n ⏳ Hurry! Limited-time offer – Apply Now!",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/md46nq16NG1POUH3cqAUE9Le",
+          "mediaContentType": "image/png",
+          "mediaFileSize": 331498,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "1750417724610.png",
+          "dimensions": {
+            "width": 1274,
+            "height": 547
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Apply Now!",
+            "postback": {
+              "data": "{\"orgMsgId\":\"21481dd6-6ee4-41ac-8124-902de938fe68\",\"orgMsgSendTime\":\"2025-07-17T07:32:31.70329Z\",\"campaignId\":\"68789834fed30199af376901\",\"postback\":\"SA1L1C1\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://www.tataneu.com/v2/finance/creditcard/pdp/neucard?utm_source\u003dPartnerships_external\u0026utm_medium\u003dJBM\u0026utm_campaign\u003dMKT_ST-FS_HD-PRF_BS-NTT_PL-BOT_CH-AL_TP-PLC_DT-20250620_CT-NC_OJ-ACQ_LP-TN_BD-NCD_CO-NewPDP_Camp2UPI",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

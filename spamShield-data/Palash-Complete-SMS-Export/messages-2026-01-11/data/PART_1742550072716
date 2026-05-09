@@ -1,0 +1,38 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "Axis Bank ASAP Digital Salary Account",
+        "description": "Zero balance salary account with 100% digital journey and get 2X reward points. *T\u0026C apply.",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/m8fw90ekZqr48o4zykxHLWHg",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 124409,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "axis_bank_25.jpg",
+          "dimensions": {
+            "width": 1274,
+            "height": 546
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Apply Now",
+            "postback": {
+              "data": "{\"orgMsgId\":\"c7376b26-4f29-4ca9-9b6d-6b223b71b370\",\"orgMsgSendTime\":\"2025-03-21T09:41:12.951663Z\",\"campaignId\":\"67dcffaaa83099ddc1682ba1\",\"postback\":\"SA1L1C1\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://juno.axisbank.com/?utm_source\u003djioads\u0026utm_medium\u003dcpc\u0026utm_campaign\u003ddbg_salary_jio_jbm_jan25\u0026utm_content\u003djbm\u0026utm_term\u003dswiggy_offer",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "Streamer Showdown",
+        "description": "Watch the inaugural streamer showdown for EA Sports FC Mobile Witness the beautiful game of football",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/lnx0jtw35RDHp6xGab55juRz",
+          "mediaContentType": "image/png",
+          "mediaFileSize": 1023530,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "CardA EAcover.png",
+          "dimensions": {
+            "width": 1274,
+            "height": 546
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Wave Your Flag",
+            "postback": {
+              "data": "SA1L1C1"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://jiogames.page.link/dJJQ"
+              }
+            }
+          }
+        }, {
+          "reply": {
+            "displayText": "Explore JioGamesWatch",
+            "postback": {
+              "data": "SR1L1C1_GamesEA19102023"
+            }
+          }
+        }]
+      }
+    }
+  }
+}

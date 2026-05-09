@@ -1,0 +1,150 @@
+{
+  "message": {
+    "generalPurposeCardCarousel": {
+      "layout": {
+        "cardWidth": "MEDIUM_WIDTH"
+      },
+      "content": [{
+        "title": "A Plague Tale Innocence",
+        "description": "Find your way in a mysterious world. Start with 30 days free trial.",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/lv297fetkSCeXk82l5wJZOYP",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 60016,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "Card1.jpg",
+          "dimensions": {
+            "width": 676,
+            "height": 507
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Play Now",
+            "postback": {
+              "data": "SA1L1C1"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://jiogames.page.link/TCGM1",
+                "application": "BROWSER"
+              }
+            }
+          }
+        }]
+      }, {
+        "title": "Lords of the Fallen: Game of the Year Edition 2014",
+        "description": "Immerse into a world of intense battles. Explore 250+ games across multiple genres.",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/lv297femMhxkIXeJNXDLEZSW",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 77928,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "Card2.jpg",
+          "dimensions": {
+            "width": 676,
+            "height": 507
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Play Now",
+            "postback": {
+              "data": "SA2L1C2"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://jiogames.page.link/TCGM2",
+                "application": "BROWSER"
+              }
+            }
+          }
+        }]
+      }, {
+        "title": "The Surge",
+        "description": "Explore Sci-fi excellence at its best. Try our ever-evolving game library.",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/lv297feuPceERfwVkJ235qmA",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 77549,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "Card3.jpg",
+          "dimensions": {
+            "width": 676,
+            "height": 507
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Play Now",
+            "postback": {
+              "data": "SA3L1C3"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://jiogames.page.link/TCGM3",
+                "application": "BROWSER"
+              }
+            }
+          }
+        }]
+      }, {
+        "title": "GhostRunner",
+        "description": "High-octane unstoppable gameplay. No downloads, no game installations.",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/lv297festkgYYCtR3sfex4il",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 69376,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "Card4.jpg",
+          "dimensions": {
+            "width": 676,
+            "height": 507
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Play Now",
+            "postback": {
+              "data": "SA4L1C4"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://jiogames.page.link/TCGM4",
+                "application": "BROWSER"
+              }
+            }
+          }
+        }]
+      }, {
+        "title": "MotoGP 17",
+        "description": "Ace the race.. Play on android smartphones, Jio Set-top box and web browsers.",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/lv297feubRorgtzh8sGry4An",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 67840,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "Card5.jpg",
+          "dimensions": {
+            "width": 676,
+            "height": 507
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Play Now",
+            "postback": {
+              "data": "SA5L1C5"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://jiogames.page.link/TCGM5",
+                "application": "BROWSER"
+              }
+            }
+          }
+        }]
+      }]
+    }
+  }
+}

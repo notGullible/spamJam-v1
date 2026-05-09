@@ -1,0 +1,38 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "JioMart saves both Time and Money!",
+        "description": "Savour the best deals on Food \u0026 Beverages with Quick Free Home Delivery, Low Price Guarantee and Zero Extra Charges!",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/maqb28mxcPb8hCIIseUAIq4p",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 163527,
+          "height": "TALL_HEIGHT",
+          "contentDescription": "image-1747370091340.jpg",
+          "dimensions": {
+            "width": 1440,
+            "height": 720
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Shop Now",
+            "postback": {
+              "data": "{\"orgMsgId\":\"RCS16052025_34297415\",\"orgMsgSendTime\":\"2025-05-16T07:20:37.287308Z\",\"campaignId\":\"\",\"postback\":\"RCS16052025\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://www.jiomart.com/?tab\u003dlow-price-guarantee\u0026utm_source\u003drra\u0026utm_medium\u003drcs\u0026utm_campaign\u003dg1p_crm_ind_bau_fmc_grocery_16may25_157",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

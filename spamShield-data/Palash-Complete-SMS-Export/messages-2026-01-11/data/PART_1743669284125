@@ -1,0 +1,66 @@
+{
+  "message": {
+    "generalPurposeCardCarousel": {
+      "layout": {
+        "cardWidth": "MEDIUM_WIDTH"
+      },
+      "content": [{
+        "title": "Kickstart your fitness goals",
+        "description": "Move more, track smarter! JioFit keeps you motivated with real-time insights. Start your fitness journey today",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/m8zjils4NfkghRpCd7YMhtrM",
+          "mediaContentType": "image/png",
+          "mediaFileSize": 489582,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "JioFit_Card1_April02.png",
+          "dimensions": {
+            "width": 960,
+            "height": 647
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Download jiofit",
+            "postback": {
+              "data": "{\"orgMsgId\":\"473318f8-ac66-40b4-9d1b-51deab4a6129\",\"orgMsgSendTime\":\"2025-04-03T08:34:40.456683Z\",\"campaignId\":\"67ee09b78031c43b837ca61c\",\"postback\":\"SA1L1C1\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://play.google.com/store/apps/details?id\u003dcom.jio.jiofit\u0026referrer\u003dutm_source%3DJioRCS%26utm_medium%3Drcs_card_1%26utm_term%3Dtryjiofit%26utm_content%3Dtryjiofit%26utm_campaign%3Djiofit_download_card1%26anid%3Daarki%26aclid%3D%7Bclick_id%7D%26cp1%3D%7Bapp_id%7D",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }, {
+        "title": "Checkout FitHub",
+        "description": "Discover top health and fitness brands and unbeatable offers at FitHub! Your one-stop destination for all things fitness.",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/m8zjilsa75Aobgs7yTQ33GLu",
+          "mediaContentType": "image/png",
+          "mediaFileSize": 568684,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "JioFit_Card2_April02.png",
+          "dimensions": {
+            "width": 960,
+            "height": 647
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Checkout FitHub on Jiofit",
+            "postback": {
+              "data": "{\"orgMsgId\":\"473318f8-ac66-40b4-9d1b-51deab4a6129\",\"orgMsgSendTime\":\"2025-04-03T08:34:40.456726Z\",\"campaignId\":\"67ee09b78031c43b837ca61c\",\"postback\":\"SA2L1C2\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://play.google.com/store/apps/details?id\u003dcom.jio.jiofit\u0026referrer\u003dutm_source%3DJioRCS%26utm_medium%3Drcs_card_2%26utm_term%3Dtryjiofit%26utm_content%3Dtryjiofit%26utm_campaign%3Djiofit_download_card2%26anid%3Daarki%26aclid%3D%7Bclick_id%7D%26cp1%3D%7Bapp_id%7D",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }]
+    }
+  }
+}

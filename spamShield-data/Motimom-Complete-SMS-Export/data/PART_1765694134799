@@ -1,0 +1,37 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "The Mahindra Thar ROXX Premium SUV. Iconic Presence. Unmatched Performance",
+        "description": "Starting at ₹12.25 Lakhs, enjoy its refined comfort, advanced tech and commanding design. Built to elevate every moment comfort, tech, capability.\n\nSave more, with benefits up to 2 Lakhs*\n\n*T\u0026C Apply",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/micx94jypGVVRuKQ0C19C97u",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 141343,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "1763974972252.jpeg",
+          "dimensions": {
+            "width": 1274,
+            "height": 564
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Call Now",
+            "postback": {
+              "data": "{\"orgMsgId\":\"261577hPX4ce@2428@0\",\"orgMsgSendTime\":\"2025-12-14T06:35:31.488595Z\",\"campaignId\":\"2428\",\"postback\":\"SA1L1C1\"}"
+            },
+            "dialerAction": {
+              "dialPhoneNumber": {
+                "phoneNumber": "18002681966"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

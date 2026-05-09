@@ -1,0 +1,38 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "Offers you cannot miss this festive season!",
+        "description": "What makes this festival so special?\nIt’s your chance to win the biggest prizes with Croma Festival of Dreams!\n\nShop Electronics \u0026 stand a chance to win a Brand-new Tata Motors Car, Hero bike or Titan Watch!\n\nYou thought that was all? We have more!\nEnjoy up to ₹26,000* exchange benefits \n\nHurry! Head to your nearest Croma store and join in our 500+ stores celebrations.\n\nAnd once you shop, remember to collect an assured free gift with your purchase!\n\nT\u0026C apply  \nShop \u0026 Win contest not valid in Tamil Nadu.\nOffers valid only at stores.",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/334852147892/m2emsvm4MeKNZtZehIPl4tLY",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 133727,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "d61d2ce9db564e05a6a0642640757dda.jpg",
+          "dimensions": {
+            "width": 1440,
+            "height": 720
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Locate Nearest Store",
+            "postback": {
+              "data": "Locate Nearest Store||festeng2_rcs_18oct24::2217292330851874006#3#2#0#0#410175141019111904111629#1729316944889#2617293169441305732"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "http://1kx.in/QY7he5CTpP4",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

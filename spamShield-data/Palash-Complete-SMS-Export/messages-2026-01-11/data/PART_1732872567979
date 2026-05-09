@@ -1,0 +1,45 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL",
+        "imageAlignment": "LEFT"
+      },
+      "content": {
+        "description": "It\u0027s the perfect time to head to Pantaloons for some shopping...\r\nPantaloons Black Friday Sale is on till 01 Dec (Sunday)\r\n\r\nBuy 3 GET 50% OFF on select range\r\n\r\nTC",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/920082519307/m41ehmvdZfPgTcCQLdJkxhUq",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 105354,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "mediaFiles_1732799006_BFS_2_1440x720-updated-01.jpg",
+          "dimensions": {
+            "width": 1440,
+            "height": 720
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Shop online",
+            "postback": {
+              "data": "{\"clientId\":\"LMFoHqeePofdePR4\",\"postback\":\"{\\\"action\\\":\\\"url_action\\\",\\\"templateType\\\":\\\"rich_card\\\",\\\"postBackData\\\":\\\"Shop online\\\",\\\"action_index\\\":0,\\\"suggested_text\\\":\\\"Shop online\\\",\\\"msg_id\\\":\\\"7939df82-b1f6-4522-973a-dd661f934059\\\",\\\"a2p_msg_date\\\":\\\"2024-11-29T09:29:27.269\\\",\\\"template_id\\\":\\\"Wk35_RCS_BFS5\\\"}\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://bit.ly/3VdYdd0",
+                "application": "browser"
+              }
+            }
+          }
+        }, {
+          "reply": {
+            "displayText": "STOP",
+            "postback": {
+              "data": "{\"clientId\":\"LMFoHqeePofdePR4\",\"postback\":\"{\\\"action\\\":\\\"reply\\\",\\\"templateType\\\":\\\"rich_card\\\",\\\"postBackData\\\":\\\"STOP\\\",\\\"action_index\\\":1,\\\"suggested_text\\\":\\\"STOP\\\",\\\"msg_id\\\":\\\"7939df82-b1f6-4522-973a-dd661f934059\\\",\\\"a2p_msg_date\\\":\\\"2024-11-29T09:29:27.269\\\",\\\"template_id\\\":\\\"Wk35_RCS_BFS5\\\"}\"}"
+            }
+          }
+        }]
+      }
+    }
+  }
+}

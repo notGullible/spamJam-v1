@@ -1,0 +1,91 @@
+{
+  "message": {
+    "generalPurposeCardCarousel": {
+      "layout": {
+        "cardWidth": "MEDIUM_WIDTH"
+      },
+      "content": [{
+        "title": "Instant Cricket Games",
+        "description": "Just tap and play your favorite cricket games",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/loij7b0mZ7ITz4dinbdy7MgO",
+          "mediaContentType": "image/png",
+          "mediaFileSize": 381785,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "Instant Games.png",
+          "dimensions": {
+            "width": 676,
+            "height": 507
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Play Now",
+            "postback": {
+              "data": "SA1L1C1"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://jiogames.page.link/MJLi"
+              }
+            }
+          }
+        }]
+      }, {
+        "title": "cricHQ Fantasy Fever",
+        "description": "Chance to win daily Indian Cricket Official Merchandise",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/loij7b0mRnF8xjW4ZPuPedeL",
+          "mediaContentType": "image/png",
+          "mediaFileSize": 336618,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "Power Play.png",
+          "dimensions": {
+            "width": 676,
+            "height": 507
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Create Team",
+            "postback": {
+              "data": "SA1L1C2"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://jiogames.page.link/kqbJ"
+              }
+            }
+          }
+        }]
+      }, {
+        "title": "Arena Cricket Tournaments",
+        "description": "Compete in cricket games to win crowns \u0026 coupons",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/loij7b0hedgYsvLKjWHpamU0",
+          "mediaContentType": "image/png",
+          "mediaFileSize": 247742,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "Arena.png",
+          "dimensions": {
+            "width": 676,
+            "height": 507
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Join Tournaments",
+            "postback": {
+              "data": "SA1L1C3"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://jiogames.page.link/Vwva"
+              }
+            }
+          }
+        }]
+      }]
+    }
+  }
+}

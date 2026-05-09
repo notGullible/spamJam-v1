@@ -1,0 +1,39 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL",
+        "imageAlignment": "LEFT"
+      },
+      "content": {
+        "title": "BIRLA ESTATES – HADAPSAR, NR. SP INFOCITY.",
+        "description": "🏙️ Resort-Style Township.\n\n🌳 8 Acres of Lush Garden Podium with World-Class Amenities.\n\n🏡  Vastu Compliant Balcony Homes, Near Magarpatta \u0026 Pune’s Top IT Hubs.\n\n💰 Pre-Launch EOI Price.\n🛏️ 2 BHK – from ₹ 75 Lakhs*.\n🛏️ 3 BHK – from ₹ 99 Lakhs*.\n\n\n📲 Tap \"DOWNLOAD BROCHURE\" for details.\n\nTo unsubscribe, reply \"STOP\".",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/920082519307/mcy8oe4nJGDQSGm98eA7zIoH",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 134925,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "NLLOYEO6ARN5A8DHSCV6.jpg",
+          "dimensions": {
+            "width": 1440,
+            "height": 720
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "DOWNLOAD BROCHURE",
+            "postback": {
+              "data": "{\"clientId\":\"j3adWz3xNOoWzlTRKl\",\"postback\":\"{\\\"action\\\":\\\"url_action\\\",\\\"templateType\\\":\\\"rich_card\\\",\\\"postBackData\\\":\\\"433f703b-423a-436c-6b43-443c3a3c3f3a413b3b44433f706f3b6f_B\\\",\\\"action_index\\\":0,\\\"suggested_text\\\":\\\"DOWNLOAD BROCHURE\\\",\\\"msg_id\\\":\\\"j3adWz3xNOoWzlTRKl433f703b-423a-436c-6b43-443c3a3c3f3a413b3b44433f706f3b6f_B\\\",\\\"a2p_msg_date\\\":\\\"2025-07-11T04:31:20.488\\\",\\\"template_id\\\":\\\"brleste1107\\\"}\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://wa.link/birla-authorised",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

@@ -1,0 +1,133 @@
+{
+  "message": {
+    "generalPurposeCardCarousel": {
+      "layout": {
+        "cardWidth": "MEDIUM_WIDTH"
+      },
+      "content": [{
+        "title": "#FestiveFomo ❤️ Zudio",
+        "description": "Diwali countdown is ON!\n🎯 Final days to grab your FANZ TREATS.\n👕 Over 95+ fresh Menswear styles to land this weekend.\nRush to your nearest Zudio store now!\n📲 Visit your nearest Zudio store \u0026 follow @MyZudio to stay ahead. 👇",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/mgss8di0HYjZIMftCvnUgbdq",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 292091,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "img_951.jpg",
+          "dimensions": {
+            "width": 1440,
+            "height": 1080
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Follow Now",
+            "postback": {
+              "data": "{\"orgMsgId\":\"6941220030\",\"orgMsgSendTime\":\"2025-10-17T12:38:31.942419Z\",\"campaignId\":\"\",\"postback\":\"{\\\"user_id\\\":364771,\\\"message_id\\\":\\\"6941220030\\\",\\\"campaign_id\\\":1,\\\"batch_id\\\":0,\\\"sourceId\\\":\\\"HTTP\\\",\\\"routeId\\\":364780,\\\"cardId\\\":1,\\\"communicationType\\\":\\\"CAROUSEL\\\",\\\"rcsTemplateId\\\":365253,\\\"attributes\\\":{\\\"isWebEng\\\":\\\"false\\\"},\\\"action\\\":{\\\"postBack\\\":{\\\"data\\\":\\\"[C1S1CRID]\\\"},\\\"plainText\\\":\\\"Follow Now\\\",\\\"openUrl\\\":{\\\"url\\\":\\\"https://www.instagram.com/reel/DPyrE3zEV_y/?utm_source\u003dig_web_copy_link\\u0026igsh\u003dMzRlODBiNWFlZA\u003d\u003d\\\"},\\\"shareLocation\\\":false}}\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://www.instagram.com/reel/DPyrE3zEV_y/?utm_source\u003dig_web_copy_link\u0026igsh\u003dMzRlODBiNWFlZA\u003d\u003d",
+                "application": "browser"
+              }
+            }
+          }
+        }, {
+          "action": {
+            "displayText": "Store Locator",
+            "postback": {
+              "data": "{\"orgMsgId\":\"6941220030\",\"orgMsgSendTime\":\"2025-10-17T12:38:31.942455Z\",\"campaignId\":\"\",\"postback\":\"{\\\"user_id\\\":364771,\\\"message_id\\\":\\\"6941220030\\\",\\\"campaign_id\\\":1,\\\"batch_id\\\":0,\\\"sourceId\\\":\\\"HTTP\\\",\\\"routeId\\\":364780,\\\"cardId\\\":1,\\\"communicationType\\\":\\\"CAROUSEL\\\",\\\"rcsTemplateId\\\":365253,\\\"attributes\\\":{\\\"isWebEng\\\":\\\"false\\\"},\\\"action\\\":{\\\"postBack\\\":{\\\"data\\\":\\\"[C1S2CRID]\\\"},\\\"plainText\\\":\\\"Store Locator\\\",\\\"openUrl\\\":{\\\"url\\\":\\\"https://www.zudio.com/apps/s/storelocators\\\"},\\\"shareLocation\\\":false}}\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://www.zudio.com/apps/s/storelocators",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }, {
+        "title": "#FestiveFomo ❤️ Zudio",
+        "description": "Last few days of FANZ TREATS at stores!\nStill figuring out your Diwali fit?\n🔥 95+ new Menswear drops land this weekend.\nSlide in for your last-minute festive fix before they’re gone!\nVisit your nearest Zudio store \u0026 follow @MyZudio to stay ahead. 👇",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/mgss8dhxNdsWE2momm6RGEp5",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 239599,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "img_e0c.jpg",
+          "dimensions": {
+            "width": 1440,
+            "height": 1080
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Follow Now",
+            "postback": {
+              "data": "{\"orgMsgId\":\"6941220030\",\"orgMsgSendTime\":\"2025-10-17T12:38:31.942479Z\",\"campaignId\":\"\",\"postback\":\"{\\\"user_id\\\":364771,\\\"message_id\\\":\\\"6941220030\\\",\\\"campaign_id\\\":1,\\\"batch_id\\\":0,\\\"sourceId\\\":\\\"HTTP\\\",\\\"routeId\\\":364780,\\\"cardId\\\":2,\\\"communicationType\\\":\\\"CAROUSEL\\\",\\\"rcsTemplateId\\\":365253,\\\"attributes\\\":{\\\"isWebEng\\\":\\\"false\\\"},\\\"action\\\":{\\\"postBack\\\":{\\\"data\\\":\\\"[C2S1CRID]\\\"},\\\"plainText\\\":\\\"Follow Now\\\",\\\"openUrl\\\":{\\\"url\\\":\\\"https://www.instagram.com/p/DP0had0kb0W/?utm_source\u003dig_web_copy_link\\u0026igsh\u003dMzRlODBiNWFlZA\u003d\u003d\\\"},\\\"shareLocation\\\":false}}\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://www.instagram.com/p/DP0had0kb0W/?utm_source\u003dig_web_copy_link\u0026igsh\u003dMzRlODBiNWFlZA\u003d\u003d",
+                "application": "browser"
+              }
+            }
+          }
+        }, {
+          "action": {
+            "displayText": "Store Locator",
+            "postback": {
+              "data": "{\"orgMsgId\":\"6941220030\",\"orgMsgSendTime\":\"2025-10-17T12:38:31.942763Z\",\"campaignId\":\"\",\"postback\":\"{\\\"user_id\\\":364771,\\\"message_id\\\":\\\"6941220030\\\",\\\"campaign_id\\\":1,\\\"batch_id\\\":0,\\\"sourceId\\\":\\\"HTTP\\\",\\\"routeId\\\":364780,\\\"cardId\\\":2,\\\"communicationType\\\":\\\"CAROUSEL\\\",\\\"rcsTemplateId\\\":365253,\\\"attributes\\\":{\\\"isWebEng\\\":\\\"false\\\"},\\\"action\\\":{\\\"postBack\\\":{\\\"data\\\":\\\"[C2S2CRID]\\\"},\\\"plainText\\\":\\\"Store Locator\\\",\\\"openUrl\\\":{\\\"url\\\":\\\"https://www.zudio.com/apps/s/storelocators\\\"},\\\"shareLocation\\\":false}}\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://www.zudio.com/apps/s/storelocators",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }, {
+        "title": "#FestiveFomo ❤️ Zudio",
+        "description": "Diwali countdown is ON!\n🎯 Final days to grab your FANZ TREATS.\n👕 Over 95+ fresh Menswear styles to land this weekend.\nRush to your nearest Zudio store now!\n📲 Visit your nearest Zudio store \u0026 follow @MyZudio to stay ahead. 👇",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/mgss8dn3Djdwukic2M2qzAUJ",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 359420,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "img_872.jpg",
+          "dimensions": {
+            "width": 1440,
+            "height": 1080
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Follow Now",
+            "postback": {
+              "data": "{\"orgMsgId\":\"6941220030\",\"orgMsgSendTime\":\"2025-10-17T12:38:31.942787Z\",\"campaignId\":\"\",\"postback\":\"{\\\"user_id\\\":364771,\\\"message_id\\\":\\\"6941220030\\\",\\\"campaign_id\\\":1,\\\"batch_id\\\":0,\\\"sourceId\\\":\\\"HTTP\\\",\\\"routeId\\\":364780,\\\"cardId\\\":3,\\\"communicationType\\\":\\\"CAROUSEL\\\",\\\"rcsTemplateId\\\":365253,\\\"attributes\\\":{\\\"isWebEng\\\":\\\"false\\\"},\\\"action\\\":{\\\"postBack\\\":{\\\"data\\\":\\\"[C3S1CRID]\\\"},\\\"plainText\\\":\\\"Follow Now\\\",\\\"openUrl\\\":{\\\"url\\\":\\\"https://www.instagram.com/myzudio/\\\"},\\\"shareLocation\\\":false}}\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://www.instagram.com/myzudio/",
+                "application": "browser"
+              }
+            }
+          }
+        }, {
+          "action": {
+            "displayText": "Store Locator",
+            "postback": {
+              "data": "{\"orgMsgId\":\"6941220030\",\"orgMsgSendTime\":\"2025-10-17T12:38:31.942802Z\",\"campaignId\":\"\",\"postback\":\"{\\\"user_id\\\":364771,\\\"message_id\\\":\\\"6941220030\\\",\\\"campaign_id\\\":1,\\\"batch_id\\\":0,\\\"sourceId\\\":\\\"HTTP\\\",\\\"routeId\\\":364780,\\\"cardId\\\":3,\\\"communicationType\\\":\\\"CAROUSEL\\\",\\\"rcsTemplateId\\\":365253,\\\"attributes\\\":{\\\"isWebEng\\\":\\\"false\\\"},\\\"action\\\":{\\\"postBack\\\":{\\\"data\\\":\\\"[C3S2CRID]\\\"},\\\"plainText\\\":\\\"Store Locator\\\",\\\"openUrl\\\":{\\\"url\\\":\\\"https://www.zudio.com/apps/s/storelocators\\\"},\\\"shareLocation\\\":false}}\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://www.zudio.com/apps/s/storelocators",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }]
+    }
+  }
+}

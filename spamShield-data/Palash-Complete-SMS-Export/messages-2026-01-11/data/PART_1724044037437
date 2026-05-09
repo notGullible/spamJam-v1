@@ -1,0 +1,53 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL",
+        "imageAlignment": "LEFT"
+      },
+      "content": {
+        "title": "RAKSHA BANDHAN PURNIMA| HARE KRISHNA | 1 Lakh Free meals",
+        "description": "Dear Well-wisher,\n\nOn this auspicious occasion of RAKSHA BANDHAN \u0026 SHRAVAN PURNIMA, we offer our humble prayers to Sri Sri Radha Krishna, seeking Their divine blessings of well-being, prosperity, and happiness for you and your loved ones.\n\nWe are delighted to share that ISKCON is distributing 1 lakh free meals to those in need from today till Sri Krishna Janmashtami. We invite you to join us in serving the community through ANNA-DAAN and other activities.\n\nTo support ANNA-DAAN, please visit www.iskconattapur.com/rakhi-purnima-seva\n\nSAVE TAX\n\nThank you for your kindness and generosity.\n\nYours in service,\nISKCON",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/920082519307/m00e7g87e0wPkXlPsprW0Wj4",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 220696,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "1ADPBP6YQ951FYGJF7TF.jpeg",
+          "dimensions": {
+            "width": 1440,
+            "height": 720
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "ANNA-DAAN",
+            "postback": {
+              "data": "{\"clientId\":\"Cn6b2pirtwj5g3Gz\",\"postback\":\"{\\\"action\\\":\\\"url_action\\\",\\\"templateType\\\":\\\"rich_card\\\",\\\"postBackData\\\":\\\"Opened Link\\\",\\\"action_index\\\":0,\\\"suggested_text\\\":\\\"ANNA-DAAN\\\",\\\"msg_id\\\":\\\"Cn6b2pirtwj5g3Gz23fb1756-a5c7-44f1-9d44-f91ddf5571a8\\\",\\\"a2p_msg_date\\\":\\\"2024-08-19T05:07:16.562\\\",\\\"template_id\\\":\\\"RAKSHA_BANDHAN_STP1\\\"}\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://www.iskconattapur.com/rakhi-purnima-seva",
+                "application": "browser"
+              }
+            }
+          }
+        }, {
+          "reply": {
+            "displayText": "PRAY FOR OUR FAMILY",
+            "postback": {
+              "data": "{\"clientId\":\"Cn6b2pirtwj5g3Gz\",\"postback\":\"{\\\"action\\\":\\\"reply\\\",\\\"templateType\\\":\\\"rich_card\\\",\\\"postBackData\\\":\\\"Please send family details to support@iskconattapur.com\\\",\\\"action_index\\\":1,\\\"suggested_text\\\":\\\"PRAY FOR OUR FAMILY\\\",\\\"msg_id\\\":\\\"Cn6b2pirtwj5g3Gz23fb1756-a5c7-44f1-9d44-f91ddf5571a8\\\",\\\"a2p_msg_date\\\":\\\"2024-08-19T05:07:16.562\\\",\\\"template_id\\\":\\\"RAKSHA_BANDHAN_STP1\\\"}\"}"
+            }
+          }
+        }, {
+          "reply": {
+            "displayText": "STOP / UNSUBSCRIBE",
+            "postback": {
+              "data": "{\"clientId\":\"Cn6b2pirtwj5g3Gz\",\"postback\":\"{\\\"action\\\":\\\"reply\\\",\\\"templateType\\\":\\\"rich_card\\\",\\\"postBackData\\\":\\\"Noted, Hare Krishna\\\",\\\"action_index\\\":2,\\\"suggested_text\\\":\\\"STOP / UNSUBSCRIBE\\\",\\\"msg_id\\\":\\\"Cn6b2pirtwj5g3Gz23fb1756-a5c7-44f1-9d44-f91ddf5571a8\\\",\\\"a2p_msg_date\\\":\\\"2024-08-19T05:07:16.562\\\",\\\"template_id\\\":\\\"RAKSHA_BANDHAN_STP1\\\"}\"}"
+            }
+          }
+        }]
+      }
+    }
+  }
+}

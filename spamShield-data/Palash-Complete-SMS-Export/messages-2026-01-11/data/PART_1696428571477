@@ -1,0 +1,37 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "Tune in to watch India\u0027s best BGMI teams vs. challengers!",
+        "description": "Don’t miss this epic BGMI showdown between professional teams and top challengers: \n- Top 16 BGMI teams \n- Best of six matches \n- INR 7.5 lakhs prize pool \n- 12 PM to 5 PM Live stream",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/ln4rrho9u3l16vb33ALRUxqb",
+          "mediaContentType": "image/png",
+          "mediaFileSize": 612333,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "jiogamesBgm.png",
+          "dimensions": {
+            "width": 1274,
+            "height": 546
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Watch now",
+            "postback": {
+              "data": "SA1L1C1"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://jiogames.page.link/9Sgs"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "Enjoy GST savings \u0026 more!",
+        "description": "Now, get a total benefit of up to Rs. 2.46 lakh \non the purchase of Mahindra XUV 3XO. \n\nIt’s everything you want \u0026 more. \nAct fast – Call Now! Grab the festive offer before it’s gone!           \n \nReply STOP to unsubscribe.",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/mgt3upouAybmAdNgADVa9iLt",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 127241,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "1760434089119.jpeg",
+          "dimensions": {
+            "width": 1274,
+            "height": 546
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Call Now",
+            "postback": {
+              "data": "{\"orgMsgId\":\"99655KiViLce@471@0\",\"orgMsgSendTime\":\"2025-10-19T07:31:40.929281Z\",\"campaignId\":\"471\",\"postback\":\"SA1L1C1\"}"
+            },
+            "dialerAction": {
+              "dialPhoneNumber": {
+                "phoneNumber": "18002686030"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

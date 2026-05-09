@@ -1,0 +1,38 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "✨Ghar ka Glow-Up, Budget Mein!",
+        "description": "HOME20 lagao \u0026 ₹149+ par seedha ₹50 OFF pao! Kitchenware, décor \u0026 storage ki mast deals JioMart par waiting. Jaldi tap karo, paisa bachao! 💸🏠",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/mixaxeqqmolZhRKQbA4euy0u",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 79720,
+          "height": "TALL_HEIGHT",
+          "contentDescription": "1765201819878.jpeg",
+          "dimensions": {
+            "width": 960,
+            "height": 720
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Shop Now!",
+            "postback": {
+              "data": "{\"orgMsgId\":\"RCS0152061_1095358073\",\"orgMsgSendTime\":\"2025-12-09T10:21:50.677077Z\",\"campaignId\":\"\",\"postback\":\"RCS0152061_BTN1\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://www.jiomart.com/sections/gm-mega-loot?utm_source\u003drra\u0026utm_medium\u003drcs\u0026utm_campaign\u003dn1pg_crm_jioutsav_coupon_central_09dec25_113",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

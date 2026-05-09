@@ -1,0 +1,38 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "For anyone born between 1975–2000, retirement planning starts now.",
+        "description": "₹10K per month can grow into a ₹2.8 Crore pension fund.\nBuilt on 22.3% benchmark returns for consistent long-term growth.\n\nTax-efficient and dividend-focused to maximize value.\nChoose Axis Max Life ULIPs and invest wisely for the future.  ",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/mjwdmg4ky9k8tPrEDw5e6viM",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 127475,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "1764841578337.jpeg",
+          "dimensions": {
+            "width": 1274,
+            "height": 546
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Buy Now",
+            "postback": {
+              "data": "{\"orgMsgId\":\"38825eY3grce@3375@0\",\"orgMsgSendTime\":\"2026-01-07T04:51:10.011896Z\",\"campaignId\":\"3375\",\"postback\":\"SA1L1C1\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://jfxv.akamaized.net/JBMCampaigns/userAgent/urlrd5.html?m\u003dUKXqPd5KNaXUvNzSd5u5VEZKZRlIzTZ149R4nmEtAauO+pQCVNZsQn0\u003d\u0026rv\u003daHR0cHM6Ly93d3cuYXhpc21heGxpZmUuY29tL2ludmVzdG1lbnQtcGxhbnMvaW52ZXN0bWVudC1jYWxjdWxhdG9yP3V0bUNvZGU9MTQzNzEyNjcyJnV0bV9zb3VyY2U9UGFydG5lcnNoaXBfSmlvX1NhdmluZ3MmdXRtX21lZGl1bT1TdGF0aWNCYW5uZXImdXRtX2NvbnRlbnQ9TWVzc2FnZSZ1dG1fdGhlbWU9VUxJUCZ1dG1fdGVybT1TdGF0aWNfUlNDZWxlYl9CU0U1MDBfVGh1bWJzdXBfMDQxMjI1\u0026lak\u003doiruhndkjdhteosjysj",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

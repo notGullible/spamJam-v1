@@ -1,0 +1,38 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "Mega Fashion Deals You’ll Love 😍",
+        "description": "🔥 Lowest prices doing the most, min 50-90% Off\n👕 T-shirts, kurtis, dresses \u0026 more\n💃 Everyday fits + party-ready picks\n⚡ Blink once, deals disappear",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/mkuq3ireFjKj8yNEpv95rF6u",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 104825,
+          "height": "TALL_HEIGHT",
+          "contentDescription": "1769191431430.jpeg",
+          "dimensions": {
+            "width": 960,
+            "height": 720
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Shop Now!",
+            "postback": {
+              "data": "{\"orgMsgId\":\"RCS0156620_1684348894\",\"orgMsgSendTime\":\"2026-01-26T08:47:53.378933Z\",\"campaignId\":\"\",\"postback\":\"RCS0156620_BTN1\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://www.jiomart.com/c/fashion/best-deals/janrdall_1/45535?utm_source\u003drra\u0026utm_medium\u003drcs\u0026utm_campaign\u003dn1pg_crm_bau_fsh_gen_26jan26_544",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

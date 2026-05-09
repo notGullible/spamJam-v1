@@ -1,0 +1,51 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "JioMotive-Biggest Price Drop Ever. Get yours at just ₹3499 Only!",
+        "description": "Wifi Inside Car, 4G GPS Tracking, Car Security- JioMotive has all covered!",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/md44fn7kc4jdLOYMR0mRk1Os",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 109882,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "1751957797445.jpeg",
+          "dimensions": {
+            "width": 1274,
+            "height": 546
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Buy JioMotive on Amazon",
+            "postback": {
+              "data": "{\"orgMsgId\":\"71abd523-050e-4e6c-b978-6813ab6e86dd\",\"orgMsgSendTime\":\"2025-07-15T06:19:01.189649Z\",\"campaignId\":\"6875edd7fed30199af446bba\",\"postback\":\"SA1L1C1\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://t.ly/Y0O3c",
+                "application": "browser"
+              }
+            }
+          }
+        }, {
+          "action": {
+            "displayText": "Know More",
+            "postback": {
+              "data": "{\"orgMsgId\":\"71abd523-050e-4e6c-b978-6813ab6e86dd\",\"orgMsgSendTime\":\"2025-07-15T06:19:01.189673Z\",\"campaignId\":\"6875edd7fed30199af446bba\",\"postback\":\"SA2L1C1\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://www.jio.com/jcms/jiomotive/",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

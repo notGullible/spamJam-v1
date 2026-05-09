@@ -1,0 +1,38 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "🚨 Breaking News! 0% GST on Term Insurance",
+        "description": "Earning above ₹10 Lakhs? This Axis Max Life plan is made for you:\n\n💸 Get 100% Premium Back\n⚡ 3-Hour Claim Settlement\n🛡️ ₹1 Crore Cover @ ₹578/month\n💼 Extra 15% OFF for salaried professionals\n📈 Save up to ₹54,600 in tax every year\n\n👉 Secure Your Cover Today – Limited Period Offer",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/mhvm0g6nFQHob6lKxIcT4l1Y",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 219412,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "1759991034270.jpeg",
+          "dimensions": {
+            "width": 1274,
+            "height": 546
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Get Quote",
+            "postback": {
+              "data": "{\"orgMsgId\":\"86627miO67ce@1392@0\",\"orgMsgSendTime\":\"2025-11-18T02:41:26.950618Z\",\"campaignId\":\"1392\",\"postback\":\"SA1L1C1\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://jfxv.akamaized.net/JBMCampaigns/userAgent/urlrd5.html?m\u003dcszeA2DmkTBv4kVoeNYKy9RCMEdKzdtcbiL9PSIiowiznBan+hC1ml4\u003d\u0026rv\u003daHR0cHM6Ly93d3cuYXhpc21heGxpZmUuY29tL3Rlcm0taW5zdXJhbmNlLXBsYW5zL3ByZW1pdW0tY2FsY3VsYXRvcj91dG1Db2RlPTE0MzcxMjY2NCZ1dG1fc291cmNlPVBhcnRuZXJzaGlwX0ppbyZ1dG1fbWVkaXVtPVJDUyZ1dG1fY2FtcGFpZ249VGllcjEmdXRtX2NvbnRlbnQ9QkZTSSZ1dG1fdGhlbWU9MkNyb3JlJnV0bV90ZXJtPTg3Nl8yQ3JfWmVyb0dTVF9SU18zMDEwMjU\u003d\u0026lak\u003doiruhndkjdhteosjysj",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

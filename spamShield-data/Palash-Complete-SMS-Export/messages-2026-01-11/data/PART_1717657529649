@@ -1,0 +1,52 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL",
+        "imageAlignment": "LEFT"
+      },
+      "content": {
+        "title": "✨Congratulations !!! You have unlocked limit upto 3Lacs on Bajaj Finserv Insta EMI Card 💳✨",
+        "description": "Get Bajaj Finserv Insta EMI Card and avail multiple benefits: \n✅Limit upto 3 Lacs💰 \n✅ Shop Online on leading E-commerce sites like Amazon/Flipkart/MakeMyTrip. \n✅ Insta EMI Card accepted across all leading brands: Vijay sales, chroma, Reliance Digital, Bajaj Electronics, Home Town.",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/920082519307/lwrr1u2sWK4aft0g75fFvclk",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 101573,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "RU7HIIAMEKKM6UAS3HI4.jpg",
+          "dimensions": {
+            "width": 1440,
+            "height": 720
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "GET IT NOW",
+            "postback": {
+              "data": "{\"clientId\":\"4Mo4kKmCYeM7Zfbw\",\"postback\":\"{\\\"action\\\":\\\"url_action\\\",\\\"templateType\\\":\\\"rich_card\\\",\\\"postBackData\\\":\\\"3f6b426b-6f3d-3e40-403f-443c3a3c3e3a403a40445f433a3f41\\\",\\\"action_index\\\":0,\\\"suggested_text\\\":\\\"GET IT NOW\\\",\\\"msg_id\\\":\\\"4Mo4kKmCYeM7Zfbw3f6b426b-6f3d-3e40-403f-443c3a3c3e3a403a40445f433a3f41\\\",\\\"a2p_msg_date\\\":\\\"2024-06-06T07:05:29.147\\\",\\\"template_id\\\":\\\"pmg_rcs_ft_13\\\"}\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://www.bajajfinserv.in/webform/emicard/login?utm_source\u003dPMG\u0026utm_medium\u003dRCS\u0026utm_campaign\u003dpmg_rcs_ft_13",
+                "application": "browser"
+              }
+            }
+          }
+        }, {
+          "action": {
+            "displayText": "KNOW MORE",
+            "postback": {
+              "data": "{\"clientId\":\"4Mo4kKmCYeM7Zfbw\",\"postback\":\"{\\\"action\\\":\\\"url_action\\\",\\\"templateType\\\":\\\"rich_card\\\",\\\"postBackData\\\":\\\"3f6b426b-6f3d-3e40-403f-443c3a3c3e3a403a40445f433a3f41\\\",\\\"action_index\\\":1,\\\"suggested_text\\\":\\\"KNOW MORE\\\",\\\"msg_id\\\":\\\"4Mo4kKmCYeM7Zfbw3f6b426b-6f3d-3e40-403f-443c3a3c3e3a403a40445f433a3f41\\\",\\\"a2p_msg_date\\\":\\\"2024-06-06T07:05:29.147\\\",\\\"template_id\\\":\\\"pmg_rcs_ft_13\\\"}\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://www.bajajfinserv.in/webform/emicard/login?utm_source\u003dPMG\u0026utm_medium\u003dRCS\u0026utm_campaign\u003dpmg_rcs_ft_13",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

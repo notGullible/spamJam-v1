@@ -1,0 +1,38 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "Special ₹40 discount, just for you! 💸\nWho will win Rohit Sharma\u0027s Lamborghini? 🏎️",
+        "description": "🟣 KKR vs RCB 🔴\nFirst Prize - ₹3 Crore\n\nJoin before 7:30 PM today 🕢",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/334852147892/m8k2xjl9UiuRRZFjjkcxaBRE",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 155837,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "20edfed1a4a04d2fa380d311cc35202a.jpg",
+          "dimensions": {
+            "width": 1440,
+            "height": 720
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "PLAY NOW",
+            "postback": {
+              "data": "PLAY NOW||220325_rcsret_eng40x::2217426349741223057#3#2#0#0#410134850322162100300883#1742642767042#2617426427671654184"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "http://1kx.in/SbkIu8iEu3f",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

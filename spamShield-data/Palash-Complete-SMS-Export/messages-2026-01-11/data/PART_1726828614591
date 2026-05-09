@@ -1,0 +1,45 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "🤩 Electronics repair starting at just Rs. 119*",
+        "description": "Yes! Only with Reliance resQ!  \n\n✅ We are the trusted experts to repair and service your favourite electronics.  \n\nTV, Refrigerator, Water Purifier, Laptop, Washing Machine, AC, Microwave Oven, Kitchen Appliances and more. \n\n*T\u0026C apply ",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/m1aas26y0dboDbnlP5bQ8b3Z",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 133339,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "resq_new.jpg",
+          "dimensions": {
+            "width": 1274,
+            "height": 546
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Book A Service",
+            "postback": {
+              "data": "SA1L1C1"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://onelink.to/knhs6r",
+                "application": "browser"
+              }
+            }
+          }
+        }, {
+          "reply": {
+            "displayText": "Explore Now",
+            "postback": {
+              "data": "SR1L1C1"
+            }
+          }
+        }]
+      }
+    }
+  }
+}

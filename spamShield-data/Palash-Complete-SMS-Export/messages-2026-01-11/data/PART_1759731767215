@@ -1,0 +1,38 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "Groceries \u0026 More in 10 Mins",
+        "description": "Order groceries, snacks \u0026 more. Delivered in 10 Mins",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/mgeqsze5YnjEDmwRh4eTP6oN",
+          "mediaContentType": "image/png",
+          "mediaFileSize": 931381,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "1757062546432.png",
+          "dimensions": {
+            "width": 1274,
+            "height": 546
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Order Now",
+            "postback": {
+              "data": "{\"orgMsgId\":\"21798be9-bb15-4cf3-aaf8-8aceb2d6bbeb\",\"orgMsgSendTime\":\"2025-10-06T06:22:45.736663Z\",\"campaignId\":\"68e34e78a4497dc16b697d1d\",\"postback\":\"SA1L1C1\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://go.onelink.me/3931437742/1rznkdul",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

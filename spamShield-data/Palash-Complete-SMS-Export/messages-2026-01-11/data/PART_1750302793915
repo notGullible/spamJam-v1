@@ -1,0 +1,38 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "યોગ્ય સમયે યોગ્ય પગલું, જેથી વધે ઉત્પાદન.",
+        "description": "JioKrishi પાસેથી જાણો - તમારા પાક માટે ક્યારે, કેટલું અને કેવી રીતે યોગ્ય નિર્ણય લેવા.",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/mbyus4nt5mm5Za0FIkCHapdR",
+          "mediaContentType": "image/png",
+          "mediaFileSize": 703491,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "1749464733988.png",
+          "dimensions": {
+            "width": 1274,
+            "height": 546
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Download",
+            "postback": {
+              "data": "{\"orgMsgId\":\"1f617bb3-3b2d-4d78-b24e-a5a218995e67\",\"orgMsgSendTime\":\"2025-06-19T03:13:13.503585Z\",\"campaignId\":\"6852dff3fed30199af85b5a9\",\"postback\":\"SA1L1C1\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://bit.ly/4cK5Wqo",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

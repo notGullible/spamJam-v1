@@ -1,0 +1,94 @@
+{
+  "message": {
+    "generalPurposeCardCarousel": {
+      "layout": {
+        "cardWidth": "MEDIUM_WIDTH"
+      },
+      "content": [{
+        "title": "રુકાવટ વગર યુટ્યુબનો લાભ મેળવો ફક્ત JioSphere પર.",
+        "description": "હવે Jiosphereના વેબ એપ સાથે એડ ફ્રી યુટ્યુબનો લાભ મેળવો.",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/m1uobgv2rktwaPHAKlegkx6i",
+          "mediaContentType": "image/png",
+          "mediaFileSize": 582901,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "Card1.png",
+          "dimensions": {
+            "width": 960,
+            "height": 647
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "હવે જુઓ",
+            "postback": {
+              "data": "{\"orgMsgId\":\"865cd111-660c-4996-b13c-95016be64637\",\"orgMsgSendTime\":\"2024-10-15T08:22:32.991154Z\",\"campaignId\":\"670e1229f8edacc41cb3225f\",\"postback\":\"SA1L1C1\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://jiosphere.page.link/RCSPWA",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }, {
+        "title": "તમારા ડેટાને ઑનલાઇન સુરક્ષિત રાખો.",
+        "description": "JioSphere VPN સાથે ઇન્ટરનેટ સર્ફ કરો, કોઈપણ ત્રીજા પક્ષના ટ્રેકરથી પ્રવૃત્તિ ટ્રેક થયા વિના. ",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/m1uobguymuE1J68oIRO4p2v6",
+          "mediaContentType": "image/png",
+          "mediaFileSize": 509014,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "Card2.png",
+          "dimensions": {
+            "width": 960,
+            "height": 647
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "ડાઉનલોડ કરો",
+            "postback": {
+              "data": "{\"orgMsgId\":\"865cd111-660c-4996-b13c-95016be64637\",\"orgMsgSendTime\":\"2024-10-15T08:22:32.991158Z\",\"campaignId\":\"670e1229f8edacc41cb3225f\",\"postback\":\"SA2L1C2\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://jiosphere.page.link/RCSVPN",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }, {
+        "title": "હવે ગુજરાતી ભાષામા ઈન્ટરનેટ બ્રાઉઝ કરો.",
+        "description": "JioSphere પર તમારી મનપસંદ વેબસાઇટ ગુજરાતી મા વાપરો.",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/m1uobgv2rktwaPHAKlegkx6i",
+          "mediaContentType": "image/png",
+          "mediaFileSize": 582901,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "Card1.png",
+          "dimensions": {
+            "width": 960,
+            "height": 647
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "હવે વાપર",
+            "postback": {
+              "data": "{\"orgMsgId\":\"865cd111-660c-4996-b13c-95016be64637\",\"orgMsgSendTime\":\"2024-10-15T08:22:32.991159Z\",\"campaignId\":\"670e1229f8edacc41cb3225f\",\"postback\":\"SA3L1C3\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://jiosphere.page.link/RCSLang",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }]
+    }
+  }
+}

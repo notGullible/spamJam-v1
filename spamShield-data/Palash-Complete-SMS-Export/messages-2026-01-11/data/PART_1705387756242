@@ -1,0 +1,68 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "JioMotive- Track your car anytime, anywhere!",
+        "description": "The Smartest Upgrade for your car",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/lresrkzdrTolSSivZUPBwOWt",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 683139,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "MainCard.jpg",
+          "dimensions": {
+            "width": 5308,
+            "height": 2275
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Buy JioMotive on JioMart",
+            "postback": {
+              "data": "SA1L1C1"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://t.ly/JNsHy"
+              }
+            }
+          }
+        }, {
+          "action": {
+            "displayText": "Buy JioMotive on Amazon",
+            "postback": {
+              "data": "SA2L1C1"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://t.ly/Y0O3c"
+              }
+            }
+          }
+        }, {
+          "action": {
+            "displayText": "Learn More",
+            "postback": {
+              "data": "SA3L1C1"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://www.jio.com/jcms/jiomotive/"
+              }
+            }
+          }
+        }, {
+          "reply": {
+            "displayText": "Explore Benefits",
+            "postback": {
+              "data": "SR1L1C1"
+            }
+          }
+        }]
+      }
+    }
+  }
+}

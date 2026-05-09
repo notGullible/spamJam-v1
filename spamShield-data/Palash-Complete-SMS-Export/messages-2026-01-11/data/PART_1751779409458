@@ -1,0 +1,39 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL",
+        "imageAlignment": "LEFT"
+      },
+      "content": {
+        "title": "Sell Your Car with Ease from Anywhere!",
+        "description": "-Get free Car Inspection from Home\r\n-Get free RC Transfer\r\n-Get Hassle-Free Documentation\r\n-Get Paid Instantly!",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/920082519307/mbvq7gf51eZgyHq7bm79OO2H",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 102839,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "8844_6236411e2867bd6916e23b8927528fdf.jpeg",
+          "dimensions": {
+            "width": 1280,
+            "height": 640
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Sell Now",
+            "postback": {
+              "data": "{\"clientId\":\"7c7yaFe8mJVRBtFI\",\"postback\":\"{\\\"action\\\":\\\"url_action\\\",\\\"templateType\\\":\\\"rich_card\\\",\\\"postBackData\\\":\\\"Custom\\\",\\\"action_index\\\":0,\\\"suggested_text\\\":\\\"Sell Now\\\",\\\"msg_id\\\":\\\"7c7yaFe8mJVRBtFIEjq0WKOa26_499243_78172_9816920\\\",\\\"a2p_msg_date\\\":\\\"2025-07-06T05:23:28\\\",\\\"template_id\\\":\\\"Cars24_SellCar_1\\\"}\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://vl.gl/s/Ejq0WKOa26",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

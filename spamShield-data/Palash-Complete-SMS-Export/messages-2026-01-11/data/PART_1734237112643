@@ -1,0 +1,38 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "Win upto Rs10 Lakh!",
+        "description": "Play now and get a chance to win a Thar, Bullet or an iPhone!",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/m46zp47mxyeSjX5shDDorUlL",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 139659,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "richcard.jpg",
+          "dimensions": {
+            "width": 1274,
+            "height": 546
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Install Now",
+            "postback": {
+              "data": "{\"orgMsgId\":\"6396af99-7111-4239-ad51-71f50d68fe2e\",\"orgMsgSendTime\":\"2024-12-15T04:31:49.098401Z\",\"campaignId\":\"675bf89b7511bcb16af89549\",\"postback\":\"SA1L1C1\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://app.appsflyer.com/in.ludo.supremegold-Website?pid\u003djioads_int\u0026af_r\u003dhttps%3A%2F%2Fwww.zupee.com%2Fdownloads%2Fls6\u0026c\u003dJioAds_RCS_CPC_Online_Transactors\u0026af_click_lookback\u003d7d\u0026clickid\u003d%7Bcid%7D",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

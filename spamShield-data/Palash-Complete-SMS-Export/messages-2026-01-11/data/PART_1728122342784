@@ -1,0 +1,37 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "Your multi-utility notebook",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/m1iua6izSiuRDnRsqtrYDtLD",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 113698,
+          "height": "TALL_HEIGHT",
+          "contentDescription": "jiobook_sep26.jpg",
+          "dimensions": {
+            "width": 960,
+            "height": 634
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Buy Now",
+            "postback": {
+              "data": "6700199373cdcca2a9bbfce8$$SA1L1C1"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://www.amazon.in/JioBook-Octa-Core-LPDDR4-JioOS-Expandable/dp/B0CKX9PY1H",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

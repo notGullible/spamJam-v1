@@ -1,0 +1,37 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "BLACK FRIDAY SALE! 70% OFF on top brands",
+        "description": "Time to go gaga over Gas, Steve Madden, GAP, M\u0026S \u0026 Ritu Kumar 💗",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/lpi4tv8idnmXHw04NzU5Q5tp",
+          "mediaContentType": "image/png",
+          "mediaFileSize": 586941,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "RCS.png",
+          "dimensions": {
+            "width": 1274,
+            "height": 448
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Explore Now",
+            "postback": {
+              "data": "SA1L1C1"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://www.ajio.com/s/spl30-4653-48051?utm_source\u003dpromo\u0026utm_medium\u003dsms\u0026utm_campaign\u003dSMS-RCS_d-27112023_JIO_All_blackfriday"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

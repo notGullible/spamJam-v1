@@ -1,0 +1,38 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "LIMITED TIME OFFER!",
+        "description": "This Independence Day, don\u0027t miss out on Croma\u0027s exclusive early bird freedom offers! ⏰\n\nUSE CODE CCL6V7625K NOW\n* Enjoy UNLIMITED 10% DISCOUNT on Smart TVs and Home Appliances\n* Get UNLIMITED 5% INSTANT CASHBACK on bank cards\n\nOR USE CODE CCLBGKYSPLAP5P\n* Receive UNLIMITED 5% INSTANT DISCOUNT\n* Plus, get 5% INSTANT CASHBACK up to ₹3,000 on Laptops and up to ₹1000 on Smartphones\n\nUNBELIEVABLE DEALS YOU CANNOT MISS:\n* 55-inch UHD Smart LED TV starting at just ₹999/month\n* AI Smartphones from ₹29,999\n* Gaming Laptop 13Gi5 starting at ₹59,990\n\nHURRY! OFFERS VALID FOR A LIMITED TIME ONLY!\n\nVisit your nearest Croma store NOW and bring home happiness! There might be one just 10 minutes away! ⏱️\n\nT\u0026C Apply",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/920082519307/lzch5csdcMADgSug5yQVkZf1",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 147229,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "89D02XOXHW600KH14A17.jpeg",
+          "dimensions": {
+            "width": 1440,
+            "height": 720
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Locate nearest store",
+            "postback": {
+              "data": "{\"clientId\":\"h4DtbY38UtmAnCZD\",\"postback\":\"{\\\"action\\\":\\\"url_action\\\",\\\"templateType\\\":\\\"rich_card\\\",\\\"postBackData\\\":\\\"Locate nearest store\\\",\\\"action_index\\\":0,\\\"suggested_text\\\":\\\"Locate nearest store\\\",\\\"msg_id\\\":\\\"h4DtbY38UtmAnCZD410160940802190019387454\\\",\\\"a2p_msg_date\\\":\\\"2024-08-02T13:30:19.491\\\",\\\"template_id\\\":\\\"pre_independence_03\\\"}\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "http://1kx.in/SpYi4Y7k0hk",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

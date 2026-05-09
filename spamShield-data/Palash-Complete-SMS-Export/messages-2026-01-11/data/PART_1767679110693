@@ -1,0 +1,38 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "Open an EASY ACCESS Digital Savings A/c",
+        "description": "and get 25% cashback* on Ajio \u0026 Flipkart. *T\u0026C apply.",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/mj81xsbiFtxhyUPtRvUWwwzO",
+          "mediaContentType": "image/png",
+          "mediaFileSize": 172962,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "1765817769971.png",
+          "dimensions": {
+            "width": 1274,
+            "height": 546
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Book Now",
+            "postback": {
+              "data": "{\"orgMsgId\":\"05870baFO8ce@3345@0\",\"orgMsgSendTime\":\"2026-01-06T05:58:27.548694Z\",\"campaignId\":\"3345\",\"postback\":\"SA1L1C1\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://jfxv.akamaized.net/JBMCampaigns/userAgent/urlrd5.html?m\u003d49NKpRtnRz8EISboWDOZbvIsgmkZMdAHMFhIlf2DqrKFbEjcr9Urt0k\u003d\u0026rv\u003daHR0cHM6Ly9sZWFwLmF4aXMuYmFuay5pbi92ZXJpZmljYXRpb24/cXVlcnk9NWVlMzY1NDdjMGNlMGRkNmMwYTI4MTJkJnV0bV9zb3VyY2U9amlvJnV0bV9tZWRpdW09Y3BjJnV0bV9jYW1wYWlnbj1kYmdfZHNhX2ppb18xNG9jdDI0JnV0bV9jb250ZW50PWRzYV9jYWRpZ19jb2hvcnQmdXRtX3Rlcm09ZWFzeWFjY2VzczE\u003d\u0026lak\u003doiruhndkjdhteosjysj",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

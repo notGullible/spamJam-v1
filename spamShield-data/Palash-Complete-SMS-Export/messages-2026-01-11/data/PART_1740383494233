@@ -1,0 +1,66 @@
+{
+  "message": {
+    "generalPurposeCardCarousel": {
+      "layout": {
+        "cardWidth": "MEDIUM_WIDTH"
+      },
+      "content": [{
+        "title": "Take the Challenge, Transform Yourself!",
+        "description": "Push your limits, compete with others, and win big! Every challenge is a step closer to a healthier you. Are you ready?",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/m7ili0lgcabfeZcrn3OtNo3v",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 76685,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "CARD1.jpg",
+          "dimensions": {
+            "width": 960,
+            "height": 647
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Join Now on JioFit",
+            "postback": {
+              "data": "{\"orgMsgId\":\"f968eae4-87d6-4dac-9c55-ffa504bf42cc\",\"orgMsgSendTime\":\"2025-02-24T07:51:33.422805Z\",\"campaignId\":\"67bc1a65fe89efe1c163bce4\",\"postback\":\"SA1L1C1\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://play.google.com/store/apps/details?id\u003dcom.jio.jiofit\u0026referrer\u003dutm_source%3DJioRCS%26utm_medium%3Drcs_card_1%26utm_term%3Dtryjiofit%26utm_content%3Dtryjiofit%26utm_campaign%3Djiofit_download_card1%26anid%3Daarki%26aclid%3D%7Bclick_id%7D%26cp1%3D%7Bapp_id%7D",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }, {
+        "title": "Step Up to a Healthier You!",
+        "description": " JioFit helps you stay motivated, track every move, and win rewards. Fitness just got smarter and more exciting!",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/m7ili0lk2t1t0kFvgatqbB4e",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 77303,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "CARD2.jpg",
+          "dimensions": {
+            "width": 960,
+            "height": 647
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Download Now",
+            "postback": {
+              "data": "{\"orgMsgId\":\"f968eae4-87d6-4dac-9c55-ffa504bf42cc\",\"orgMsgSendTime\":\"2025-02-24T07:51:33.422835Z\",\"campaignId\":\"67bc1a65fe89efe1c163bce4\",\"postback\":\"SA2L1C2\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://play.google.com/store/apps/details?id\u003dcom.jio.jiofit\u0026referrer\u003dutm_source%3DJioRCS%26utm_medium%3Drcs_card_2%26utm_term%3Dtryjiofit%26utm_content%3Dtryjiofit%26utm_campaign%3Djiofit_download_card2%26anid%3Daarki%26aclid%3D%7Bclick_id%7D%26cp1%3D%7Bapp_id%7D",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }]
+    }
+  }
+}

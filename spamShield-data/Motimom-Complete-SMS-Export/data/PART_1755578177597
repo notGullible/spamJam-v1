@@ -1,0 +1,39 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL",
+        "imageAlignment": "LEFT"
+      },
+      "content": {
+        "title": "*₹11,001* Bonus – Just for You! 🃏",
+        "description": "Make your first move the winning one!\r\n\r\nGet up to *₹11,001* on RummyCircle with code *RCK11001*.\r\n\r\nDownload, play \u0026 win now!\r\n\r\n💸 Big Prizes | 🎯 Real Players | 🔒 Safe play\r\n\r\nT\u0026C apply.",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/920082519307/megzs7d9W0Rfb0kFnBpsN9g8",
+          "mediaContentType": "image/png",
+          "mediaFileSize": 1184161,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "9268_51c7c9802c4d3807febde5918152925e.png",
+          "dimensions": {
+            "width": 1440,
+            "height": 720
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Get Upto ₹11001",
+            "postback": {
+              "data": "{\"clientId\":\"j3h1hDrpHz0WLJXdoS\",\"postback\":\"{\\\"action\\\":\\\"url_action\\\",\\\"templateType\\\":\\\"rich_card\\\",\\\"postBackData\\\":\\\"Custom\\\",\\\"action_index\\\":0,\\\"suggested_text\\\":\\\"Get Upto ₹11001\\\",\\\"msg_id\\\":\\\"j3h1hDrpHz0WLJXdoS1TQ03lOJgr_528373_90890_7987050\\\",\\\"a2p_msg_date\\\":\\\"2025-08-19T04:36:12.522\\\",\\\"template_id\\\":\\\"Hindi_C2\\\"}\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://op2.in/s/1TQ03lOJgr",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

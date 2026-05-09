@@ -1,0 +1,150 @@
+{
+  "message": {
+    "generalPurposeCardCarousel": {
+      "layout": {
+        "cardWidth": "MEDIUM_WIDTH"
+      },
+      "content": [{
+        "title": "Quick groceries at your door",
+        "description": "Time is precious, enjoy quick delivery with no extra charges",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/m9wqjtv8sot0c7VRdMNBSUtT",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 169139,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "image-1745581199163.jpg",
+          "dimensions": {
+            "width": 1440,
+            "height": 720
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Click Here",
+            "postback": {
+              "data": "{\"orgMsgId\":\"RCS25142025_10588379\",\"orgMsgSendTime\":\"2025-04-25T13:23:46.018378Z\",\"campaignId\":\"\",\"postback\":\"RCS25142025\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://jiomart.page.link/cayx",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }, {
+        "title": "Beat the Heat",
+        "description": "Get Flat 20% Off on Thums Up with Quick Free Home Delivery",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/m9wqvu0dzN7UZ0bJFQz7mPU2",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 131783,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "image-1745577611879.jpg",
+          "dimensions": {
+            "width": 1440,
+            "height": 720
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Click Here",
+            "postback": {
+              "data": "{\"orgMsgId\":\"RCS25142025_10588379\",\"orgMsgSendTime\":\"2025-04-25T13:23:46.018403Z\",\"campaignId\":\"\",\"postback\":\"RCS25142025\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://jiomart.page.link/2RcS",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }, {
+        "title": "Daawat for Lunch",
+        "description": "Get Dawaat Rozana Basmati Rice (5 Kg) at Rs. 349",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/m9wqvu0eKSYHVyM51bh5NUhq",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 161092,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "image-1745577633219.jpg",
+          "dimensions": {
+            "width": 1440,
+            "height": 720
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Click Here",
+            "postback": {
+              "data": "{\"orgMsgId\":\"RCS25142025_10588379\",\"orgMsgSendTime\":\"2025-04-25T13:23:46.018414Z\",\"campaignId\":\"\",\"postback\":\"RCS25142025\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://jiomart.page.link/AMAK",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }, {
+        "title": "Crunchy savings in every bite",
+        "description": "Get Britannia Good day Cookies at Flat 33% Off",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/m9wqjtvcVETPZtt0Rfw28zmJ",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 153347,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "image-1745581199576.jpg",
+          "dimensions": {
+            "width": 1440,
+            "height": 720
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Click Here",
+            "postback": {
+              "data": "{\"orgMsgId\":\"RCS25142025_10588379\",\"orgMsgSendTime\":\"2025-04-25T13:23:46.018423Z\",\"campaignId\":\"\",\"postback\":\"RCS25142025\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://jiomart.page.link/4XhR",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }, {
+        "title": "Squeaky clean deals on soaps",
+        "description": "Get flat 33% off on Cinthol with Quick free home delivery",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/m9wqjtv87Gx4XwvCIa2KDSWa",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 137397,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "image-1745581199801.jpg",
+          "dimensions": {
+            "width": 1440,
+            "height": 720
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Click Here",
+            "postback": {
+              "data": "{\"orgMsgId\":\"RCS25142025_10588379\",\"orgMsgSendTime\":\"2025-04-25T13:23:46.018432Z\",\"campaignId\":\"\",\"postback\":\"RCS25142025\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://jiomart.page.link/Nva2",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }]
+    }
+  }
+}

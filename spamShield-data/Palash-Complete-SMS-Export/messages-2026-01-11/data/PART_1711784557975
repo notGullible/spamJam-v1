@@ -1,0 +1,39 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL",
+        "imageAlignment": "LEFT"
+      },
+      "content": {
+        "title": "#TATA IPL લાઈવ છે. પ્રાઇઝ પૂલ - 18.9 કરોડ🔥",
+        "description": "🥇પહેલું ઇનામ: રૂ 2 કરોડ + કાર 🚘\r\n🥈2જું ઇનામ: રૂ 10 લાખ + કાર 🚘\r\n🔟 10 વિજેતાઓ - દરરોજ 10 કાર 🚘\r\n\r\nતમારા વૉલેટમાં ₹1500 સુધીની રોકડ કિંમત મેળવો 🚨\r\n\r\nરમવા માટે નીચે ક્લિક કરો",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/920082519307/luam4urdmRRSAlepTVXfpm6s",
+          "mediaContentType": "image/png",
+          "mediaFileSize": 1535402,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "1_e8fe4c19c58e03502eefd41982acf7bf.png",
+          "dimensions": {
+            "width": 1440,
+            "height": 720
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Download Now",
+            "postback": {
+              "data": "{\"clientId\":\"Bb4tvjCjJa0q5via\",\"postback\":\"{\\\"action\\\":\\\"url_action\\\",\\\"templateType\\\":\\\"rich_card\\\",\\\"postBackData\\\":\\\"Custom\\\",\\\"action_index\\\":0,\\\"suggested_text\\\":\\\"Download Now\\\",\\\"msg_id\\\":\\\"Bb4tvjCjJa0q5viaQK50Jojz8q\\\",\\\"a2p_msg_date\\\":\\\"2024-03-30T07:42:36.428\\\",\\\"template_id\\\":\\\"My11Circle2703_5\\\"}\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://rbm.whistle.mobi/s/QK50Jojz8q",
+                "application": "BROWSER"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

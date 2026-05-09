@@ -1,0 +1,38 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "Open an EASY ACCESS Digital Saving Account",
+        "description": "and get ₹500 shopping voucher \u0026 exciting cashback offers.",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/mb4twlk5ZTmLBl68nbddnnPG",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 84437,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "1745820138354.jpeg",
+          "dimensions": {
+            "width": 1274,
+            "height": 546
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Open Now",
+            "postback": {
+              "data": "{\"orgMsgId\":\"84a2b59e-0ed8-4662-8731-4099d0df5150\",\"orgMsgSendTime\":\"2025-05-26T08:31:53.802159Z\",\"campaignId\":\"683426890d291d16d8dd57a4\",\"postback\":\"SA1L1C1\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://leap.axisbank.com/verification?query\u003d5ee36547c0ce0dd6c0a2812d\u0026utm_source\u003djio\u0026utm_medium\u003dcpc\u0026utm_campaign\u003ddbg_dsa_jio_richmedia_14oct24\u0026utm_content\u003ddsa_richmedia\u0026utm_term\u003deasyaccess1",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

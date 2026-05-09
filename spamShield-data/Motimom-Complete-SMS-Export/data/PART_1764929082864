@@ -1,0 +1,150 @@
+{
+  "message": {
+    "generalPurposeCardCarousel": {
+      "layout": {
+        "cardWidth": "MEDIUM_WIDTH"
+      },
+      "content": [{
+        "title": "Shaadi-ready fits 👗",
+        "description": "Get your perfect wedding look sorted today\n• Shop sarees \u0026 lehengas\n• Prices begin at ₹249\n• Use STYLE20 to save ₹50 on orders above ₹149 💛💃",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/misl3ihlnI8kViJ9pPPZvTuy",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 71502,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "1764757417325.jpeg",
+          "dimensions": {
+            "width": 676,
+            "height": 507
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Shop Now!",
+            "postback": {
+              "data": "{\"orgMsgId\":\"RCS0151545_1001232217\",\"orgMsgSendTime\":\"2025-12-05T10:04:39.250313Z\",\"campaignId\":\"\",\"postback\":\"RCS0151545_BTN1\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://www.jiomart.com/c/bestdeals/shaadi-spl-saree-and-leh/44898?utm_source\u003drra\u0026utm_medium\u003drcs\u0026utm_campaign\u003dn1pg_crm_bau_fsh_app_5dec25_626",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }, {
+        "title": "Kurta swag time 👔",
+        "description": "Step in looking suave and celebration-ready\n• Explore men’s kurtas\n• Prices begin at ₹219\n• Apply STYLE20 and get ₹50 off on orders ₹149+ 🕺✨",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/misl3ihzl90oAXlVa4MEIuge",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 54669,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "1764757418409.jpeg",
+          "dimensions": {
+            "width": 676,
+            "height": 507
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Shop Now!",
+            "postback": {
+              "data": "{\"orgMsgId\":\"RCS0151545_1001232217\",\"orgMsgSendTime\":\"2025-12-05T10:04:39.250335Z\",\"campaignId\":\"\",\"postback\":\"RCS0151545_BTN1\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://www.jiomart.com/c/fashion/best-deals/meth/44876?utm_source\u003drra\u0026utm_medium\u003drcs\u0026utm_campaign\u003dn1pg_crm_bau_fsh_gen_5dec25_627",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }, {
+        "title": "Mini stars ready ⭐",
+        "description": "Cute, comfy, and festive fits for every tiny trendsetter\n• Shop kids’ ethnic wear\n• Prices begin at ₹169\n• Use STYLE20 for ₹50 off on orders ₹149+ 🎉💛",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/misl3ihkZMmsEuR4dXrSRSPW",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 75221,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "1764757420490.jpeg",
+          "dimensions": {
+            "width": 676,
+            "height": 507
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Shop Now!",
+            "postback": {
+              "data": "{\"orgMsgId\":\"RCS0151545_1001232217\",\"orgMsgSendTime\":\"2025-12-05T10:04:39.250348Z\",\"campaignId\":\"\",\"postback\":\"RCS0151545_BTN1\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://www.jiomart.com/c/fashion/best-deals/ka-l1banner-ethnic/44727?utm_source\u003drra\u0026utm_medium\u003drcs\u0026utm_campaign\u003dn1pg_crm_bau_fsh_are_5dec25_628",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }, {
+        "title": "Bridal glow mode 💎",
+        "description": "Add that finishing touch your bridal look deserves\n• Jewellery sets \u0026 accessories\n• Prices begin at ₹129\n• Enter STYLE20 for ₹50 off on  orders above ₹149 💍💫",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/misl3ihlzJfJ5dUAIbtbdFEZ",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 57307,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "1764757422750.jpeg",
+          "dimensions": {
+            "width": 676,
+            "height": 507
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Shop Now!",
+            "postback": {
+              "data": "{\"orgMsgId\":\"RCS0151545_1001232217\",\"orgMsgSendTime\":\"2025-12-05T10:04:39.250359Z\",\"campaignId\":\"\",\"postback\":\"RCS0151545_BTN1\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://www.jiomart.com/c/bestdeals/jewelleryset_nov_19/44901?utm_source\u003drra\u0026utm_medium\u003drcs\u0026utm_campaign\u003dn1pg_crm_bau_fsh_fac_5dec25_629",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }, {
+        "title": "Footwear flair 💃",
+        "description": "Keep every step stylish through the wedding season\n• Explore wedding footwear\n• Prices begin at ₹179\n• Apply STYLE20 and save ₹50 on orders above ₹149 👠",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/misl3ihmuyJ8iAph3GfCf3IZ",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 49490,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "1764757423517.jpeg",
+          "dimensions": {
+            "width": 676,
+            "height": 507
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Shop Now!",
+            "postback": {
+              "data": "{\"orgMsgId\":\"RCS0151545_1001232217\",\"orgMsgSendTime\":\"2025-12-05T10:04:39.25037Z\",\"campaignId\":\"\",\"postback\":\"RCS0151545_BTN1\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://www.jiomart.com/c/fashion/best-deals/fw_wedding_nov/44786?category_level_4\u003dEthnic+Footwear\u0026category_level_4\u003dHeeled+Sandals\u0026category_level_4\u003dJuttis+%26+Mojris?utm_source\u003drra\u0026utm_medium\u003drcs\u0026utm_campaign\u003dn1pg_crm_bau_fsh_fow_5dec25_630",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }]
+    }
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "Daily winnings up to Rs 40 Crores",
+        "description": "Play Ludo for just Rs 1 and win upto Rs. 1 Lakh! Compete with 17.5 Crore+ Indians. Instant Cash Withdrawal",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/m1kc9p0tdwpHYMTiNqbRjSpN",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 151971,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "WinzoNew1.jpg",
+          "dimensions": {
+            "width": 1274,
+            "height": 546
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Download Now",
+            "postback": {
+              "data": "66fbbe7273cdcca2a9bbfc41$$SA1L1C1"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://winzo.onelink.me/Iytn?pid\u003djioplatfo8d_int\u0026af_siteid\u003d{publisher_id}\u0026c\u003dRCS\u0026af_sub_siteid\u003d{source}\u0026af_click_lookback\u003d7d\u0026clickid\u003d{click_id}",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

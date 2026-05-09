@@ -1,0 +1,38 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "Turn your breaks into game time.",
+        "description": "Play high-end PC games from the cloud with plans starting at ₹48 on JioGames. \n\nNo Downloads. No waiting. No Excuse.\nGear up, it’s game time!",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/mg95gyd5Qs1OQkLnzfh6JGgp",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 95981,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "1758618360175.jpeg",
+          "dimensions": {
+            "width": 1440,
+            "height": 480
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Starting at ₹48",
+            "postback": {
+              "data": "{\"orgMsgId\":\"92e5585d-3083-4b5a-9c65-66926398a090\",\"orgMsgSendTime\":\"2025-10-02T08:25:56.06155Z\",\"campaignId\":\"68de2a79979ecc6bf527fe3c\",\"postback\":\"SA1L1C1\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://www.jiogames.com/?utm_source\u003drcs2\u0026utm_medium\u003dsocial48\u0026utm_campaign\u003dbreak48",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

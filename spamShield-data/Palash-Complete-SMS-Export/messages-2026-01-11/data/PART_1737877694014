@@ -1,0 +1,39 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL",
+        "imageAlignment": "LEFT"
+      },
+      "content": {
+        "title": "Wide Ball Rule",
+        "description": "🏏 Test your cricket knowledge and join the Chennai Singams Fan Army!\nFollow us on Instagram at https://www.instagram.com/chennai_singams/, check out the question in the image, reply with the correct answer, and win exciting Singams goodies!",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/920082519307/m5perg2vnUHialvme4WbaZ5n",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 146244,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "J8GCX3ADMHEEYZE1Q0GH.jpg",
+          "dimensions": {
+            "width": 1440,
+            "height": 720
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Visit Insta page",
+            "postback": {
+              "data": "{\"clientId\":\"gLUvaDTsUjBs1Plh\",\"postback\":\"{\\\"action\\\":\\\"url_action\\\",\\\"templateType\\\":\\\"rich_card\\\",\\\"postBackData\\\":\\\"Visit Insta page\\\",\\\"action_index\\\":0,\\\"suggested_text\\\":\\\"Visit Insta page\\\",\\\"msg_id\\\":\\\"gLUvaDTsUjBs1Plhf8f909a8-dbb6-11ef-ae64-0a58a9feac02\\\",\\\"a2p_msg_date\\\":\\\"2025-01-26T07:48:00.369\\\",\\\"template_id\\\":\\\"Q1EngCamp\\\"}\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://www.instagram.com/chennai_singams/",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "Experience more rewards, comfort \u0026 style with your credit card - in every moment.",
+        "description": "🎁🛒 Earn 6X to 12X reward points using iShop, all year long!\n🌐🚗 Activation vouchers worth ₹2,700*\n🍏💰 Save up to ₹6,000* on Apple Products",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/mgrmq7q8xxpDwUJ15OM8OpBr",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 130263,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "1758782333562.jpeg",
+          "dimensions": {
+            "width": 960,
+            "height": 720
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Apply Now",
+            "postback": {
+              "data": "{\"orgMsgId\":\"32539MsmLtce@557@0\",\"orgMsgSendTime\":\"2025-10-21T08:37:12.622186Z\",\"campaignId\":\"557\",\"postback\":\"SA1L1C1\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://jfxv.akamaized.net/JBMCampaigns/userAgent/urlrd5.html?m\u003dH6j1Da/xiouPN9GmHv4puKIlC5Q5a2NID9XWpxjva4Z8iXqo4JdmSa0\u003d\u0026rv\u003daHR0cHM6Ly9jYW1wYWlnbnMuaWNpY2liYW5rLmNvbS9jcmVkaXQtY2FyZC9ub0ZlZS9pbmRleC5odG1sP3V0bV9tZWRpdW09UkNTJnV0bV9zb3VyY2U9SklPJnV0bV9jYW1wYWlnbj1DQ19BY3FfY3BjX1JDUy1KSU9fUEFOLUluZGlhX0hISVUtQ2xpY2tzLVByZW1pdW0tU2FwcGhpcm8tQ29ob3J0XzA5LTI1JnV0bV9hdWQ9UHJlbWl1bS1TYXBwaGlyby1Db2hvcnQmdXRtX2NoYW5uZWw9UkNTJnV0bV9jYW1wYWlnbnR5cGU9UkNTLUpJTyZ1dG1fY29udGVudD1TdGF0aWMtNi1zZXAtMjUmdXRtX3Rlcm09TkEmdXRtX21hdGNodHlwZT1OQSZ1dG1fcGxhY2VtZW50PU5BJnV0bV9hZGdyb3VwPU5BJnV0bV9sbXM9Q0NfQWNxX2NwY19SQ1MtSklPX1BBTi1JbmRpYV9ISElVLUNsaWNrcy1QcmVtaXVtLVNhcHBoaXJvLUNvaG9ydF8wOS0yNS1uYS1OQS1uYS1OQS1uYS1OQS1uYS1TdGF0aWMtNi1zZXAtMjUtbmEtUkNTLW5hLVJDUy1KSU8\u003d\u0026lak\u003doiruhndkjdhteosjysj",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

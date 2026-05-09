@@ -1,0 +1,37 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "Classic Example of Power.",
+        "description": "A legendary SUV that blends timeless character with sheer dominance.\n\nThis festive season, bring home the Scorpio Classic with:\n✅ GST benefit\n✅ Added benefits up to ₹75,000\n\nHurry! Request a call back now!",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/migras79bZz4DhJufeDEeNQF",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 168184,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "1764174189489.jpeg",
+          "dimensions": {
+            "width": 1274,
+            "height": 564
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Call Now",
+            "postback": {
+              "data": "{\"orgMsgId\":\"98008LiaxZce@2133@0\",\"orgMsgSendTime\":\"2025-12-07T04:46:38.063719Z\",\"campaignId\":\"2133\",\"postback\":\"SA1L1C1\"}"
+            },
+            "dialerAction": {
+              "dialPhoneNumber": {
+                "phoneNumber": "18002679929"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

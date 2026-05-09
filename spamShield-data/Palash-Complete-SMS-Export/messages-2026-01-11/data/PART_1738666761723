@@ -1,0 +1,39 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL",
+        "imageAlignment": "LEFT"
+      },
+      "content": {
+        "title": "Spend more. Earn more.",
+        "description": "Hi there,    \n\nYou know you get rewarded for travelling on Adani OneApp✨    \n\nEarn Adani OneApp Rewards on every eligible transaction at   \n\n🛍️ Duty Free Shopping  \n😋 Food \u0026 Beverages at Airport  \n🙏 Pranaam Meet \u0026 Greet Service  \n🅿️ Airport Car Parking  \n🚖 Airport Cabs  \n✈️ Flight Bookings  \n🚍 Bus Bookings  \n🚂 Train Bookings  \n🏩 Hotel Bookings and much more!    \n\nJust Book. Earn. Redeem.🤑  \n\n✨1 Reward \u003d ₹1✨  \n\nWait no more, start booking and start earning on Adani OneApp!",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/920082519307/m6jaikqjX2xBDUdiy2ZUnv5v",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 307931,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "YH523Y6ZV5JLVW1ZJX3Z.jpg",
+          "dimensions": {
+            "width": 3000,
+            "height": 1500
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Explore Adani OneApp",
+            "postback": {
+              "data": "{\"clientId\":\"XDBQI5jdSFDdT0rp\",\"postback\":\"{\\\"action\\\":\\\"url_action\\\",\\\"templateType\\\":\\\"rich_card\\\",\\\"postBackData\\\":\\\"reward_old_manifest\\\",\\\"action_index\\\":0,\\\"suggested_text\\\":\\\"Explore Adani OneApp\\\",\\\"msg_id\\\":\\\"XDBQI5jdSFDdT0rp37172254966868166784\\\",\\\"a2p_msg_date\\\":\\\"2025-02-04T10:59:20.385\\\",\\\"template_id\\\":\\\"reward_old_manifest\\\"}\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://weurl.co/IM7yvW",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "✨Free Home Delivery for you today !",
+        "description": "Get additional 25%* Off on your 𝗝𝗶𝗼𝗠𝗮𝗿𝘁 𝗤𝘂𝗶𝗰𝗸 𝗚𝗿𝗼𝗰𝗲𝗿𝘆 order by using below Coupon Code.\n\n✨Low Price Guarantee!\n✨Quick Grocery Delivery!\n✨Save Money, Save Time!\n\n*Exclusion, T\u0026CA. Maximum off amount Rs.50 Per order.",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/mgjexx92JxxK7JkMGH6qDa3s",
+          "mediaContentType": "image/png",
+          "mediaFileSize": 290015,
+          "height": "TALL_HEIGHT",
+          "contentDescription": "1759210900990.png",
+          "dimensions": {
+            "width": 960,
+            "height": 720
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Show Code",
+            "postback": {
+              "data": "{\"orgMsgId\":\"RCS081025_233349292\",\"orgMsgSendTime\":\"2025-10-09T12:49:04.776257Z\",\"campaignId\":\"\",\"postback\":\"RCS081025\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://jm101.com/r/TLGO.html ",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "Hello Beauty Sale",
+        "description": "Enjoy up to 60% off on makeup, skincare \u0026 more",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/lye187nvzvBqc8eKTqXXWIJj",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 68687,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "MainV3.jpg",
+          "dimensions": {
+            "width": 1274,
+            "height": 546
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Shop now on Tira",
+            "postback": {
+              "data": "SA1L1C1"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://tirabeauty.onelink.me/grRk/pp9cqd6t",
+                "application": "browser"
+              }
+            }
+          }
+        }, {
+          "reply": {
+            "displayText": "Explore Hello Beauty Sale",
+            "postback": {
+              "data": "SR1L1C1"
+            }
+          }
+        }]
+      }
+    }
+  }
+}

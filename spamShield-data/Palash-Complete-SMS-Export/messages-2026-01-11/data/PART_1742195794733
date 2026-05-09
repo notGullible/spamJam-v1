@@ -1,0 +1,38 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "Car Insurance Starting at Rs. 2094* Only",
+        "description": "Get your car insurance on ACKO!\n\n🔹 Instant policy\n🔹 No commission\n🔹 Quick and stress-free claim process\n🔹 24/7 customer support",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/m7n0wqeb06vEdTP03hyxel7M",
+          "mediaContentType": "image/png",
+          "mediaFileSize": 533201,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "acko-jan30.png",
+          "dimensions": {
+            "width": 1274,
+            "height": 546
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Car Insurance",
+            "postback": {
+              "data": "{\"orgMsgId\":\"b822c0b5-608f-43cb-81b1-72f0056bef02\",\"orgMsgSendTime\":\"2025-03-17T07:16:34.188479Z\",\"campaignId\":\"67d7c94ea83099ddc13915a5\",\"postback\":\"SA1L1C1\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://www.acko.com/gi/lp/new-car-comprehensive?utm_source\u003dpartnership\u0026utm_campaign\u003djioads",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

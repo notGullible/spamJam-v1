@@ -1,0 +1,38 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "🥳It\u0027s officially Christmas month 🎄🎅",
+        "description": "Time to get Christmas trees, decor items and gift wraps \u0026 more 🥳🎁\nAnd the best part? Enjoy FREE delivery on ALL your orders! \n\n👉 Christmas Tree Top Decorative Star ⭐\n👉 Classic Santa Cap 🎅🏻\n👉 Artificial Pine Christmas Tree 🎄",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/334852147892/miv6ce3k4YWVmbpUK5lfEpPK",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 124277,
+          "height": "SHORT_HEIGHT",
+          "contentDescription": "ddf735b4febe4c2c920d8a3f2ab0cb9e.jpg",
+          "dimensions": {
+            "width": 1440,
+            "height": 480
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Order now",
+            "postback": {
+              "data": "Order now||christmas_decor_5::2217649586581971929#3#2#0#0#410183751207091901816490#1765079342090#2617650793421046003"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://zepto-prod.onelink.me/tC90/xfxezfl0",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

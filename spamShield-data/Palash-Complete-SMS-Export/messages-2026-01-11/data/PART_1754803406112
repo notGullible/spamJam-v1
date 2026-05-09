@@ -1,0 +1,38 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "₹50 cash is flying away💸💨",
+        "description": "Time’s running out and ₹50 Zepto cash is about to disappear💥\nUse it now to save on your order—no strings attached!🤑\nDon’t let it slip away, claim it fast!🥳",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/334852147892/mdrkcmm0umdrLGACdBtoMkv8",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 78578,
+          "height": "SHORT_HEIGHT",
+          "contentDescription": "ea2a35bcfa9245e68aaf53e38674a247.jpg",
+          "dimensions": {
+            "width": 1440,
+            "height": 480
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Claim free cash before it",
+            "postback": {
+              "data": "claimfree||50_wallet_expiry::2217468136951697010#3#2#0#0#410198950810103241485378#1754803402303#2617548034021864315"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://zepto-prod.onelink.me/tC90/hp06f1w5",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

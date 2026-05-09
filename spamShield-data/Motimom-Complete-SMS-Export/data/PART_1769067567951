@@ -1,0 +1,38 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "Are you born between 1980-2000? It’s time to secure your future",
+        "description": "✨Axis Max Life has designed a special term plan just for you — don’t miss it!\n✅ 100% premium return\n✅ 3-hour insta claim\n✅ ₹578/month premium\n✅ Salaried? Get 15% extra off\n👉 Click to Buy Now",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/mkkr7pw8xU6FChWWl0tliGZn",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 89983,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "1768802004864.jpeg",
+          "dimensions": {
+            "width": 1274,
+            "height": 546
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Buy Now",
+            "postback": {
+              "data": "{\"orgMsgId\":\"17007kwbZece@4162@0\",\"orgMsgSendTime\":\"2026-01-22T07:25:19.248771Z\",\"campaignId\":\"4162\",\"postback\":\"SA1L1C1\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://jfxv.akamaized.net/JBMCampaigns/userAgent/urlrd5.html?m\u003dtO6yhKLCUTwQPEgEdOetxvtY1sd61vZR+N4cLR0Zn5WcE+z9keSqkm8\u003d\u0026rv\u003daHR0cHM6Ly93d3cuYXhpc21heGxpZmUuY29tL3Rlcm0taW5zdXJhbmNlLXBsYW5zL3ByZW1pdW0tY2FsY3VsYXRvcj91dG1Db2RlPTE0MzcxMjY2NCZ1dG1fc291cmNlPVBhcnRuZXJzaGlwX0ppbyZ1dG1fbWVkaXVtPVJDUyZ1dG1fY2FtcGFpZ249VGllcjImdXRtX2NvbnRlbnQ9QkZTSSZ1dG1fdGhlbWU9MUNyb3JlJnV0bV90ZXJtPTU3OF8xQ3JfU2FsYXJpZWREaXNjb3VudF9JbmRpdmlkdWFsXzE2MDEyNg\u003d\u003d\u0026lak\u003doiruhndkjdhteosjysj",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

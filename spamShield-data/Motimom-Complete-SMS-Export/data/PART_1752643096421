@@ -1,0 +1,39 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL",
+        "imageAlignment": "LEFT"
+      },
+      "content": {
+        "title": "₹20,000 आपके बैंक में भेजने के लिए तैयार है!",
+        "description": "—\u003e नंबर वेरीफाई करें और बैंक डिटेल्स भरें\u2028\u2028\r\n\r\n—\u003e पैसा तुरंत बैंक में मिलेगा\r\n\r\nTo \u0027Opt-Out\u0027 reply STOP",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/920082519307/md5h46rqnDxOffkbbDYReiAJ",
+          "mediaContentType": "image/png",
+          "mediaFileSize": 591531,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "9268_81d1d27d29535676cc83932feb161435.png",
+          "dimensions": {
+            "width": 1440,
+            "height": 720
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "कैश पाएं",
+            "postback": {
+              "data": "{\"clientId\":\"13fgyeexT26dUcsG\",\"postback\":\"{\\\"action\\\":\\\"url_action\\\",\\\"templateType\\\":\\\"rich_card\\\",\\\"postBackData\\\":\\\"Custom\\\",\\\"action_index\\\":0,\\\"suggested_text\\\":\\\"कैश पाएं\\\",\\\"msg_id\\\":\\\"13fgyeexT26dUcsGk7A0YmBu3U_507274_92471_5888380\\\",\\\"a2p_msg_date\\\":\\\"2025-07-16T05:18:10.953\\\",\\\"template_id\\\":\\\"Hindi_BANK\\\"}\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://op2.in/s/k7A0YmBu3U",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

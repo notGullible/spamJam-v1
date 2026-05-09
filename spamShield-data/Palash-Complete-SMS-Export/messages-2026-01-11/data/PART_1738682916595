@@ -1,0 +1,46 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL",
+        "imageAlignment": "LEFT"
+      },
+      "content": {
+        "title": "Victory for Singams",
+        "description": "The roar echoes through the streets! 🔥 Chennai Singams claim another thrilling victory. This win is for YOU, our incredible fans, whose passion fuels our fire. Stay tuned for more action as we continue our fearless journey! 🏏💥",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/920082519307/m6q7sn5bUKbZNNhn7PJDjDpH",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 204465,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "TFG04DEVALOHU40K847C.jpg",
+          "dimensions": {
+            "width": 1440,
+            "height": 720
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Visit Insta Page",
+            "postback": {
+              "data": "{\"clientId\":\"j31Az9FHvTXdanj5e7\",\"postback\":\"{\\\"action\\\":\\\"url_action\\\",\\\"templateType\\\":\\\"rich_card\\\",\\\"postBackData\\\":\\\"Visit Insta Page\\\",\\\"action_index\\\":0,\\\"suggested_text\\\":\\\"Visit Insta Page\\\",\\\"msg_id\\\":\\\"j31Az9FHvTXdanj5e7859528c4-e30a-11ef-89d9-0a58a9feac02\\\",\\\"a2p_msg_date\\\":\\\"2025-02-04T15:28:35.888\\\",\\\"template_id\\\":\\\"Victorywintoday\\\"}\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://www.instagram.com/chennai_singams/",
+                "application": "browser"
+              }
+            }
+          }
+        }, {
+          "reply": {
+            "displayText": "STOP",
+            "postback": {
+              "data": "{\"clientId\":\"j31Az9FHvTXdanj5e7\",\"postback\":\"{\\\"action\\\":\\\"reply\\\",\\\"templateType\\\":\\\"rich_card\\\",\\\"postBackData\\\":\\\"STOP\\\",\\\"action_index\\\":1,\\\"suggested_text\\\":\\\"STOP\\\",\\\"msg_id\\\":\\\"j31Az9FHvTXdanj5e7859528c4-e30a-11ef-89d9-0a58a9feac02\\\",\\\"a2p_msg_date\\\":\\\"2025-02-04T15:28:35.888\\\",\\\"template_id\\\":\\\"Victorywintoday\\\"}\"}"
+            }
+          }
+        }]
+      }
+    }
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "⚔️🏰 Clash in Real-Time Battles!",
+        "description": "Step into a legendary world of gods \u0026 heroes - where Indian Mythology Meets Strategy!\n⚡ Fast-paced PvP tower defense battles\n🃏 Collect \u0026 upgrade mythological hero cards\n🏰 Defend your base \u0026 crush rivals\n🤝 Join guilds \u0026 conquer together\n🏆 Climb ranks \u0026 unlock rewards",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/mfnipz47IYaPGgQkZ2ngD3QI",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 104835,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "1757581535652.jpeg",
+          "dimensions": {
+            "width": 1274,
+            "height": 546
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Play Now",
+            "postback": {
+              "data": "{\"orgMsgId\":\"f56722e0-0c9c-4aa8-a7be-51661ffbb926\",\"orgMsgSendTime\":\"2025-09-17T05:05:34.811574Z\",\"campaignId\":\"68ca37d1ec220d7409d988e0\",\"postback\":\"SA1L1C1\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://qrurl.co/TlkWL",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

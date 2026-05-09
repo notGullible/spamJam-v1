@@ -1,0 +1,115 @@
+{
+  "message": {
+    "generalPurposeCardCarousel": {
+      "layout": {
+        "cardWidth": "MEDIUM_WIDTH"
+      },
+      "content": [{
+        "description": "₹100 pending to be credited*💸💸💸",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/m9va82azIiA6HhI6EH0q8dHF",
+          "mediaContentType": "image/png",
+          "mediaFileSize": 596913,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "1745488452837.png",
+          "dimensions": {
+            "width": 960,
+            "height": 720
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Install POP Now",
+            "postback": {
+              "data": "{\"orgMsgId\":\"2b9e6179-c197-421b-a3f1-26d465a4fa1e\",\"orgMsgSendTime\":\"2025-04-25T10:32:31.172001Z\",\"campaignId\":\"680b2e901462b81e0b021064\",\"postback\":\"SA1L1C1\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://8mvyk.app.link/installPOP?%243p\u003da_jio\u0026~click_id\u003d%7Bcid%7D",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }, {
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/m9va82bhLbfbcOPw2aaaZZbv",
+          "mediaContentType": "image/png",
+          "mediaFileSize": 596106,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "1745488482561.png",
+          "dimensions": {
+            "width": 961,
+            "height": 720
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Install POP Now",
+            "postback": {
+              "data": "{\"orgMsgId\":\"2b9e6179-c197-421b-a3f1-26d465a4fa1e\",\"orgMsgSendTime\":\"2025-04-25T10:32:31.172022Z\",\"campaignId\":\"680b2e901462b81e0b021064\",\"postback\":\"SA2L1C2\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://8mvyk.app.link/installPOP?%243p\u003da_jio\u0026~click_id\u003d%7Bcid%7D",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }, {
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/m9va82b2qbVjmrqC7uJYlDdm",
+          "mediaContentType": "image/png",
+          "mediaFileSize": 572732,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "1745488509704.png",
+          "dimensions": {
+            "width": 960,
+            "height": 720
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Install POP Now",
+            "postback": {
+              "data": "{\"orgMsgId\":\"2b9e6179-c197-421b-a3f1-26d465a4fa1e\",\"orgMsgSendTime\":\"2025-04-25T10:32:31.172036Z\",\"campaignId\":\"680b2e901462b81e0b021064\",\"postback\":\"SA3L1C3\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://8mvyk.app.link/installPOP?%243p\u003da_jio\u0026~click_id\u003d%7Bcid%7D",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }, {
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/m9va82ayVtyOIoW5aMYDCP4Y",
+          "mediaContentType": "image/png",
+          "mediaFileSize": 535856,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "1745488542704.png",
+          "dimensions": {
+            "width": 960,
+            "height": 720
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Install POP Now",
+            "postback": {
+              "data": "{\"orgMsgId\":\"2b9e6179-c197-421b-a3f1-26d465a4fa1e\",\"orgMsgSendTime\":\"2025-04-25T10:32:31.172043Z\",\"campaignId\":\"680b2e901462b81e0b021064\",\"postback\":\"SA4L1C4\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://8mvyk.app.link/installPOP?%243p\u003da_jio\u0026~click_id\u003d%7Bcid%7D",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }]
+    }
+  }
+}

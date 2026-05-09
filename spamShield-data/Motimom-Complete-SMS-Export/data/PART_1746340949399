@@ -1,0 +1,38 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "JioMarts 7 Max Saving Days are here!",
+        "description": "Get up to 50% off on all your groceries with Quick Free Home Delivery and Zero Extra Charges!",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/ma97b8amZBPGEA1FINUrGAi1",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 183557,
+          "height": "TALL_HEIGHT",
+          "contentDescription": "image-1746085634838.jpg",
+          "dimensions": {
+            "width": 1440,
+            "height": 720
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Shop Now",
+            "postback": {
+              "data": "{\"orgMsgId\":\"RCS04152025_19926561\",\"orgMsgSendTime\":\"2025-05-04T06:42:25.10885Z\",\"campaignId\":\"\",\"postback\":\"RCS04152025\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://www.jiomart.com/sections/7-max-saving-days?utm_source\u003drra\u0026utm_medium\u003drcs\u0026utm_campaign\u003dg1p_crm_7msd_fmc_brandcomm_04may25_626",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "Unlock Your Future with NMIMS Online MBA",
+        "description": "🎓 Advance your career with NMIMS\u0027 flexible and interactive online MBA program.\n👩‍🏫 Learn from expert faculty,\n📱💻 access live lectures anytime, anywhere,\n🌐 and thrive in a digital campus built for success.\n⬆️ Step up,\n🛠️ skill up,\n🚀 and move up—your future starts here ✨",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/mgrlz8fl3JDgS7pzTljZlT2u",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 42995,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "1757408385885.jpeg",
+          "dimensions": {
+            "width": 800,
+            "height": 343
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Apply Now",
+            "postback": {
+              "data": "{\"orgMsgId\":\"32851IGdb8ce@501@0\",\"orgMsgSendTime\":\"2025-10-20T05:48:09.251925Z\",\"campaignId\":\"501\",\"postback\":\"SA1L1C1\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://jfxv.akamaized.net/JBMCampaigns/userAgent/urlrd5.html?m\u003dSMWXLl2cKa5S2+mYP2kNLAw+nm8OrLskBTHEWZc+Vxvn8df3h95dp1E\u003d\u0026rv\u003daHR0cHM6Ly9tYmEub25saW5lLm5taW1zLmVkdS9PbmxpbmVfTUJBX0Rpc3BsYXk/dXRtX3NvdXJjZT1qaW8mdXRtX21lZGl1bT1jcGMmdXRtX2NhbXBhaWduPWppb19tYmFvbmxpbmUmYWc9cmNzXzIwMjU\u003d\u0026lak\u003doiruhndkjdhteosjysj",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

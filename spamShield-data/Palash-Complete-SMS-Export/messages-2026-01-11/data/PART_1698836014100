@@ -1,0 +1,44 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "Make your Diwali Special with JioMart 🪔",
+        "description": "JioUtsav, JioMart\u0027s biggest shopping bonanza is live now Up to 80% on all products.",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/loeblslrVVq00wGBm3RMjO4h",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 103444,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "MainCard.jpg",
+          "dimensions": {
+            "width": 1274,
+            "height": 546
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Start shopping on JioMart",
+            "postback": {
+              "data": "SA1L1C1"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://www.jiomart.com/?utm_source\u003djiomart\u0026utm_medium\u003drcs\u0026utm_campaign\u003dcrm_jioutsav_gen_gen__264"
+              }
+            }
+          }
+        }, {
+          "reply": {
+            "displayText": "Explore Diwali Offers",
+            "postback": {
+              "data": "SR1L1C1"
+            }
+          }
+        }]
+      }
+    }
+  }
+}

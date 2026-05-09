@@ -1,0 +1,178 @@
+{
+  "message": {
+    "generalPurposeCardCarousel": {
+      "layout": {
+        "cardWidth": "MEDIUM_WIDTH"
+      },
+      "content": [{
+        "title": "Get your Savings A/c ready in 5 minutes",
+        "description": "Open Kotak811 zero balance Savings A/c",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/920082519307/ltshgcarEyBYOVkgMUEBJwIA",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 209784,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "AIRJBNZTNHC6NFSTN0T0.jpg",
+          "dimensions": {
+            "width": 1440,
+            "height": 1080
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Open Now",
+            "postback": {
+              "data": "{\"clientId\":\"00k1SFxFGVGWwczs\",\"postback\":\"{\\\"action\\\":\\\"url_action\\\",\\\"templateType\\\":\\\"carousel\\\",\\\"postBackData\\\":\\\"42436d6b-4043-4043-6f6c-443c3a3c3e3a3d3c3b4440703f6c423e\\\",\\\"card_index\\\":0,\\\"action_index\\\":0,\\\"suggested_text\\\":\\\"Open Now\\\",\\\"msg_id\\\":\\\"00k1SFxFGVGWwczs42436d6b-4043-4043-6f6c-443c3a3c3e3a3d3c3b4440703f6c423e\\\",\\\"a2p_msg_date\\\":\\\"2024-03-21T07:52:53.571\\\",\\\"template_id\\\":\\\"carousel_811_kt_viva\\\"}\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://www.kotak811.com/open-zero-balance-savings-account?source\u003d811Newviva\u0026banner\u003dACInstant\u0026pubild\u003dRCS_1",
+                "application": "BROWSER"
+              }
+            }
+          }
+        }]
+      }, {
+        "title": "Where ZERO is more than ZERO",
+        "description": "Open Kotak811 zero balance Savings A/c",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/920082519307/ltshgcajjylFGrHRJyMWWERp",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 194269,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "6SIUWAMOPEI6X5C791PV.jpg",
+          "dimensions": {
+            "width": 1440,
+            "height": 1080
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Open Now",
+            "postback": {
+              "data": "{\"clientId\":\"00k1SFxFGVGWwczs\",\"postback\":\"{\\\"action\\\":\\\"url_action\\\",\\\"templateType\\\":\\\"carousel\\\",\\\"postBackData\\\":\\\"42436d6b-4043-4043-6f6c-443c3a3c3e3a3d3c3b4440703f6c423e\\\",\\\"card_index\\\":1,\\\"action_index\\\":0,\\\"suggested_text\\\":\\\"Open Now\\\",\\\"msg_id\\\":\\\"00k1SFxFGVGWwczs42436d6b-4043-4043-6f6c-443c3a3c3e3a3d3c3b4440703f6c423e\\\",\\\"a2p_msg_date\\\":\\\"2024-03-21T07:52:53.571\\\",\\\"template_id\\\":\\\"carousel_811_kt_viva\\\"}\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://www.kotak811.com/open-zero-balance-savings-account?source\u003d811Newviva\u0026banner\u003dACInstant\u0026pubild\u003dRCS_1",
+                "application": "BROWSER"
+              }
+            }
+          }
+        }]
+      }, {
+        "title": "Get upto 7%* p.a interest with ActivMoney",
+        "description": "Open Kotak811 Savings A/c today",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/920082519307/ltshgcebTOMsNZXAFdJ5zB7S",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 186189,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "ZQOQKW79BP63517D45FR.jpg",
+          "dimensions": {
+            "width": 1440,
+            "height": 1080
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Open Now",
+            "postback": {
+              "data": "{\"clientId\":\"00k1SFxFGVGWwczs\",\"postback\":\"{\\\"action\\\":\\\"url_action\\\",\\\"templateType\\\":\\\"carousel\\\",\\\"postBackData\\\":\\\"42436d6b-4043-4043-6f6c-443c3a3c3e3a3d3c3b4440703f6c423e\\\",\\\"card_index\\\":2,\\\"action_index\\\":0,\\\"suggested_text\\\":\\\"Open Now\\\",\\\"msg_id\\\":\\\"00k1SFxFGVGWwczs42436d6b-4043-4043-6f6c-443c3a3c3e3a3d3c3b4440703f6c423e\\\",\\\"a2p_msg_date\\\":\\\"2024-03-21T07:52:53.571\\\",\\\"template_id\\\":\\\"carousel_811_kt_viva\\\"}\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://www.kotak811.com/open-zero-balance-savings-account?source\u003d811Newviva\u0026banner\u003dACInstant\u0026pubild\u003dRCS_1",
+                "application": "BROWSER"
+              }
+            }
+          }
+        }]
+      }, {
+        "title": "A Free Virtual Debit Card for all your online transactions",
+        "description": "Get yours with Kotak811 Savings A/c",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/920082519307/ltshgccvEb4Ai472T2LIeMHG",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 185735,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "H2WB9924ZBA66GLAMJCF.jpg",
+          "dimensions": {
+            "width": 1440,
+            "height": 1080
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Open Account",
+            "postback": {
+              "data": "{\"clientId\":\"00k1SFxFGVGWwczs\",\"postback\":\"{\\\"action\\\":\\\"url_action\\\",\\\"templateType\\\":\\\"carousel\\\",\\\"postBackData\\\":\\\"42436d6b-4043-4043-6f6c-443c3a3c3e3a3d3c3b4440703f6c423e\\\",\\\"card_index\\\":3,\\\"action_index\\\":0,\\\"suggested_text\\\":\\\"Open Account\\\",\\\"msg_id\\\":\\\"00k1SFxFGVGWwczs42436d6b-4043-4043-6f6c-443c3a3c3e3a3d3c3b4440703f6c423e\\\",\\\"a2p_msg_date\\\":\\\"2024-03-21T07:52:53.571\\\",\\\"template_id\\\":\\\"carousel_811_kt_viva\\\"}\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://www.kotak811.com/open-zero-balance-savings-account?source\u003d811Newviva\u0026banner\u003dACInstant\u0026pubild\u003dRCS_1",
+                "application": "BROWSER"
+              }
+            }
+          }
+        }]
+      }, {
+        "title": "A Credit Card that is filled with Rewards",
+        "description": "Open Kotak811 Savings A/c \u0026 Apply",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/920082519307/ltshgcaputjwfGsRuOOMX3vJ",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 175641,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "U5MHXVR29MPDJJYUNXRF.jpg",
+          "dimensions": {
+            "width": 1440,
+            "height": 1080
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Open Now",
+            "postback": {
+              "data": "{\"clientId\":\"00k1SFxFGVGWwczs\",\"postback\":\"{\\\"action\\\":\\\"url_action\\\",\\\"templateType\\\":\\\"carousel\\\",\\\"postBackData\\\":\\\"42436d6b-4043-4043-6f6c-443c3a3c3e3a3d3c3b4440703f6c423e\\\",\\\"card_index\\\":4,\\\"action_index\\\":0,\\\"suggested_text\\\":\\\"Open Now\\\",\\\"msg_id\\\":\\\"00k1SFxFGVGWwczs42436d6b-4043-4043-6f6c-443c3a3c3e3a3d3c3b4440703f6c423e\\\",\\\"a2p_msg_date\\\":\\\"2024-03-21T07:52:53.571\\\",\\\"template_id\\\":\\\"carousel_811_kt_viva\\\"}\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://www.kotak811.com/open-zero-balance-savings-account?source\u003d811Newviva\u0026banner\u003dACInstant\u0026pubild\u003dRCS_1",
+                "application": "BROWSER"
+              }
+            }
+          }
+        }]
+      }, {
+        "title": "Open Zero Balance Savings Account",
+        "description": "Open Kotak811 Savings A/c",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/920082519307/ltshgcapPYKyaiZiJBI76ipT",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 210119,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "N2C2NZFSLMV9IKEBBXMR.jpg",
+          "dimensions": {
+            "width": 1440,
+            "height": 1080
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Open Now",
+            "postback": {
+              "data": "{\"clientId\":\"00k1SFxFGVGWwczs\",\"postback\":\"{\\\"action\\\":\\\"url_action\\\",\\\"templateType\\\":\\\"carousel\\\",\\\"postBackData\\\":\\\"42436d6b-4043-4043-6f6c-443c3a3c3e3a3d3c3b4440703f6c423e\\\",\\\"card_index\\\":5,\\\"action_index\\\":0,\\\"suggested_text\\\":\\\"Open Now\\\",\\\"msg_id\\\":\\\"00k1SFxFGVGWwczs42436d6b-4043-4043-6f6c-443c3a3c3e3a3d3c3b4440703f6c423e\\\",\\\"a2p_msg_date\\\":\\\"2024-03-21T07:52:53.571\\\",\\\"template_id\\\":\\\"carousel_811_kt_viva\\\"}\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://www.kotak811.com/open-zero-balance-savings-account?source\u003d811Newviva\u0026banner\u003dACInstant\u0026pubild\u003dRCS_1",
+                "application": "BROWSER"
+              }
+            }
+          }
+        }]
+      }]
+    }
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL",
+        "imageAlignment": "LEFT"
+      },
+      "content": {
+        "title": "Sell Your Car Hassle Free With Instant Payment !",
+        "description": "Dear,\r\nLooking to sell car?\r\nSell it now and enjoy same day payment \u0026 Free RC Transfer.\r\nBook a FREE Doorstep Evaluation.\r\n\r\n-Aff Partner Spinny\r\n\r\nTo Optout reply STOP",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/920082519307/mahqjoeq8dU1bbGEsz66wgT6",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 72693,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "8844_33912a7a42c521abb03097953eb8ae43.jpeg",
+          "dimensions": {
+            "width": 1440,
+            "height": 720
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Click Here",
+            "postback": {
+              "data": "{\"clientId\":\"kvPqT181n7kjCjgG\",\"postback\":\"{\\\"action\\\":\\\"url_action\\\",\\\"templateType\\\":\\\"rich_card\\\",\\\"postBackData\\\":\\\"Custom\\\",\\\"action_index\\\":0,\\\"suggested_text\\\":\\\"Click Here\\\",\\\"msg_id\\\":\\\"kvPqT181n7kjCjgGvad0RGf68x_465691_47055_9107590\\\",\\\"a2p_msg_date\\\":\\\"2025-05-10T04:41:23.943\\\",\\\"template_id\\\":\\\"March5C\\\"}\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://vl.gl/s/vad0RGf68x",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

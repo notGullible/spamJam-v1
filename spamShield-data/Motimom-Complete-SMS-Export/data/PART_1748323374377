@@ -1,0 +1,38 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "Axis Bank Digital Salary Account",
+        "description": "Open Axis Bank Digital Salary Account \u0026 get flat 25% Cashback on Ajio \u0026 Flipkart via GRAB DEALS",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/maxt0l19HXv9zBNX7JoZerE3",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 147452,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "1745384240884.jpeg",
+          "dimensions": {
+            "width": 1274,
+            "height": 546
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Apply Now",
+            "postback": {
+              "data": "{\"orgMsgId\":\"025b14b2-c4de-4349-827c-a8cd58baa97a\",\"orgMsgSendTime\":\"2025-05-27T05:01:17.895664Z\",\"campaignId\":\"6835469fdf39d03283c7b766\",\"postback\":\"SA1L1C1\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://juno.axisbank.com/?utm_source\u003djioads\u0026utm_medium\u003dcpc\u0026utm_campaign\u003ddbg_salary_jio_jbm_jan25\u0026utm_content\u003djbm\u0026utm_term\u003dswiggy_offer",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

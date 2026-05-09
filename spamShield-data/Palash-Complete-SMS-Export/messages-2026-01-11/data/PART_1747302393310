@@ -1,0 +1,38 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "Axis Direct: Your Financial Growth Starts Here.",
+        "description": "Trade smart, invest wisely! Axis Direct offers powerful platforms, expert research, and diverse products.",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/maey8m971WQ7RCz63R4ys0GN",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 90968,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "axis_direct_1.jpg",
+          "dimensions": {
+            "width": 1274,
+            "height": 546
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Open your Demat account!",
+            "postback": {
+              "data": "{\"orgMsgId\":\"b25f24c7-f93d-43f1-a710-d5fe82a158f7\",\"orgMsgSendTime\":\"2025-05-15T09:46:32.311544Z\",\"campaignId\":\"6825b444294fdad2eda0e8ec\",\"postback\":\"SA1L1C1\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://digitalaccount.axisdirect.in/register?utm_source\u003dJioads+RCS\u0026utm_medium\u003dRCS\u0026utm_campaign\u003dJioads_Demat",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

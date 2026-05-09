@@ -1,0 +1,38 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "Happy Hour Coupon for You (valid for today)",
+        "description": "Get Rs 75 Off on your JioMart Quick order. Minimum bill value of Rs 399.\n(Coupon not applicable for fresh Milk, Baby food, Oil and Ghee. T\u0026CA)",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/mfcliju203wNAn6mXyYySf6m",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 42461,
+          "height": "TALL_HEIGHT",
+          "contentDescription": "1757423763619.jpeg",
+          "dimensions": {
+            "width": 632,
+            "height": 368
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Open Now",
+            "postback": {
+              "data": "{\"orgMsgId\":\"RCS6789667_704104157909-SEP-25_oracle\",\"orgMsgSendTime\":\"2025-09-09T13:38:42.622892Z\",\"campaignId\":\"\",\"postback\":\"RCS6789667_BTN1\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://relianceretail.com/JioMart/?jiocpn\u003d69b870b7868c275ff46f98947d7d1799",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

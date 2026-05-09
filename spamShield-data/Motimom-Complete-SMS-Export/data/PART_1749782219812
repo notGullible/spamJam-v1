@@ -1,0 +1,39 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL",
+        "imageAlignment": "LEFT"
+      },
+      "content": {
+        "title": "₹1,00,000 तक कैश निकालो आज ही, सिर्फ ₹1 से खेलकर",
+        "description": "—\u003e आपके वॉलेट में ₹505 का कैश बोनस क्रेडिट किया गया है\r\n\r\n—\u003e तुरंत UPI withdrawal उपलब्ध\r\n\r\nTo \u0027Opt-Out\u0027 reply STOP",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/920082519307/mbu6wpxt2AlppPyA9fYmNjMQ",
+          "mediaContentType": "image/png",
+          "mediaFileSize": 1154057,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "9266_84399127538602e732807cbdfdfd8e5f.png",
+          "dimensions": {
+            "width": 1440,
+            "height": 720
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "निकालो ₹505",
+            "postback": {
+              "data": "{\"clientId\":\"Qpz4hFMsej4J3fjx\",\"postback\":\"{\\\"action\\\":\\\"url_action\\\",\\\"templateType\\\":\\\"rich_card\\\",\\\"postBackData\\\":\\\"Custom\\\",\\\"action_index\\\":0,\\\"suggested_text\\\":\\\"निकालो ₹505\\\",\\\"msg_id\\\":\\\"Qpz4hFMsej4J3fjx6GP0TiXm2S_481822_17870_1171300\\\",\\\"a2p_msg_date\\\":\\\"2025-06-13T02:30:22.291\\\",\\\"template_id\\\":\\\"WNZ_HIN_JUN09_C2\\\"}\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://vl.gl/s/6GP0TiXm2S",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

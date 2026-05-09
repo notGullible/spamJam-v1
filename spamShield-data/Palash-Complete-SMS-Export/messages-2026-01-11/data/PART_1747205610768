@@ -1,0 +1,39 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL",
+        "imageAlignment": "LEFT"
+      },
+      "content": {
+        "title": "PRESENTING  GOLFSHIRE AT ARVIND AQUA CITY – AHMEDABAD\u0027S FIRST ISLAND-LIFESTYLE TOWNSHIP.",
+        "description": "THREE ISLANDS – ONE CITY.\n\n500-Acre Integrated Township with Seamless Connectivity.\n\nLimited Edition Water Villas \u0026 Golf Course–Facing Plots (625–2000 Sq. Yards) From ₹65 Lakhs*.\n\n30-Acre Central Lake | 38-Acre, 18 Hole Golf Course.\n\nState-of-the-Art Clubhouse | Kashi Ghat with 11 Temples incl. Jain Derasar.\n\nTap \"KNOW MORE\" for details.\n\nTo unsubscribe, reply \"STOP\".",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/920082519307/manh87u1iJ4d3FUzYoSVRpKC",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 248523,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "ZJGJT5ASEZCMIQ6MJ3BV.jpg",
+          "dimensions": {
+            "width": 1440,
+            "height": 720
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "KNOW MORE",
+            "postback": {
+              "data": "{\"clientId\":\"NArw1m8yJrIgeitZ\",\"postback\":\"{\\\"action\\\":\\\"url_action\\\",\\\"templateType\\\":\\\"rich_card\\\",\\\"postBackData\\\":\\\"6c6c6f3d-3f3c-6f42-6e3a-443c3a3c3f3a3f3b3e44413d6d414142_B\\\",\\\"action_index\\\":0,\\\"suggested_text\\\":\\\"KNOW MORE\\\",\\\"msg_id\\\":\\\"NArw1m8yJrIgeitZ6c6c6f3d-3f3c-6f42-6e3a-443c3a3c3f3a3f3b3e44413d6d414142_B\\\",\\\"a2p_msg_date\\\":\\\"2025-05-14T06:53:26.735\\\",\\\"template_id\\\":\\\"golfsh1405\\\"}\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://wa.link/golfshire-authorised",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

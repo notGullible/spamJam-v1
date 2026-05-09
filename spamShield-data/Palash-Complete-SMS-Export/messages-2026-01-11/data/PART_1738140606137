@@ -1,0 +1,46 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL",
+        "imageAlignment": "LEFT"
+      },
+      "content": {
+        "title": "The Chennai Singams Army Win💛",
+        "description": "It’s not just a win; it’s a statement. The Chennai Singam roared louder, played harder, and conquered the battlefield with style. The pride of Chennai shines brighter 🌟",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/920082519307/m6hk82ehoDI5PdDOO6T0r7Nj",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 207443,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "GD4J9LQ5FRXRF9GSCZ20.jpg",
+          "dimensions": {
+            "width": 1440,
+            "height": 720
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Visit Insta Page",
+            "postback": {
+              "data": "{\"clientId\":\"j3IVRq4tZzZ7oteNcd\",\"postback\":\"{\\\"action\\\":\\\"url_action\\\",\\\"templateType\\\":\\\"rich_card\\\",\\\"postBackData\\\":\\\"Visit Insta Page\\\",\\\"action_index\\\":0,\\\"suggested_text\\\":\\\"Visit Insta Page\\\",\\\"msg_id\\\":\\\"j3IVRq4tZzZ7oteNcd6abfac34-de1b-11ef-89d9-0a58a9feac02\\\",\\\"a2p_msg_date\\\":\\\"2025-01-29T08:49:48.349\\\",\\\"template_id\\\":\\\"Todaycampaign\\\"}\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://www.instagram.com/chennai_singams/",
+                "application": "browser"
+              }
+            }
+          }
+        }, {
+          "reply": {
+            "displayText": "STOP",
+            "postback": {
+              "data": "{\"clientId\":\"j3IVRq4tZzZ7oteNcd\",\"postback\":\"{\\\"action\\\":\\\"reply\\\",\\\"templateType\\\":\\\"rich_card\\\",\\\"postBackData\\\":\\\"STOP\\\",\\\"action_index\\\":1,\\\"suggested_text\\\":\\\"STOP\\\",\\\"msg_id\\\":\\\"j3IVRq4tZzZ7oteNcd6abfac34-de1b-11ef-89d9-0a58a9feac02\\\",\\\"a2p_msg_date\\\":\\\"2025-01-29T08:49:48.349\\\",\\\"template_id\\\":\\\"Todaycampaign\\\"}\"}"
+            }
+          }
+        }]
+      }
+    }
+  }
+}

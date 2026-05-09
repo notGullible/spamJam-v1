@@ -1,0 +1,68 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "With JioMotive, Transform Your Existing Car into a Smart Car",
+        "description": "Give your car the upgrade it deserves",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/lpl7x57mswR44qtUCixpzLDE",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 136465,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "CardA.jpg",
+          "dimensions": {
+            "width": 1275,
+            "height": 547
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Buy JioMotive on JioMart",
+            "postback": {
+              "data": "SA1L1C1"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://www.jiomart.com/p/electronics/jiomotive-jcr-1440-obd-diy-plug-and-play-4g-gps-tracker-with-high-speed-wifi-hotspot-real-time-location-vehicle-health-driving-behaviour-analysis-anti-tow-alert-geofencing-time-fencing-anti-theft-alert-accident-detection-sos-feature/604606363?utm_source\u003dJio\u0026utm_medium\u003dSMS\u0026utm_campaign\u003dJioMotive+RCS"
+              }
+            }
+          }
+        }, {
+          "action": {
+            "displayText": "Buy JioMotive on Amazon",
+            "postback": {
+              "data": "SA2L1C1"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://www.amazon.in/dp/B0CLRQMKYR"
+              }
+            }
+          }
+        }, {
+          "action": {
+            "displayText": "Learn More",
+            "postback": {
+              "data": "SA3L1C1"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://youtu.be/ZIkaiBl3A1Y"
+              }
+            }
+          }
+        }, {
+          "reply": {
+            "displayText": "Explore Benefits",
+            "postback": {
+              "data": "SR1L1C1"
+            }
+          }
+        }]
+      }
+    }
+  }
+}

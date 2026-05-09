@@ -1,0 +1,41 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "Step into summer in style with our New Spring Summer\u002725 collection!",
+        "description": "Dear Member, \n\nIntroducing our exquisite New Season Collection, meticulously curated to elevate your style quotient for every occasion.\n\nVisit nearest The Raymond Shop, Gota and explore the finest ready-to-wear fashion from Raymond Ready-To-Wear, Park Avenue, ColorPlus, and Parx. Terms \u0026 conditions apply.",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/334852147892/m7bbgezeh8Af3ZGWs7AtCIj7",
+          "mediaContentType": "video/mp4",
+          "mediaFileSize": 5823561,
+          "thumbnailUrl": "https://rbm-ap.storage.googleapis.com/334852147892/m7bbgezeh8Af3ZGWs7AtCIj7.thumbnail",
+          "thumbnailContentType": "image/jpeg",
+          "thumbnailFileSize": 60935,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "98556986a6064e7693937054c13370bb.mp4",
+          "dimensions": {
+            "width": 770,
+            "height": 335
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Locate store",
+            "postback": {
+              "data": "Locate store||18thfeb_1::2217398766811542796#3#2#0#0#ip-raymondinfvynbrd7tndi1vh-panel~~p2ja0855076gp2i915IPBj61#1739939935723#2617399399351587483"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://maps.google.com/maps?cid\u003d16644189945214542932",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

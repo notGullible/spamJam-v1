@@ -1,0 +1,40 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "Tira\u0027s Hello Beauty Sale coming soon!",
+        "description": "Unlock up to 50% off makeup, skincare, fragrance \u0026 more! Sale starts 4th July—add it to your calendar now!",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/mcitmo9nH8cmv8RsH4fdVtEO",
+          "mediaContentType": "image/png",
+          "mediaFileSize": 286544,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "1751271080604.png",
+          "dimensions": {
+            "width": 1274,
+            "height": 546
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Mark Your Calendar",
+            "postback": {
+              "data": "{\"orgMsgId\":\"f2373cbc-5c1e-42d1-b21e-83040cc89e43\",\"orgMsgSendTime\":\"2025-07-01T05:36:53.981137Z\",\"campaignId\":\"6862cd51517f3469106a6bf3\",\"postback\":\"SA1L1C1\"}"
+            },
+            "calendarAction": {
+              "createCalendarEvent": {
+                "startTime": "2025-07-04T04:30:00Z",
+                "endTime": "2025-07-13T18:29:00Z",
+                "title": "Tira Hello Beauty Sale",
+                "description": "Unlock up to 50% off makeup, skincare, fragrance \u0026 more!"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

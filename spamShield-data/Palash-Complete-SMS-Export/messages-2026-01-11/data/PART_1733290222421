@@ -1,0 +1,39 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL",
+        "imageAlignment": "LEFT"
+      },
+      "content": {
+        "title": "Need cash? Get it in just 2 hours! 💸",
+        "description": "💫 Get cash against your mutual funds without selling your investments.\n\n💰 Benefits:\n- Lower interest rates at 10.75% p.a. \n- No need for salary slips, income proof, or credit score\n- Quick disbursal\n- 100% digital application",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/920082519307/m49g8p6aCwBPOxyV5PCBHMWO",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 74587,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "SY87BZ4SH26UQTDFWYFH.jpeg",
+          "dimensions": {
+            "width": 1440,
+            "height": 720
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Apply now",
+            "postback": {
+              "data": "{\"clientId\":\"eS03rmtbWDorvaJ9\",\"postback\":\"{\\\"action\\\":\\\"url_action\\\",\\\"templateType\\\":\\\"rich_card\\\",\\\"postBackData\\\":\\\"#tc:lamfnotstartedcopyb\\\",\\\"action_index\\\":0,\\\"suggested_text\\\":\\\"Apply now\\\",\\\"msg_id\\\":\\\"eS03rmtbWDorvaJ964fa2e59-3374-4807-9c2a-c1d2b93f09b3\\\",\\\"a2p_msg_date\\\":\\\"2024-12-04T05:30:19.430\\\",\\\"template_id\\\":\\\"lamfnotstartedcopyb\\\"}\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://smallcase.page.link/?apn\u003dcom.smallcase.android\u0026isi\u003d1345309437\u0026ibi\u003dcom.smallcase.smallcaseIos\u0026link\u003dhttps%3A%2F%2Fwww.smallcase.com%2Floan-against-mutual-funds%2F%3Fstart_application%3Dtrue%26utm_source%3DCOMMS%26utm_medium%3DRCS%26utm_campaign%3DAdHoc-LAMF%26utm_content%3Dlamf-reactivation-notcheckedeligibility-rcs-exp-weddingcopy-applycta%26utm_term%3D04Dec24\u0026utm_source\u003dCOMMS\u0026utm_medium\u003dRCS\u0026utm_campaign\u003dAdHoc-LAMF\u0026utm_content\u003dlamf-reactivation-notcheckedeligibility-rcs-exp-weddingcopy-applycta\u0026utm_term\u003d04Dec24\u0026ofl\u003dhttps%3A%2F%2Fwww.smallcase.com%2Floan-against-mutual-funds%3Futm_source%3DCOMMS%26utm_medium%3DRCS%26utm_campaign%3DAdHoc-LAMF%26utm_content%3Dlamf-reactivation-notcheckedeligibility-rcs-exp-weddingcopy-applycta%26utm_term%3D04Dec24",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "message": {
+    "generalPurposeCardCarousel": {
+      "layout": {
+        "cardWidth": "MEDIUM_WIDTH"
+      },
+      "content": [{
+        "description": "✨The latest from your favorites in Menswear await you at Pantaloons. \r\n\r\nThe sparkle of the season whispers possibilities, so drop into our stores and let the Festive Collection bring your imagination to life.\r\n\r\nSee you soon at Pantaloons!!\r\nSpark your Imagination!! 🎇",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/334852147892/mgm7vu8gvzDqefRhDz2E4aEY",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 166834,
+          "height": "SHORT_HEIGHT",
+          "contentDescription": "991b867b4a994de7b5ba42c793766b61.jpeg",
+          "dimensions": {
+            "width": 1800,
+            "height": 720
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Shop Now",
+            "postback": {
+              "data": "Shop Now||Mens_10Oct_1::2217601656791519586#4#2#0#0#591915f3-1ba2-4093-9634-1792f3e3ed26#1760183887083#2617601838871219806"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "http://bit.ly/48pka0m",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }, {
+        "description": "See you soon at Pantaloons!!💫",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/334852147892/mgm7vu8g7Mg5Ny3MQ9ncrKgw",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 273259,
+          "height": "SHORT_HEIGHT",
+          "contentDescription": "d60bc31e783949d6a4921a491cefef97.jpeg",
+          "dimensions": {
+            "width": 1800,
+            "height": 720
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Shop Now",
+            "postback": {
+              "data": "Shop Now||Mens_10Oct_1::2217601656791519586#4#2#1#0#591915f3-1ba2-4093-9634-1792f3e3ed26#1760183887083#2617601838871219806"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "http://bit.ly/48pka0m",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }, {
+        "description": "See you soon at Pantaloons!!💫",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/334852147892/mgm7vu8fVdHgtvR0QqPsnSzF",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 212990,
+          "height": "SHORT_HEIGHT",
+          "contentDescription": "4a52296f52bc44319bafd0ca7d3a72a6.jpeg",
+          "dimensions": {
+            "width": 1800,
+            "height": 720
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Shop Now",
+            "postback": {
+              "data": "Shop Now||Mens_10Oct_1::2217601656791519586#4#2#2#0#591915f3-1ba2-4093-9634-1792f3e3ed26#1760183887083#2617601838871219806"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "http://bit.ly/48pka0m",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }]
+    }
+  }
+}

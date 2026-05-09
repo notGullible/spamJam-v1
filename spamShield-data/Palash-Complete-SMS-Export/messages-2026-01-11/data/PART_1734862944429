@@ -1,0 +1,38 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "Add your credit cards on Google Pay",
+        "description": "From bills to shopping, pay with cards",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/m4ws2ix2YRXbAKMazlHORxNe",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 52905,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "Gpay_Dec20.jpg",
+          "dimensions": {
+            "width": 1274,
+            "height": 546
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Add Now",
+            "postback": {
+              "data": "{\"orgMsgId\":\"6e9a8639-f17c-4e9a-ba00-661035fe8bc8\",\"orgMsgSendTime\":\"2024-12-22T10:22:23.817948Z\",\"campaignId\":\"67668456807a3b71a2714ab2\",\"postback\":\"SA1L1C1\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://pay.google.com/app?destination\u003dCCKiBAwKCgoESgIIAQoACgA%3D\u0026utm_source\u003dRCS\u0026utm_medium\u003dRCS\u0026utm_campaign\u003dRCS",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

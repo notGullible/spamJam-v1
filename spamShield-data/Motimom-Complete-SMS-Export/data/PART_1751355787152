@@ -1,0 +1,39 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL",
+        "imageAlignment": "LEFT"
+      },
+      "content": {
+        "title": "हमने आपके ₹20,000 सफलतापूर्वक मंज़ूर कर दिए हैं।",
+        "description": "—\u003e यह पैसा सिर्फ 3 मिनट में आपके बैंक अकाउंट में आ जाएगा।\r\n\r\n—\u003e बस अपना मोबाइल नंबर वेरीफाई करें और बैंक डिटेल्स भरें।\r\n\r\nTo \u0027Opt-Out\u0027 reply STOP",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/920082519307/mc8ukg4wtISsvGBKfXoPkZK2",
+          "mediaContentType": "image/png",
+          "mediaFileSize": 472591,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "9268_84a140a1a691cc67952c75d586c843df.png",
+          "dimensions": {
+            "width": 1440,
+            "height": 720
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "नकद लें",
+            "postback": {
+              "data": "{\"clientId\":\"13fgyeexT26dUcsG\",\"postback\":\"{\\\"action\\\":\\\"url_action\\\",\\\"templateType\\\":\\\"rich_card\\\",\\\"postBackData\\\":\\\"Custom\\\",\\\"action_index\\\":0,\\\"suggested_text\\\":\\\"नकद लें\\\",\\\"msg_id\\\":\\\"13fgyeexT26dUcsGYjU0V2Udkx_496418_43046_4772350\\\",\\\"a2p_msg_date\\\":\\\"2025-07-01T07:43:01.505\\\",\\\"template_id\\\":\\\"INM_HIN_JUNE23_B20K\\\"}\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://vl.gl/s/YjU0V2Udkx",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL",
+        "imageAlignment": "LEFT"
+      },
+      "content": {
+        "title": "आपके वॉलेट में ₹5,500 का कैश बोनस add करा गया है।",
+        "description": "—\u003e ₹10 जमा करें और ₹25,000 का amount जीतकर withdraw करे।\r\n\r\n—\u003e तुरंत UPI withdrawal उपलब्ध।\r\n\r\nTo \u0027Opt-Out\u0027 reply STOP",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/920082519307/m90qnc1qdaE0XspkazfY66Av",
+          "mediaContentType": "image/png",
+          "mediaFileSize": 473091,
+          "height": "SHORT_HEIGHT",
+          "contentDescription": "9227_8387312ca841c5913552e1655afde7d6.png",
+          "dimensions": {
+            "width": 1440,
+            "height": 480
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Get ₹5500",
+            "postback": {
+              "data": "{\"clientId\":\"j3GLY0kf8HBI1chBnL\",\"postback\":\"{\\\"action\\\":\\\"url_action\\\",\\\"templateType\\\":\\\"rich_card\\\",\\\"postBackData\\\":\\\"Custom\\\",\\\"action_index\\\":0,\\\"suggested_text\\\":\\\"Get ₹5500\\\",\\\"msg_id\\\":\\\"j3GLY0kf8HBI1chBnLJjP0PStnTI_452425_363782_7139630\\\",\\\"a2p_msg_date\\\":\\\"2025-04-04T03:21:29.726\\\",\\\"template_id\\\":\\\"_TR_APRIL02_HINDI_\\\"}\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://vl.gl/s/JjP0PStnTI",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

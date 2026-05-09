@@ -1,0 +1,38 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "An offer from JioMart you can’t resist",
+        "description": "Only 1 Coupon Per Order\nValid till 24th Aug 2025. T\u0026CA",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/meoe47yjZ01Zp4F1CT9hhtU2",
+          "mediaContentType": "image/png",
+          "mediaFileSize": 143824,
+          "height": "TALL_HEIGHT",
+          "contentDescription": "1755950182512.png",
+          "dimensions": {
+            "width": 960,
+            "height": 720
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Click here",
+            "postback": {
+              "data": "{\"orgMsgId\":\"RCS0230825_15087374_oracle\",\"orgMsgSendTime\":\"2025-08-23T15:08:38.334532Z\",\"campaignId\":\"\",\"postback\":\"RCS0230825_BTN1\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://www.jiomart.com/",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

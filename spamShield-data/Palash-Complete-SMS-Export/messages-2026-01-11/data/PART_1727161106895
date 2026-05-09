@@ -1,0 +1,41 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "Build your own Town, Your Farm 🌻",
+        "description": "Calling all gamers! 👩‍✨ Build the perfect town you’ve always imagined.\n\n🌾 Grow crops and 🐮 Raise animals\n🏭 Build factories \u0026 🛒 Run supermarket\n🚚Deliver goods by train \u0026 drone \n🏡 Decorate and make it your own\n💃 Compete with friends",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/m1evr0au2Zv3qlKB7vIhqkue",
+          "mediaContentType": "video/mp4",
+          "mediaFileSize": 6818925,
+          "thumbnailUrl": "https://rbm-ap.storage.googleapis.com/456340535902/m1evr0au2Zv3qlKB7vIhqkue.thumbnail",
+          "thumbnailContentType": "image/jpeg",
+          "thumbnailFileSize": 100420,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "Thumbnail.mp4",
+          "dimensions": {
+            "width": 1274,
+            "height": 546
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Play Dream Farm",
+            "postback": {
+              "data": "SA1L1C1"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://dreamfarm.page.link/FG240924",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "Everyday Provisions",
+        "description": "Stock up \u0026 save on your favourite groceries with 7MSD deals! We\u0027ve got everything you need at unbeatable prices!",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/lt8hgpccDvh5mme3aJaoqVPE",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 107355,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "welcome.jpg",
+          "dimensions": {
+            "width": 1274,
+            "height": 546
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Discover our range",
+            "postback": {
+              "data": "SA1L1C1"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://www.jiomart.com/7-max-saving-days?utm_source\u003djiomart\u0026utm_medium\u003drcs\u0026utm_campaign\u003dcrm_7msd_gen_gen_01mar24_345",
+                "application": "BROWSER"
+              }
+            }
+          }
+        }, {
+          "reply": {
+            "displayText": "Enjoy Supreme deals",
+            "postback": {
+              "data": "SR1L1C1"
+            }
+          }
+        }]
+      }
+    }
+  }
+}

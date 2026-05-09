@@ -1,0 +1,38 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "₹ 1,00,00,000* (1 Crore)  Minimum first prize on My11Circle…🏆💰",
+        "description": "📢🏏 Fantasy Cricket Fever Alert! 🏏📢\n\n🔥 Get your game face on for My11circle\u0027s ultimate showdown! 🔥\n\n💥 Bag a cool Rs.5000 Bonus when you sign up now! 💥\n\n💰 Dive into the massive Prize Pool of Rs. 10,50,00,000 (10.5 Crore)* 💰\n\n🏆 Will you be the one to claim the jaw-dropping Rs.1,00,00,000 1st Prize? 🏆\n\n💲 Just Rs.49 gets you in on the action! Don\u0027t miss out! 💲\n\nTo Optout type STOP\n\n*T\u0026C Apply",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/920082519307/lu2o7egz83SR0jH10FKZUzFX",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 224581,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "FCPM3EPSE464L21JQNVY.jpeg",
+          "dimensions": {
+            "width": 1440,
+            "height": 720
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Download Now",
+            "postback": {
+              "data": "{\"clientId\":\"bKi4Xh2rA3wo40JG\",\"postback\":\"{\\\"action\\\":\\\"url_action\\\",\\\"templateType\\\":\\\"rich_card\\\",\\\"postBackData\\\":\\\"Download Now\\\",\\\"action_index\\\":0,\\\"suggested_text\\\":\\\"Download Now\\\",\\\"msg_id\\\":\\\"bKi4Xh2rA3wo40JG410176040323102031427696\\\",\\\"a2p_msg_date\\\":\\\"2024-03-23T10:27:19.616\\\",\\\"template_id\\\":\\\"Gill_Prizepool_1\\\"}\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "http://1kx.in/wOpGDsbSGQ0",
+                "application": "BROWSER"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

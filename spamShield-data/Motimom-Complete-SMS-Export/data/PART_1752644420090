@@ -1,0 +1,39 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL",
+        "imageAlignment": "LEFT"
+      },
+      "content": {
+        "title": "₹20,000 आसानी से अपने बैंक खाते में पाएं",
+        "description": "—\u003e नंबर वेरीफाई करें और बैंक डिटेल्स सबमिट करें\u2028\r\n\r\n—\u003e पैसा तुरंत आपके खाते में मिल जाएगा\u2028\u2028\r\n\r\n—\u003e आपको Kundan Finance द्वारा अप्रूव किया गया है, जिसे Ram FinCorp सपोर्ट करता है\u2028\r\n\r\nTo \u0027Opt-Out\u0027 reply STOP",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/920082519307/md5h1cqm0fsrQv4fa9ACwOgm",
+          "mediaContentType": "image/png",
+          "mediaFileSize": 760572,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "9268_62a2d3f88495aa6a4828d2b48e033e5c.png",
+          "dimensions": {
+            "width": 1440,
+            "height": 720
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "कैश पाएं",
+            "postback": {
+              "data": "{\"clientId\":\"j3q4f19syMx9weFHQw\",\"postback\":\"{\\\"action\\\":\\\"url_action\\\",\\\"templateType\\\":\\\"rich_card\\\",\\\"postBackData\\\":\\\"Custom\\\",\\\"action_index\\\":0,\\\"suggested_text\\\":\\\"कैश पाएं\\\",\\\"msg_id\\\":\\\"j3q4f19syMx9weFHQw8sh0Ynn8bl_507270_87529_1129080\\\",\\\"a2p_msg_date\\\":\\\"2025-07-16T05:40:17.318\\\",\\\"template_id\\\":\\\"Hindi_Easy\\\"}\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://op2.in/s/8sh0Ynn8bl",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

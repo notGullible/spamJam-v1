@@ -1,0 +1,94 @@
+{
+  "message": {
+    "generalPurposeCardCarousel": {
+      "layout": {
+        "cardWidth": "MEDIUM_WIDTH"
+      },
+      "content": [{
+        "title": " INDEPENDENCE DAY OFFER - BUY ANY 3 @ !800",
+        "description": "Buy 3 for ₹1800! Limited edition, best selling handcrafted in India picks—stock’s low, offer ends soon!",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/mdzm1udqyTKFZs0ETlqMykaL",
+          "mediaContentType": "image/png",
+          "mediaFileSize": 544932,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "175446279881.png",
+          "dimensions": {
+            "width": 676,
+            "height": 507
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "SHOP NOW",
+            "postback": {
+              "data": "{\"orgMsgId\":\"28e83578-ae94-49b5-bf94-f054e6b7856c\",\"orgMsgSendTime\":\"2025-08-08T10:48:07.161877Z\",\"campaignId\":\"6895d2327fb0dc3e26d925e3\",\"postback\":\"SA1L1C1\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://baublelove.in/collections/3-for-1800",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }, {
+        "title": " INDEPENDENCE DAY OFFER - BUY ANY 3 @ !800",
+        "description": "Buy 3 for ₹1800! Limited edition, best selling handcrafted in India picks—stock’s low, offer ends soon!",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/me109568S2vZ75d1G0mnWJKZ",
+          "mediaContentType": "image/png",
+          "mediaFileSize": 438725,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "1754547338740.png",
+          "dimensions": {
+            "width": 676,
+            "height": 507
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "SHOP NOW",
+            "postback": {
+              "data": "{\"orgMsgId\":\"28e83578-ae94-49b5-bf94-f054e6b7856c\",\"orgMsgSendTime\":\"2025-08-08T10:48:07.161882Z\",\"campaignId\":\"6895d2327fb0dc3e26d925e3\",\"postback\":\"SA2L1C2\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://baublelove.in/collections/3-for-1800",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }, {
+        "title": " INDEPENDENCE DAY OFFER - BUY ANY 3 @ !800",
+        "description": "Buy 3 for ₹1800! Limited edition, best selling handcrafted in India picks—stock’s low, offer ends soon!",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/mdzm1udtUyGh9p5TepZUjvFl",
+          "mediaContentType": "image/png",
+          "mediaFileSize": 503961,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "1754462853328.png",
+          "dimensions": {
+            "width": 676,
+            "height": 507
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "SHOP NOW",
+            "postback": {
+              "data": "{\"orgMsgId\":\"28e83578-ae94-49b5-bf94-f054e6b7856c\",\"orgMsgSendTime\":\"2025-08-08T10:48:07.161884Z\",\"campaignId\":\"6895d2327fb0dc3e26d925e3\",\"postback\":\"SA3L1C3\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://baublelove.in/collections/3-for-1800",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }]
+    }
+  }
+}

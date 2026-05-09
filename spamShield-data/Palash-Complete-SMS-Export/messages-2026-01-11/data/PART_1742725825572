@@ -1,0 +1,38 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "FLAT ₹20 off expires today 📣Top Rivalry \u003d Top Prizes 🤩",
+        "description": "🟠 SRH ⚔️ RR 🔵First Prize \u003d ₹3 Crore Deadline: 3:30 PM 🚨\r\n\r\n🟠 Chennai vs Mumbai 🔵First Prize \u003d ₹1.5 Crore Deadline: 7:30 PM 🚨\r\n\r\nWhat are you waiting for?",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/334852147892/m8lgtgzy1SM4DeVAHLCv2xko",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 225316,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "20ab8cd42ff64f66bb211543f6ad5318.jpeg",
+          "dimensions": {
+            "width": 1440,
+            "height": 720
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "PLAY NOW",
+            "postback": {
+              "data": "PLAY NOW||230325_rcsret_eng20::2217427189521807003#3#2#0#0#410135550323153015636047#1742725405685#2617427254051654206"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "http://1kx.in/wDWAUPe8WEm",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "JioMotive- Internet Inside Car, Wherever You Are!",
+        "description": "Safety, Security and Convenience for your Beloved Car- JioMotive has all covered!",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/ltrfrwntmxegyjokAkSutUtF",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 118082,
+          "height": "SHORT_HEIGHT",
+          "contentDescription": "welcome.jpg",
+          "dimensions": {
+            "width": 1274,
+            "height": 546
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Buy JioMotive on JioMart",
+            "postback": {
+              "data": "SA1L1C1"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://t.ly/JNsHy",
+                "application": "BROWSER"
+              }
+            }
+          }
+        }, {
+          "action": {
+            "displayText": "Buy JioMotive on Amazon",
+            "postback": {
+              "data": "SA2L1C1"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://t.ly/Y0O3c",
+                "application": "BROWSER"
+              }
+            }
+          }
+        }, {
+          "action": {
+            "displayText": "Learn More",
+            "postback": {
+              "data": "SA3L1C1"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://www.jio.com/jcms/jiomotive/",
+                "application": "BROWSER"
+              }
+            }
+          }
+        }, {
+          "reply": {
+            "displayText": "Explore More",
+            "postback": {
+              "data": "SR1L1C1"
+            }
+          }
+        }]
+      }
+    }
+  }
+}

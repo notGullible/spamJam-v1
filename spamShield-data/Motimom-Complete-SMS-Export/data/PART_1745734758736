@@ -1,0 +1,150 @@
+{
+  "message": {
+    "generalPurposeCardCarousel": {
+      "layout": {
+        "cardWidth": "MEDIUM_WIDTH"
+      },
+      "content": [{
+        "title": "Quick Delivery at your door",
+        "description": "Time is precious, Enjoy Quick Delivery with No Extra Charges",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/m9z6u2951gRhGVQ4rZyFv47W",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 169139,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "image-1745583325999.jpg",
+          "dimensions": {
+            "width": 1440,
+            "height": 720
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Shop Now",
+            "postback": {
+              "data": "{\"orgMsgId\":\"RCS27042025_10037639\",\"orgMsgSendTime\":\"2025-04-27T06:14:27.966381Z\",\"campaignId\":\"\",\"postback\":\"RCS27042025\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://jiomart.page.link/cayx",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }, {
+        "title": "Munch away with big discounts",
+        "description": "Your favorite Tedhe Medhe at 33% OFF, with No extra charges",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/m9z6u297kxA4rpW0fqIaKIpf",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 158929,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "image-1745583326053.jpg",
+          "dimensions": {
+            "width": 1440,
+            "height": 720
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Shop Now",
+            "postback": {
+              "data": "{\"orgMsgId\":\"RCS27042025_10037639\",\"orgMsgSendTime\":\"2025-04-27T06:14:27.966406Z\",\"campaignId\":\"\",\"postback\":\"RCS27042025\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://jiomart.page.link/6YKf",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }, {
+        "title": "Big discounts, brighter smiles",
+        "description": "Flat 33% off on Close up for Sparkling teeth \u0026 You",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/m9z6u29gvEmhL2Uw7xm6Yqua",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 160463,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "image-1745583326127.jpg",
+          "dimensions": {
+            "width": 1440,
+            "height": 720
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Shop Now",
+            "postback": {
+              "data": "{\"orgMsgId\":\"RCS27042025_10037639\",\"orgMsgSendTime\":\"2025-04-27T06:14:27.966417Z\",\"campaignId\":\"\",\"postback\":\"RCS27042025\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://jiomart.page.link/6Qq6",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }, {
+        "title": "Best breakfast deals",
+        "description": "Start your day with 50% OFF on Yogabar Muesli for a Boost",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/m9z6u295WxLCzBTTpHMLKlUQ",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 164347,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "image-1745583326268.jpg",
+          "dimensions": {
+            "width": 1440,
+            "height": 720
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Shop Now",
+            "postback": {
+              "data": "{\"orgMsgId\":\"RCS27042025_10037639\",\"orgMsgSendTime\":\"2025-04-27T06:14:27.96643Z\",\"campaignId\":\"\",\"postback\":\"RCS27042025\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://jiomart.page.link/f56j",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }, {
+        "title": "Fresh deals, Fresher you",
+        "description": "Get 50% OFF on Denver with Quick Free Home Delivery",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/m9z6u29cnFuZ1qdnS6T4e1g7",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 140273,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "image-1745583326340.jpg",
+          "dimensions": {
+            "width": 1440,
+            "height": 720
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Shop Now",
+            "postback": {
+              "data": "{\"orgMsgId\":\"RCS27042025_10037639\",\"orgMsgSendTime\":\"2025-04-27T06:14:27.966439Z\",\"campaignId\":\"\",\"postback\":\"RCS27042025\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://jiomart.page.link/TeVB",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }]
+    }
+  }
+}

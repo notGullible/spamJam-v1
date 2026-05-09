@@ -1,0 +1,38 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "🎉 Attention, Deal Hunters!",
+        "description": "Get Ready for Croma’s Out of the Box Sale!\n\nUnleash your inner shopping beast with unmissable deals:\n\n🤑 Up to 50% Off on MRP: Your favourites, now at unbeatable prices! \n\n💳 Easy EMI up to 24 months: Shop stress-free! \n\n💥 Exchange Benefit up to ₹20,000: Trade in old treasures for incredible savings!\n\n⏰ Hurry! Time is ticking – Offer valid till stocks last\nVisit your nearest Croma store today\n\nT\u0026C apply",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/334852147892/m4h62ayw5vDJ6OhyKhf1CCnF",
+          "mediaContentType": "image/png",
+          "mediaFileSize": 101130,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "0dcd98faa82f4684889a30a4ba323c77.png",
+          "dimensions": {
+            "width": 640,
+            "height": 320
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Locate Nearest Store",
+            "postback": {
+              "data": "Locate Nearest Store||OutOfBox_09Dec24::2217337199291778065#3#2#0#0#410162541215121315480675#1734244995980#2617342449951852811"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "http://1kx.in/QTAjokLjACk",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

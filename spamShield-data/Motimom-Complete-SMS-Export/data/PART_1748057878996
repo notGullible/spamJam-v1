@@ -1,0 +1,39 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL",
+        "imageAlignment": "LEFT"
+      },
+      "content": {
+        "title": "Get Rs.6000 cashback with Kotak811",
+        "description": "—\u003e Activate super card and get cash back of Rs.6000 on card transaction\r\n\r\n—\u003e Enjoy shopping with 5°/• cashback on top brands",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/920082519307/mb0z60q7lYkO2HtDPlai4wiz",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 99075,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "5812_4b8196b2d36317d947f7f1790c56e3b8.jpeg",
+          "dimensions": {
+            "width": 1440,
+            "height": 720
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Open Account",
+            "postback": {
+              "data": "{\"clientId\":\"ZRk3qFoB1TQDCJZO\",\"postback\":\"{\\\"action\\\":\\\"url_action\\\",\\\"templateType\\\":\\\"rich_card\\\",\\\"postBackData\\\":\\\"Custom\\\",\\\"action_index\\\":0,\\\"suggested_text\\\":\\\"Open Account\\\",\\\"msg_id\\\":\\\"ZRk3qFoB1TQDCJZOfHH0SdsIwd_471964_5106_2546130\\\",\\\"a2p_msg_date\\\":\\\"2025-05-24T03:23:23.339\\\",\\\"template_id\\\":\\\"Kotak_23_04\\\"}\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://vl.gl/s/fHH0SdsIwd",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

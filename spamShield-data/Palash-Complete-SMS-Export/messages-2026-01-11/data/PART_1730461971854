@@ -1,0 +1,39 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "HORIZONTAL",
+        "imageAlignment": "LEFT"
+      },
+      "content": {
+        "title": "FREE delivery on orders above ₹99!",
+        "description": "Hi, it’s online now 🟢\n-\u003e The FREE delivery on orders above ₹99.\n\nOrder anything you want from Instamart and get it while scrolling through reels! 😉",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/591683414204/m2ucwxtgyZgY8UQttirFs5do",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 89779,
+          "height": "SHORT_HEIGHT",
+          "contentDescription": "G1K6TT5WZ6IP904IABNI.jpeg",
+          "dimensions": {
+            "width": 768,
+            "height": 1024
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Order Now",
+            "postback": {
+              "data": "{\"clientId\":\"a5xxcxXewmL2vIGn\",\"postback\":\"{\\\"action\\\":\\\"url_action\\\",\\\"templateType\\\":\\\"rich_card\\\",\\\"postBackData\\\":\\\"R\\\",\\\"action_index\\\":0,\\\"suggested_text\\\":\\\"Order Now\\\",\\\"msg_id\\\":\\\"a5xxcxXewmL2vIGnptHauuHw4Ux4hBR1accde47f-aab9-4c16-8db4-4de6c885429c\\\",\\\"a2p_msg_date\\\":\\\"2024-11-01T11:52:51.102\\\",\\\"template_id\\\":\\\"IM_RCS_RU2_10_1nov\\\"}\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://swiggy.onelink.me/888564224/8ff8yct2",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

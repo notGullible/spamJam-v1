@@ -1,0 +1,38 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "Scroll → Scream → Add to Cart 🤯🛒",
+        "description": "• If your gadgets could talk, they’d say “buy me this”! 😂⚡\n• Accessories, kitchen \u0026 home appliances, earbuds, neckbands \u0026 smartwatches 🎧⌚\n• Use 𝐓𝐄𝐂𝐇𝟐𝟎 → 20% Off (up to ₹50) 💥\n• Limited time offer! Tap before your wishlist throws a tantrum 😤✨",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/mj2bdmbv7S3mkYvL5xHLGjrV",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 92012,
+          "height": "TALL_HEIGHT",
+          "contentDescription": "176546578072.jpeg",
+          "dimensions": {
+            "width": 960,
+            "height": 720
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "SHOP NOW",
+            "postback": {
+              "data": "{\"orgMsgId\":\"RCS0152378_1162989178\",\"orgMsgSendTime\":\"2025-12-12T07:59:13.381004Z\",\"campaignId\":\"\",\"postback\":\"RCS0152378_BTN1\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://www.jiomart.com/sections/3p-tech50-coupon-scroll?utm_source\u003drra\u0026utm_medium\u003drcs\u0026utm_campaign\u003dn1pg_crm_bau_cdi_ele_12dec25_555",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

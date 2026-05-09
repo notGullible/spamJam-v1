@@ -1,0 +1,180 @@
+{
+  "message": {
+    "generalPurposeCardCarousel": {
+      "layout": {
+        "cardWidth": "MEDIUM_WIDTH"
+      },
+      "content": [{
+        "description": "Mickey is in town \u0026 is headed to Pantaloons, Vandematram Road, Gota\r\n\r\nMickey \u0026 Friends just dropped into real life \u0026 they’ve never looked this iconic. Catch this Ltd. Edt. street-style drop before its gone",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/334852147892/maqudb2gCCmCwRojuGWyDwEX",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 755492,
+          "height": "SHORT_HEIGHT",
+          "contentDescription": "5c17ca284112454f904487aa300f6ef4.jpeg",
+          "dimensions": {
+            "width": 3000,
+            "height": 1500
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Shop Now",
+            "postback": {
+              "data": "Shop Now||Disney_16_MayFINAL16::2217473985231627428#4#2#0#0#4ae5a182-ba2b-47a6-bf93-3e511bed7d95#1747460156484#2617474601561573104"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://bit.ly/4mjUero",
+                "application": "browser"
+              }
+            }
+          }
+        }, {
+          "reply": {
+            "displayText": "STOP",
+            "postback": {
+              "data": "STOP||Disney_16_MayFINAL16::2217473985231627428#4#1#0#1#4ae5a182-ba2b-47a6-bf93-3e511bed7d95#1747460156484#2617474601561573104"
+            }
+          }
+        }]
+      }, {
+        "description": "A collection of 50 exclusively designed Mickey \u0026 friends IRL collectibles, across apparel \u0026 accessories",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/334852147892/maqudb3bemcHpq7hApdITdGr",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 190808,
+          "height": "SHORT_HEIGHT",
+          "contentDescription": "ab041c5bff214137b1a925850cde5e39.jpeg",
+          "dimensions": {
+            "width": 1440,
+            "height": 720
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Shop Now",
+            "postback": {
+              "data": "Shop Now||Disney_16_MayFINAL16::2217473985231627428#4#2#1#0#4ae5a182-ba2b-47a6-bf93-3e511bed7d95#1747460156484#2617474601561573104"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://bit.ly/4mjUero",
+                "application": "browser"
+              }
+            }
+          }
+        }, {
+          "reply": {
+            "displayText": "STOP",
+            "postback": {
+              "data": "STOP||Disney_16_MayFINAL16::2217473985231627428#4#1#1#1#4ae5a182-ba2b-47a6-bf93-3e511bed7d95#1747460156484#2617474601561573104"
+            }
+          }
+        }]
+      }, {
+        "description": "Exclusively available at Pantaloons!!!",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/334852147892/maqudb2jiTYVl9CpDqrb0Yji",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 215370,
+          "height": "SHORT_HEIGHT",
+          "contentDescription": "33da01b116924ef0a2857873b50531a1.jpeg",
+          "dimensions": {
+            "width": 1440,
+            "height": 720
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Shop Now",
+            "postback": {
+              "data": "Shop Now||Disney_16_MayFINAL16::2217473985231627428#4#2#2#0#4ae5a182-ba2b-47a6-bf93-3e511bed7d95#1747460156484#2617474601561573104"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://bit.ly/4mjUero",
+                "application": "browser"
+              }
+            }
+          }
+        }, {
+          "reply": {
+            "displayText": "STOP",
+            "postback": {
+              "data": "STOP||Disney_16_MayFINAL16::2217473985231627428#4#1#2#1#4ae5a182-ba2b-47a6-bf93-3e511bed7d95#1747460156484#2617474601561573104"
+            }
+          }
+        }]
+      }, {
+        "description": "Exclusively available at Pantaloons!!!",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/334852147892/maqudb37Z1k36xEAO5JgCFyE",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 661060,
+          "height": "SHORT_HEIGHT",
+          "contentDescription": "0159a84a34464e248b39ee388386b74a.jpeg",
+          "dimensions": {
+            "width": 3000,
+            "height": 1500
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Shop Now",
+            "postback": {
+              "data": "Shop Now||Disney_16_MayFINAL16::2217473985231627428#4#2#3#0#4ae5a182-ba2b-47a6-bf93-3e511bed7d95#1747460156484#2617474601561573104"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://bit.ly/4mjUero",
+                "application": "browser"
+              }
+            }
+          }
+        }, {
+          "reply": {
+            "displayText": "STOP",
+            "postback": {
+              "data": "STOP||Disney_16_MayFINAL16::2217473985231627428#4#1#3#1#4ae5a182-ba2b-47a6-bf93-3e511bed7d95#1747460156484#2617474601561573104"
+            }
+          }
+        }]
+      }, {
+        "description": "Experience Mickey \u0026 Friends – In real life!",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/334852147892/maqudb4a0JW8lj20qNkEaOwH",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 461568,
+          "height": "SHORT_HEIGHT",
+          "contentDescription": "a468d28542d8474e9983472012293f8d.jpeg",
+          "dimensions": {
+            "width": 3000,
+            "height": 1500
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Shop Now",
+            "postback": {
+              "data": "Shop Now||Disney_16_MayFINAL16::2217473985231627428#4#2#4#0#4ae5a182-ba2b-47a6-bf93-3e511bed7d95#1747460156484#2617474601561573104"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://bit.ly/4mjUero",
+                "application": "browser"
+              }
+            }
+          }
+        }, {
+          "reply": {
+            "displayText": "STOP",
+            "postback": {
+              "data": "STOP||Disney_16_MayFINAL16::2217473985231627428#4#1#4#1#4ae5a182-ba2b-47a6-bf93-3e511bed7d95#1747460156484#2617474601561573104"
+            }
+          }
+        }]
+      }]
+    }
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "JioFind- Never Lose What Matters",
+        "description": "Live Tracking, Movement History, Remote Voice Monitoring, GeoFencing Alerts and more",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/mfc6ruh8RHS6i0vSY9fX4vFV",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 157094,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "1756891271958.jpeg",
+          "dimensions": {
+            "width": 1275,
+            "height": 547
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Buy JioFind at 1499 Only",
+            "postback": {
+              "data": "{\"orgMsgId\":\"cb029ab4-4bac-4ff3-aa25-966408022702\",\"orgMsgSendTime\":\"2025-09-09T06:48:10.887581Z\",\"campaignId\":\"68bfb249ec220d7409d9236f\",\"postback\":\"SA1L1C1\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://www.amazon.in/dp/B0FDWRPR8L",
+                "application": "browser"
+              }
+            }
+          }
+        }, {
+          "action": {
+            "displayText": "Buy JioFind Pro at 2499",
+            "postback": {
+              "data": "{\"orgMsgId\":\"cb029ab4-4bac-4ff3-aa25-966408022702\",\"orgMsgSendTime\":\"2025-09-09T06:48:10.887588Z\",\"campaignId\":\"68bfb249ec220d7409d9236f\",\"postback\":\"SA2L1C1\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://www.amazon.in/dp/B0FDWPR786",
+                "application": "browser"
+              }
+            }
+          }
+        }, {
+          "action": {
+            "displayText": "Learn More",
+            "postback": {
+              "data": "{\"orgMsgId\":\"cb029ab4-4bac-4ff3-aa25-966408022702\",\"orgMsgSendTime\":\"2025-09-09T06:48:10.887592Z\",\"campaignId\":\"68bfb249ec220d7409d9236f\",\"postback\":\"SA3L1C1\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://www.jio.com/jiofind",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

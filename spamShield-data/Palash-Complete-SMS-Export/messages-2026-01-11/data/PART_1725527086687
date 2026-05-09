@@ -1,0 +1,38 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "NFO-HSBC India Export Opportunities Fund",
+        "description": "Invest in the fund that aims to benefit from India’s Export Growth.",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/m0marpitYf0oIoBfn4aptbj8",
+          "mediaContentType": "image/gif",
+          "mediaFileSize": 667898,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "HSBC2.gif",
+          "dimensions": {
+            "width": 1274,
+            "height": 546
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Invest Now",
+            "postback": {
+              "data": "SA1L1C1"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://mycams.camsonline.com/camsapp/myCAMSInvestment.aspx?amc\u003dx2dVkQDTnufoEkes2jgRIGSIQSiLZ_1gUkoty9eA8Yj4SxtIUw6dl7JKZUj4dCHoAq3BaOQqiC4kGJBOF8x7WKvach13or_u_Cvc9lRwc_yalGt3-UcyzUw5-UCRWVyCsCaE1wZCTgCboy-LLQA0UQ%3D%3D\u0026utm_source\u003dJIORCS\u0026utm_medium\u003dSMS\u0026utm_campaign\u003dNFOExport\u0026utm_id\u003d123",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "🚀 Introducing Tata AIA Multicap Opportunities Fund – New Fund Offer (NFO)",
+        "description": "🛡️ Life cover + Wealth Creation  \n⭐ All funds are rated 4 \u0026 5 stars˜\n💸 Tax benefits upto ₹46,800⁺\n \n📅 NFO Period: 24th– 31st December 2025\n \n📈 Pay ₹𝟖,𝟖𝟑𝟎/𝐦𝐨𝐧𝐭𝐡¹² get ₹𝟏 𝐜𝐫𝐨𝐫𝐞 life cover +₹𝟒.𝟔𝐜𝐫𝐨𝐫𝐞  Tax-free Returns @19.87%⁺⁺",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/mjb0b1fiJqhfkBA9hYjFt23b",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 132303,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "176603196144.jpeg",
+          "dimensions": {
+            "width": 1274,
+            "height": 546
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Get Quote",
+            "postback": {
+              "data": "{\"orgMsgId\":\"14093MzYIfce@3003@0\",\"orgMsgSendTime\":\"2025-12-26T05:42:41.011655Z\",\"campaignId\":\"3003\",\"postback\":\"SA1L1C1\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://jfxv.akamaized.net/JBMCampaigns/userAgent/urlrd5.html?m\u003duyVkmmX1pE1i56Ru2punxHahdlRJjcGja7QDrn0VVN9AkYZN2vo3MaE\u003d\u0026rv\u003daHR0cHM6Ly93d3cudGF0YWFpYS5jb20vY2FtcGFpZ24vVEFUQS1BSUEtTGlmZS1JbnN1cmFuY2UtV2VhbHRoLVBsYW4tUG9saWN5LU1hcmtldC1MaW5rZWQtUmV0dXJuLUNhbGN1bGF0b3IuaHRtbD91dG1fY29kZT1OQk9DUkZCSUxQTEFMMzYmY2FtY29kZT0xNzIyJmNpZD1yY3M6cGFpZC1yY3M6aXBfYm9mdV9pbHBfbmZvX3Jjc19ub250ZXJtX2JvX2RlYzI1OmJvZnVfaWxwX25mb19yY3NfMjVfNDRfYm86aWxwX25mb19zdGF0aWNfMTd0aF9kZWMyNToxNzIyJnV0bV9zb3VyY2U9cmNzJnV0bV9tZWRpdW09cGFpZC1yY3MmdXRtX2NhbXBhaWduPWlwX2JvZnVfbmZvX2lscF9yY3Nfbm9udGVybV9ib19kZWMyNSZ1dG1fYWRncm91cD1ib2Z1X2lscF9uZm9fcmNzXzI1XzQ0X2JvJnV0bV9jb250ZW50PWlscF9uZm9fc3RhdGljXzE3dGhfZGVjMjUmY2NmbG93PUJP\u0026lak\u003doiruhndkjdhteosjysj",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

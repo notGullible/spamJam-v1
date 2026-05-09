@@ -1,0 +1,51 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL",
+        "imageAlignment": "LEFT"
+      },
+      "content": {
+        "title": "Sell Your Car in a Single Click",
+        "description": "- Online Quote in Minutes\n- Free Car Inspection From Home\n- Quick RC Transfer\n- Sell From Anywhere",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/920082519307/lt43jt9f4jhdM1QGkm2Qkeqi",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 180943,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "QI489Z4SSB5S4JMIPZQL.jpg",
+          "dimensions": {
+            "width": 1440,
+            "height": 720
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Call \u0026 Press 1",
+            "postback": {
+              "data": "{\"clientId\":\"63v9U7poOH5V8ZTH\",\"postback\":\"{\\\"action\\\":\\\"dialer_action\\\",\\\"templateType\\\":\\\"rich_card\\\",\\\"postBackData\\\":\\\"Call \u0026 Press 1\\\",\\\"action_index\\\":0,\\\"suggested_text\\\":\\\"Call \u0026 Press 1\\\",\\\"msg_id\\\":\\\"63v9U7poOH5V8ZTH7b2dea2e-e8ce-11ee-9460-028cbc077d42\\\",\\\"a2p_msg_date\\\":\\\"2024-03-23T04:52:14.281\\\",\\\"template_id\\\":\\\"Cars24P1\\\"}\"}"
+            },
+            "dialerAction": {
+              "dialPhoneNumber": {
+                "phoneNumber": "+919999844169"
+              }
+            }
+          }
+        }, {
+          "action": {
+            "displayText": "Book an Appointment Now!",
+            "postback": {
+              "data": "{\"clientId\":\"63v9U7poOH5V8ZTH\",\"postback\":\"{\\\"action\\\":\\\"url_action\\\",\\\"templateType\\\":\\\"rich_card\\\",\\\"postBackData\\\":\\\"Book an Appointment Now!\\\",\\\"action_index\\\":1,\\\"suggested_text\\\":\\\"Book an Appointment Now!\\\",\\\"msg_id\\\":\\\"63v9U7poOH5V8ZTH7b2dea2e-e8ce-11ee-9460-028cbc077d42\\\",\\\"a2p_msg_date\\\":\\\"2024-03-23T04:52:14.281\\\",\\\"template_id\\\":\\\"Cars24P1\\\"}\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://profuse.gotrackier.com/click?campaign_id\u003d19\u0026pub_id\u003d50\u0026source\u003dC20_23MAR",
+                "application": "BROWSER"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

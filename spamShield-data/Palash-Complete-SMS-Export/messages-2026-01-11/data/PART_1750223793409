@@ -1,0 +1,38 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "₹125 FREE cash on the move!💸",
+        "description": "Wait, don’t let it slip away before you use it!😱\nSave now with no strings attached🤩\nShop anything you want and save ₹125 with Zepto Cash💰",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/334852147892/mc0emkxeA13oB3U5XImtlv1I",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 87830,
+          "height": "SHORT_HEIGHT",
+          "contentDescription": "d7b7d582a7a647c6af9cf3ffd76f9c67.jpg",
+          "dimensions": {
+            "width": 1440,
+            "height": 480
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Use FREE cash!!!!!",
+            "postback": {
+              "data": "freecash||w_fa_125_17J::2217500787271239706#3#2#0#0#410135350618102523221227#1750223792541#2617502237921689689"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://zepto-prod.onelink.me/tC90/70h3zyvx",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

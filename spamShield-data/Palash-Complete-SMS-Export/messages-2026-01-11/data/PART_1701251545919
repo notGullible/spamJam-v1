@@ -1,0 +1,37 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "Banking is simpler than ever",
+        "description": "Banking is simpler than ever with a Zero Balance Savings Account with Kotak811",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/920082519307/lor63jbklmEbIevYvEnv805T",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 88278,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "TWOLUPA2ZSBNQK3PJOF5.png",
+          "dimensions": {
+            "width": 1440,
+            "height": 720
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Open Account",
+            "postback": {
+              "data": "{\"clientId\":\"00k1SFxFGVGWwczs\",\"postback\":\"{\\\"action\\\":\\\"url_action\\\",\\\"templateType\\\":\\\"rich_card\\\",\\\"postBackData\\\":\\\"5673f81e-10b1-40f0-9826-3a58efb0e0e1\\\",\\\"action_index\\\":0,\\\"suggested_text\\\":\\\"Open Account\\\",\\\"msg_id\\\":\\\"00k1SFxFGVGWwczs5673f81e-10b1-40f0-9826-3a58efb0e0e1\\\",\\\"a2p_msg_date\\\":\\\"2023-11-29T09:52:18.508\\\",\\\"template_id\\\":\\\"kotak_811_kt_viva\\\"}\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://www.kotak811.com/open-zero-balance-savings-account?source\u003d811Newviva\u0026banner\u003dACInstant\u0026pubild\u003dRCS_1"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

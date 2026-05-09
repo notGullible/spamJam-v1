@@ -1,0 +1,38 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "Pay in seconds, stack rewards in style.",
+        "description": "💯 ✅ Save up to ₹10,000* on Apple products\n🎁💳 Activation vouchers up to ₹2,700*\n✈️🏨 6X–12X rewards on flights, hotels and shopping vouchers via iShop",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/mj9u0hwq1kwxm4KqtaQveD0q",
+          "mediaContentType": "image/gif",
+          "mediaFileSize": 2494224,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "1765881738976.gif",
+          "dimensions": {
+            "width": 960,
+            "height": 720
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Check your eligibility",
+            "postback": {
+              "data": "{\"orgMsgId\":\"95141Pb0YVce@3050@0\",\"orgMsgSendTime\":\"2025-12-27T10:05:00.712072Z\",\"campaignId\":\"3050\",\"postback\":\"SA1L1C1\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://jfxv.akamaized.net/JBMCampaigns/userAgent/urlrd5.html?m\u003djlwMJeCYAB5FmTEfBQ+O1RnUOcs+pTngPi2oWy8MuKnBgVIBy0zQnf8\u003d\u0026rv\u003daHR0cHM6Ly9jYW1wYWlnbnMuaWNpY2liYW5rLmNvbS9jcmVkaXQtY2FyZC9ydXBheS9pbmRleC5odG1sP3V0bV9tZWRpdW09RGlzcCZ1dG1fc291cmNlPUppb1JDUyZ1dG1fY2FtcGFpZ249Q0NfQWNxX2NwY19KaW9SQ1NfUEFOLUluZGlhX0hISVUtU2FsLUNSSUYtRUwtU2FsYXJpZWQtRW1wbG95ZWVzLUFmZmx1ZW5jZS1SdXBheS1HSUYxXzEyLTI1JnV0bV9hdWQ9U2FsYXJpZWQtRW1wbG95ZWVzLUFmZmx1ZW5jZS1Db2hvcnQtUnVwYXkmdXRtX2NoYW5uZWw9RGlzcCZ1dG1fY2FtcGFpZ250eXBlPUppb1JDUyZ1dG1fY29udGVudD1HSUYxLWRlYy0yNSZ1dG1fdGVybT1OQSZ1dG1fbWF0Y2h0eXBlPU5BJnV0bV9wbGFjZW1lbnQ9TkEmdXRtX2FkZ3JvdXA9TkEmdXRtX2xtcz1DQ19BY3FfY3BjX0ppb1JDU19QQU4tSW5kaWFfSEhJVS1TYWwtQ1JJRi1FTC1TYWxhcmllZC1FbXBsb3llZXMtQWZmbHVlbmNlLVJ1cGF5LUdJRjFfMTItMjUtbmEtTkEtbmEtTkEtbmEtTkEtbmEtR0lGMS1kZWMtMjUtbmEtRGlzcC1uYS1KaW9SQ1M\u003d\u0026lak\u003doiruhndkjdhteosjysj",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

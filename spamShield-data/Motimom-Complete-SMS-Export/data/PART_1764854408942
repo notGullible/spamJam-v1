@@ -1,0 +1,38 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "Flat 30% Off – Limited Time",
+        "description": "Use SAVE30NOW for an extra 30% off curated premium ranges across Home \u0026 Lifestyle, Fashion, Electronics and more. Biggest discount of the season!",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/mircmw01Uts40ClkWpRfdUAR",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 50763,
+          "height": "TALL_HEIGHT",
+          "contentDescription": "1764756357219.jpeg",
+          "dimensions": {
+            "width": 676,
+            "height": 507
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Shop Now!",
+            "postback": {
+              "data": "{\"orgMsgId\":\"RCS0151514_993532225\",\"orgMsgSendTime\":\"2025-12-04T13:20:06.607862Z\",\"campaignId\":\"\",\"postback\":\"RCS0151514_BTN1\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://www.jiomart.com/all-topdeals?section_id\u003d29673?utm_source\u003drra\u0026utm_medium\u003drcs\u0026utm_campaign\u003dn1pg_crm_bau_coupon_gen_4dec25_540",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

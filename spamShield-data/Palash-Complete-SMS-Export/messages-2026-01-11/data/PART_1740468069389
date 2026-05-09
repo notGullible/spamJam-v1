@@ -1,0 +1,38 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "Win Free Bike Every day.",
+        "description": "Join the free tournament \u0026 play to win free bike every day on RummyCircle. Download now.",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/m74nlo44e0yYaKYT2Suw87hT",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 122339,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "rummy-feb14.jpg",
+          "dimensions": {
+            "width": 1274,
+            "height": 546
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Play Now!",
+            "postback": {
+              "data": "{\"orgMsgId\":\"45495a7b-128e-446e-9a53-1c3ced3776bf\",\"orgMsgSendTime\":\"2025-02-25T07:21:04.609241Z\",\"campaignId\":\"67bd6639703c7913848a9ccd\",\"postback\":\"SA1L1C1\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://rummycircle.onelink.me/Ujjb?af_xp\u003dapp\u0026pid\u003djioads_int\u0026deep_link_value\u003dhttps%3A%2F%2Fwww.rummycircle.com%2Flobby%3Fdl%3DtournamentLobbyL2%26tabId%3D39\u0026af_click_lookback\u003d1d\u0026af_channel\u003djioads_playstore_pub\u0026af_ad\u003dMunmun_winfreebikeeveryday\u0026af_adset\u003djiosms_panindia_minusGJWB\u0026c\u003dapp_panindia\u0026af_pmod_lookback_window\u003d1d\u0026af_pmod_priority\u003dequal\u0026utm_source\u003djioads_playstore_pub\u0026utm_content\u003dMunmun_winfreebikeeveryday\u0026utm_medium\u003djiosms_panindia_minusGJWB\u0026utm_campaign\u003dapp_panindia\u0026af_android_url\u003dhttps://play.google.com/store/apps/details?id\u003dcom.games24x7.rummycircle.rummy",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

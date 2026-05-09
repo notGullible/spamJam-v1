@@ -1,0 +1,38 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "Happy Hour Offer Expires at 9 PM Today",
+        "description": "Use Coupon Code given below to get Flat Rs. 100 Off on your next One JioMart Quick Order. T\u0026CA",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/mf2lc5qdWCggXAKAvHIX9fXN",
+          "mediaContentType": "image/png",
+          "mediaFileSize": 69316,
+          "height": "TALL_HEIGHT",
+          "contentDescription": "1756463187416.png",
+          "dimensions": {
+            "width": 960,
+            "height": 720
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Show Coupon",
+            "postback": {
+              "data": "{\"orgMsgId\":\"camp30082025_61337957_oracle\",\"orgMsgSendTime\":\"2025-09-02T13:38:16.500269Z\",\"campaignId\":\"\",\"postback\":\"camp30082025_BTN1\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://relianceretail.com/JioMart/?jiocpn\u003d69b870b7868c275ff46f98947d7d1799",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

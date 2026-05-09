@@ -1,0 +1,38 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "Luxury Stay Deal! 30% Off Taj Vouchers with NeuCard",
+        "description": "Enjoy 10% savings every time you shop!*\n\nUnlock premium rewards with the Tata Neu HDFC Bank Credit Card – now with ZERO joining fee!\n\n🔥 30% OFF Taj Vouchers for your next stay\n💸 10% savings on Tata Brands\n🧾 5% savings on Bill Payments \u0026 Insurance\n💳 1.5% savings on UPI Payments\n🛫 12 FREE Airport Lounge Access per year\n🚀 Apply Now \u0026 Start Saving!",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/mbuk5qn4d92WzOTgXRXbs4yT",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 98810,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "1744620873339.jpeg",
+          "dimensions": {
+            "width": 1274,
+            "height": 546
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Apply Now",
+            "postback": {
+              "data": "{\"orgMsgId\":\"8dfb26c1-0f8e-43a4-bea9-c4c050063314\",\"orgMsgSendTime\":\"2025-06-13T09:47:15.575284Z\",\"campaignId\":\"684bc99d9dacae11235ce724\",\"postback\":\"SA1L1C1\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://www.tataneu.com/v2/finance/creditcard/pdp/neucard?utm_source\u003dPartnerships_external\u0026utm_medium\u003dJBM\u0026utm_campaign\u003dMKT_ST-FS_HD-PRF_BS-NTT_PL-BOT_CH-AL_TP-PLC_DT-20250606_CT-NC_OJ-ACQ_LP-TN_BD-NCD_CO-NewPDP_IHCL",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

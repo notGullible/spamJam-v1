@@ -1,0 +1,38 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "Breaking News! 🚨 Term Insurance @ 0% GST",
+        "description": "Were you born between 1980–2000? Axis Max Life has a special plan just for you:\n✨ 100% Premium Return\n⚡ 3-Hour Insta Claim\n💰 Just ₹578/month\n💼 Extra 15% OFF for salaried\n📈 Save up to ₹54,600 in tax benefits\n👉 Tap to Buy Now \u0026 Lock Your Rate",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/mgrkx54zRPgfvhTuAbIIPLx1",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 164341,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "1757997861521.jpeg",
+          "dimensions": {
+            "width": 1274,
+            "height": 546
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Get Quote",
+            "postback": {
+              "data": "{\"orgMsgId\":\"37037D3QeVce@329@0\",\"orgMsgSendTime\":\"2025-10-16T06:12:17.206602Z\",\"campaignId\":\"329\",\"postback\":\"SA1L1C1\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://jfxv.akamaized.net/JBMCampaigns/userAgent/urlrd5.html?m\u003dfFpnHH4HdUrlPlzqfUgWZhyuCImNkMNQrk/EWFaog9VtdgxN2WP4hN8\u003d\u0026rv\u003daHR0cHM6Ly93d3cuYXhpc21heGxpZmUuY29tL3Rlcm0taW5zdXJhbmNlLXBsYW5zL3ByZW1pdW0tY2FsY3VsYXRvcj91dG1Db2RlPTE0MzcxMjY2NCZ1dG1fc291cmNlPVBhcnRuZXJzaGlwX0ppbyZ1dG1fbWVkaXVtPVJDUyZ1dG1fY2FtcGFpZ249Q29ob3J0MSZ1dG1fY29udGVudD1NZXNzYWdlMiZ1dG1fdGhlbWU9MUNyb3JlJnV0bV90ZXJtPTU3OF8xQ3JfQWdlQmV0d2VlbllvdW5nYW5kT2xkX18yNTA3MjVfSlNQMQ\u003d\u003d\u0026lak\u003doiruhndkjdhteosjysj",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

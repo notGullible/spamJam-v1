@@ -1,0 +1,37 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "Enjoy 𝗙𝗥𝗘𝗘 𝗗𝗲𝗹𝗶𝘃𝗲𝗿𝘆 for you Today !",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/mg69awuei72YBKILgE4xBF3u",
+          "mediaContentType": "image/png",
+          "mediaFileSize": 69316,
+          "height": "TALL_HEIGHT",
+          "contentDescription": "1758520843547.png",
+          "dimensions": {
+            "width": 960,
+            "height": 720
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Shop Now",
+            "postback": {
+              "data": "{\"orgMsgId\":\"RCS3009202_13906788_oracle\",\"orgMsgSendTime\":\"2025-09-30T07:53:39.500148Z\",\"campaignId\":\"\",\"postback\":\"RCS3009202_BTN1\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://www.jiomart.com/",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

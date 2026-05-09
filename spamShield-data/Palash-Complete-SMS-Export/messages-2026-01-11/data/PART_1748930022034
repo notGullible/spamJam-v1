@@ -1,0 +1,38 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "Your old phone is worth more than you think 💸",
+        "description": "Hey\n\nUpgrading to a new phone? Always exciting, right? 📱✨\nBut hey — what happened to the old one?\n\nIf it’s just lying around, don’t let it lose its value.\n\nWe’ve got the best price waiting for it!\n\n✔️ Check its value in seconds \n🚚 Book free doorstep pickup \n⚡ Get instant payment, hassle-free\n\nWhy let it gather dust when it can bring in easy cash?",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/mb4yuzkpDn1iqUQpjgkG2ovL",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 63693,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "1748256426398.jpeg",
+          "dimensions": {
+            "width": 1274,
+            "height": 546
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Sell Now",
+            "postback": {
+              "data": "{\"orgMsgId\":\"4c94df4b-21f6-4247-931b-94484f1b8130\",\"orgMsgSendTime\":\"2025-06-03T05:53:40.446742Z\",\"campaignId\":\"683e8d11df39d03283dc29bf\",\"postback\":\"SA1L1C1\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://www.cashify.in/sell-old-mobile-phone?__utmrg\u003dimei_RCS_BB_Adzurite\u0026utm_source\u003dPartnerships\u0026utm_medium\u003dimei_RCS\u0026utm_campaign\u003dAdzurite_imei_RCS\u0026utm_term\u003dBB_DSP\u0026utm_content\u003dimei_RCS_OP",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

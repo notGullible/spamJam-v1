@@ -1,0 +1,38 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "Fresh veggies at JUST ₹9 🤩🧅🍅",
+        "description": "Now make healthy choices everyday without breaking the bank! 💪\n👉Tomato (250 gm) at ₹9\n👉Onion (500 gm) at ₹9\nThe same quality \u0026 freshness in just 10 mins 🚀",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/334852147892/mhpq0haqLOYligIM7rzbaRDz",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 74010,
+          "height": "SHORT_HEIGHT",
+          "contentDescription": "311fc222381743fc9a81775422bad108.jpg",
+          "dimensions": {
+            "width": 1440,
+            "height": 480
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Order now",
+            "postback": {
+              "data": "Order now||fnv_rs9_8Nov::2217625197821519424#3#2#0#0#410161851109102627193145#1762665042741#2617626650421311834"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://zepto-prod.onelink.me/tC90/0ja9zlfr",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

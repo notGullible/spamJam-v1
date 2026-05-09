@@ -1,0 +1,37 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "You have a membership update...",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/mgt0kcwumpP1WxBFNaCEYFxw",
+          "mediaContentType": "image/png",
+          "mediaFileSize": 251774,
+          "height": "TALL_HEIGHT",
+          "contentDescription": "1760522541985.png",
+          "dimensions": {
+            "width": 960,
+            "height": 720
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Read More",
+            "postback": {
+              "data": "{\"orgMsgId\":\"RCS161025_195568931\",\"orgMsgSendTime\":\"2025-10-16T06:11:06.525129Z\",\"campaignId\":\"\",\"postback\":\"RCS161025\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://jm101.com/S/zs01.html?key\u003d57420042959 ",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

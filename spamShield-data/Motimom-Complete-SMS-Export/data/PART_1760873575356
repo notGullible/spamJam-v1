@@ -1,0 +1,37 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "Fast forward to the Big league now with bigger benefits!",
+        "description": "This festive season, bring home the Mahindra XUV700 with:\n \n✅ GST benefits\n✅ Exclusive festive offers\n \nThat’s right! With the existing GST benefits, now avail additional bumper offer!\nBenefits up to ₹2.24 lacs await you.\n \nAct fast – Call Now!\n \nReply STOP to unsubscribe.",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/mgrwsv43evzIdBU1thUOj4ew",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 163787,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "1760170266365.jpeg",
+          "dimensions": {
+            "width": 1274,
+            "height": 546
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Call Now",
+            "postback": {
+              "data": "{\"orgMsgId\":\"57322HwTSTce@472@0\",\"orgMsgSendTime\":\"2025-10-19T11:32:51.508965Z\",\"campaignId\":\"472\",\"postback\":\"SA1L1C1\"}"
+            },
+            "dialerAction": {
+              "dialPhoneNumber": {
+                "phoneNumber": "18002686030"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

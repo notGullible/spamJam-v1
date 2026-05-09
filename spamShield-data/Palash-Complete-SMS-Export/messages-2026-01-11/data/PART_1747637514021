@@ -1,0 +1,58 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "JioMotive- Never Befor Offer. Get yours at just ₹3999 Only!",
+        "description": "4G GPS Tracking, Wifi Inside Car, Car Security- JioMotive has all covered!",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/magpkk24qHYXu2D0IDjSAo8o",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 108107,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "crazy_offer_1.jpg",
+          "dimensions": {
+            "width": 1274,
+            "height": 546
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Buy JioMotive on Amazon",
+            "postback": {
+              "data": "{\"orgMsgId\":\"632ef61e-42b4-4e94-8c00-051811506621\",\"orgMsgSendTime\":\"2025-05-19T06:48:00.215438Z\",\"campaignId\":\"682ab77ee7e4bf8bea6dab8b\",\"postback\":\"SA1L1C1\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://t.ly/Y0O3c",
+                "application": "browser"
+              }
+            }
+          }
+        }, {
+          "action": {
+            "displayText": "Visit Us",
+            "postback": {
+              "data": "{\"orgMsgId\":\"632ef61e-42b4-4e94-8c00-051811506621\",\"orgMsgSendTime\":\"2025-05-19T06:48:00.215461Z\",\"campaignId\":\"682ab77ee7e4bf8bea6dab8b\",\"postback\":\"SA2L1C1\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://www.jio.com/jcms/jiomotive/",
+                "application": "browser"
+              }
+            }
+          }
+        }, {
+          "reply": {
+            "displayText": "Learn More",
+            "postback": {
+              "data": "{\"orgMsgId\":\"632ef61e-42b4-4e94-8c00-051811506621\",\"orgMsgSendTime\":\"2025-05-19T06:48:00.215474Z\",\"campaignId\":\"682ab77ee7e4bf8bea6dab8b\",\"postback\":\"SR1L1C1\"}"
+            }
+          }
+        }]
+      }
+    }
+  }
+}

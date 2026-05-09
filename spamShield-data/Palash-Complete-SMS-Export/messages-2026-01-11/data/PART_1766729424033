@@ -1,0 +1,38 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "Save 5%* with India’s Best Credit Card for UPI",
+        "description": "💳 With Kiwi, get a Lifetime FREE Credit Card for UPI with no joining fees\n💰 Earn real, withdrawable cashback on everyday UPI transactions.\n💳Convert your UPI spends into easy EMI\n🚫 No gimmicks, no points, no coupons, just real cash",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/misg9086xoT82Vi9Lqu35jOp",
+          "mediaContentType": "image/png",
+          "mediaFileSize": 704952,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "176249462058.png",
+          "dimensions": {
+            "width": 1274,
+            "height": 546
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Apply Now",
+            "postback": {
+              "data": "{\"orgMsgId\":\"14318NiW4Xce@2985@0\",\"orgMsgSendTime\":\"2025-12-26T06:10:22.807232Z\",\"campaignId\":\"2985\",\"postback\":\"SA1L1C1\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://jfxv.akamaized.net/JBMCampaigns/userAgent/urlrd5.html?m\u003da3QhXLx7uMT5XrHB6ciM6LWBYHjbBkUwpwrPwn+uYGqbQnM4rdEz7vk\u003d\u0026rv\u003daHR0cHM6Ly9nb2tpd2kuc25nLmxpbmsvRDVvd3EvM2t0Nz91dG1fc291cmNlPWppb19pZ25pdGU\u003d\u0026lak\u003doiruhndkjdhteosjysj",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

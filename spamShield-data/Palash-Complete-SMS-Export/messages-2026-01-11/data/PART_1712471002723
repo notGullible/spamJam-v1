@@ -1,0 +1,45 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "Super Savings on Summer essentials",
+        "description": "Shower in savings with exclusive discounts",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/lun20oplzSAfxubPoj7GqCjy",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 146260,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "SummerWelcome.jpg",
+          "dimensions": {
+            "width": 1274,
+            "height": 546
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Supreme Deals",
+            "postback": {
+              "data": "SA1L1C1"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://www.jiomart.com/summer?utm_source\u003djiomart\u0026utm_medium\u003drcs\u0026utm_campaign\u003dn1pg_crm_summersale_fmc_gen_06apr24_558",
+                "application": "BROWSER"
+              }
+            }
+          }
+        }, {
+          "reply": {
+            "displayText": "Discover our Range",
+            "postback": {
+              "data": "SR1L1C1"
+            }
+          }
+        }]
+      }
+    }
+  }
+}

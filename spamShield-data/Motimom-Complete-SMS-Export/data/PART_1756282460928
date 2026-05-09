@@ -1,0 +1,37 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "You have New Message from JioMart.",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/metp4c2yOMkyBlDQyNzRLSyT",
+          "mediaContentType": "image/png",
+          "mediaFileSize": 76424,
+          "height": "TALL_HEIGHT",
+          "contentDescription": "1756212618469.png",
+          "dimensions": {
+            "width": 960,
+            "height": 720
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Click here",
+            "postback": {
+              "data": "{\"orgMsgId\":\"RCS2682500_12649194a_oracle\",\"orgMsgSendTime\":\"2025-08-27T08:14:18.643322Z\",\"campaignId\":\"\",\"postback\":\"RCS2682500_BTN1\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://relianceretail.com/JioMart/?offer\u003d10",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

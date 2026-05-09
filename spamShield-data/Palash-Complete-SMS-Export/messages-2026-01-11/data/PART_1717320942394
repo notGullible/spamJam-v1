@@ -1,0 +1,39 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL",
+        "imageAlignment": "LEFT"
+      },
+      "content": {
+        "title": "सिर्फ़ ₹1 रुपये मैं जीतें ₹1,00,000/- (1 लाख)",
+        "description": "WinZO Ludo जॉइन करें और ₹50,00,000/- तक रोज़ जीतें \r\n\r\nअभी रजिस्टर करें और ₹550 अपने अकाउंट मैं पायें",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/920082519307/lwhfr4d4wNTIdQfjjoVP0Al6",
+          "mediaContentType": "image/png",
+          "mediaFileSize": 1077112,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "8641_afcf447429f4f2a6de28d257159aff6b.png",
+          "dimensions": {
+            "width": 1440,
+            "height": 720
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "यहाँ क्लिक करें",
+            "postback": {
+              "data": "{\"clientId\":\"FtlrwEHk6VNzvxsS\",\"postback\":\"{\\\"action\\\":\\\"url_action\\\",\\\"templateType\\\":\\\"rich_card\\\",\\\"postBackData\\\":\\\"Custom\\\",\\\"action_index\\\":0,\\\"suggested_text\\\":\\\"यहाँ क्लिक करें\\\",\\\"msg_id\\\":\\\"FtlrwEHk6VNzvxsSVGg0KeIGmy_379807_645039_1990760\\\",\\\"a2p_msg_date\\\":\\\"2024-06-02T09:35:41.586\\\",\\\"template_id\\\":\\\"WinZO_Rs1_Hindi_New5\\\"}\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://vl.gl/s/VGg0KeIGmy",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

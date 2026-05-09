@@ -1,0 +1,66 @@
+{
+  "message": {
+    "generalPurposeCardCarousel": {
+      "layout": {
+        "cardWidth": "MEDIUM_WIDTH"
+      },
+      "content": [{
+        "title": "JioFit - Your one-stop Fitness \u0026 Health destination!",
+        "description": "Track workouts, win prizes, explore trending fitness products —all in one app!",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/m5zh16m6fz72LVthVlQLe1AV",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 88229,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "RCS_01.jpg",
+          "dimensions": {
+            "width": 960,
+            "height": 647
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Download JioFit Now",
+            "postback": {
+              "data": "{\"orgMsgId\":\"6eee970c-d9db-4169-ad98-d49d0258836e\",\"orgMsgSendTime\":\"2025-01-22T15:39:24.924921Z\",\"campaignId\":\"67909e558145534b65eb91a0\",\"postback\":\"SA1L1C1\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://jiofit.jio.com/?device\u003dandroid\u0026id\u003dcom.jio.jiofit\u0026utm_source\u003dJioRCS\u0026utm_medium\u003drcsenglish\u0026utm_term\u003dgetfit\u0026utm_campaign\u003dappDownloadenglish",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }, {
+        "title": "JioFit - भारत का अपना स्वास्थ्य और फिटनेस ऐप!",
+        "description": "वर्कआउट ट्रैक करें, पुरस्कार जीतें, सर्वोत्तम फिटनेस उत्पाद खरीदें—सब कुछ एक ऐप में!",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/m5zh16mvZfAJliFH816kuaEK",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 61369,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "RCS_02.jpg",
+          "dimensions": {
+            "width": 800,
+            "height": 539
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "अभी डाउनलोड करें !",
+            "postback": {
+              "data": "{\"orgMsgId\":\"6eee970c-d9db-4169-ad98-d49d0258836e\",\"orgMsgSendTime\":\"2025-01-22T15:39:24.924966Z\",\"campaignId\":\"67909e558145534b65eb91a0\",\"postback\":\"SA2L1C2\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://jiofit.jio.com/?device\u003dandroid\u0026id\u003dcom.jio.jiofit\u0026utm_source\u003dJioRCS\u0026utm_medium\u003drcsenglish\u0026utm_term\u003dgetfit\u0026utm_campaign\u003dappDownloadhindi",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }]
+    }
+  }
+}

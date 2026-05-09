@@ -1,0 +1,38 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "Grab it while it lasts 👗",
+        "description": "Why pay full price to look your best? Grab trending shirts and fits today!\n• Price Drop on top brands 👟\n• Use Code STYLE20 20% Off on orders above Rs. 149, Discount Up to Rs. 50 🎁\n• Max Savings: Up to ₹50 Off\n• Limited Deals grab now! 🏃‍♀️",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/mk9tqy7z8Z9uX9LGqrE3qy0Y",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 80271,
+          "height": "TALL_HEIGHT",
+          "contentDescription": "1768137520426.jpeg",
+          "dimensions": {
+            "width": 960,
+            "height": 720
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Shop Now!",
+            "postback": {
+              "data": "{\"orgMsgId\":\"RCS0155458_1499960093\",\"orgMsgSendTime\":\"2026-01-12T04:37:15.269485Z\",\"campaignId\":\"\",\"postback\":\"RCS0155458_BTN1\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://www.jiomart.com/c/fashion/best-deals/oa/45488?utm_source\u003drra\u0026utm_medium\u003drcs\u0026utm_campaign\u003dn1pg_crm_bau_fsh_app_12jan26_473",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

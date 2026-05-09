@@ -1,0 +1,38 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "Your FREEEEE cash awaits!💵",
+        "description": "We have credited FREE Zepto Cash only for you🤩\nShop anything you need with your ₹50 Zepto Cash now💸💸\nDon\u0027t miss the chance to save💥",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/334852147892/me2r7pwdQ6MUIKKmmGrfrPsC",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 91487,
+          "height": "SHORT_HEIGHT",
+          "contentDescription": "dbd745c76c984cbcb8ced2afbc503005.jpg",
+          "dimensions": {
+            "width": 1440,
+            "height": 480
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Use your FREE Zepto Cash!",
+            "postback": {
+              "data": "zeptocash||cash_credited_50::2217477557801627703#3#2#0#0#410198650811093020288604#1754886555181#2617548865551444379"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://zepto-prod.onelink.me/tC90/hp06f1w5",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

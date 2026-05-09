@@ -1,0 +1,38 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "Rummy Thrills at Your Fingertips",
+        "description": "Play Rummy, Win big! Play on Mega Rummy Now and turn your skills into rewards. Instant withdrawals and exciting bonuses!",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/lx4r2vw5Uvm51moudV25h08i",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 95645,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "Rummy.jpg",
+          "dimensions": {
+            "width": 1274,
+            "height": 546
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Play Now",
+            "postback": {
+              "data": "SA1L1C1"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://app.appsflyer.com/com.mega.app.rummy?pid\u003djioads_int\u0026af_siteid\u003d%7Bsite%20id%20value%7D\u0026c\u003dJio_ADs_Rummy_JBM\u0026af_click_lookback\u003d7d\u0026clickid\u003d%7Bcid%7D",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

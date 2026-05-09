@@ -1,0 +1,38 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "NFO closing soon – Invest now.",
+        "description": "JioBlackRock Flexi Cap Fund, combines the power of human expertise and AI.",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/mgf0fov9CNobaBefHMYxehnh",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 75314,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "1759558733600.jpeg",
+          "dimensions": {
+            "width": 1274,
+            "height": 546
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Invest now",
+            "postback": {
+              "data": "{\"orgMsgId\":\"8580ecd2-95d3-4568-984d-2f5c641929a1\",\"orgMsgSendTime\":\"2025-10-06T10:55:08.561151Z\",\"campaignId\":\"68e39c69979ecc6bf5283198\",\"postback\":\"SA1L1C1\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://www.jioblackrockamc.com/funds/jioblackrock-flexi-cap-fund?utm_source\u003dbroadcast\u0026utm_medium\u003drcs\u0026utm_campaign\u003dnfo-flexicap\u0026utm_term\u003dnon-jio-mf",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

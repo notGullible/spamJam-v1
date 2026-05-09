@@ -1,0 +1,38 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "HSBC Mutual Fund",
+        "description": "Women \u0026 Investing",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/ltiai4tsFWtFyGwj1khyZeHk",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 103099,
+          "height": "TALL_HEIGHT",
+          "contentDescription": "hsbc_final.png",
+          "dimensions": {
+            "width": 960,
+            "height": 720
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Know More",
+            "postback": {
+              "data": "SA1L1C1"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://www.assetmanagement.hsbc.co.in/en/mutual-funds/investor-resources/women-and-investing?cid\u003dHBIN:ANIL:GDN:D1:WPB:L6:GO:CAM:0:FU:14:0324:661:WOMININR41",
+                "application": "BROWSER"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

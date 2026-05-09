@@ -1,0 +1,38 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "Start Strong with a ₹11,001* Bonus!",
+        "description": "New to Rummy? Start with a ₹11,001* bonus! Use code: RCM11001. T\u0026C Apply*.\n\nTo opt out, reply with “STOP”",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/mc61lm0bZHRgZAnh2aR6m1b5",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 175993,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "1750417530577.jpeg",
+          "dimensions": {
+            "width": 1274,
+            "height": 546
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Join \u0026 Claim Today!",
+            "postback": {
+              "data": "{\"orgMsgId\":\"3a6e483c-e654-4cb6-860a-17d787d512f6\",\"orgMsgSendTime\":\"2025-07-01T07:13:04.720782Z\",\"campaignId\":\"686381edfed30199af459a45\",\"postback\":\"SA1L1C1\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://rummycircle.onelink.me/Ujjb?pid\u003djioads_int\u0026af_siteid\u003d%7Bsiteidvalue%7D\u0026af_click_lookback\u003d1d\u0026clickid\u003d%7Bcid%7D\u0026af_pmod_priority\u003dequal\u0026af_pmod_lookback_window\u003d1d\u0026af_android_url\u003dhttps://play.google.com/store/apps/details?id\u003dcom.games24x7.rummycircle.rummy\u0026af_channel\u003djioads_playstore_pub\u0026utm_source\u003djioads_playstore_pub\u0026af_adset\u003djiosms_core_excludingRMGcohort\u0026utm_medium\u003djiosms_core_excludingRMGcohort\u0026af_sub2\u003d%7Bclick_id%7D\u0026c\u003dapp_panindia\u0026utm_content\u003dTamannaah11001WBEng_newvariant2_Startstrong\u0026af_redirect\u003dtrue\u0026af_ad\u003dTamannaah11001WBEng_newvariant2_Startstrong\u0026deep_link_value\u003dhttps://www.rummycircle.com/addCash",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

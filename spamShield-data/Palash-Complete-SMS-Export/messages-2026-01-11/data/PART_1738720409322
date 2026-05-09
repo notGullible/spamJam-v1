@@ -1,0 +1,38 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "Unleash Your Cricket Passion! 🏏",
+        "description": "Gear up for the ultimate multiplayer cricketing adventure! 🎉⚡\n\n🏅 Build and customize your dream team\n🚀 Enjoy fast-paced, action-packed matches\n🎮 Compete against players nationwide\n🏅 Earn trophies, coins, and eternal glory",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/m6kd1omno45RzQi1NVh8CiOc",
+          "mediaContentType": "image/gif",
+          "mediaFileSize": 1184748,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "stickcricket-jan31.gif",
+          "dimensions": {
+            "width": 1274,
+            "height": 546
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Play Now",
+            "postback": {
+              "data": "{\"orgMsgId\":\"f1cdfe18-358c-4b54-af40-f7a76d7dfdae\",\"orgMsgSendTime\":\"2025-02-05T01:53:28.846712Z\",\"campaignId\":\"67a1d98e773f1058ae801a29\",\"postback\":\"SA1L1C1\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://play.google.com/store/apps/details?id\u003dcom.stickcricket.clash\u0026referrer\u003dutm_source%3DRCS%26utm_medium%3Dcard%26utm_campaign%3D28Jan25",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

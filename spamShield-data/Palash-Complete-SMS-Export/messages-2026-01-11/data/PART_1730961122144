@@ -1,0 +1,38 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "🏆Get Mega Contest @ Rs 1 Only!🏆 24 Hrs Left!",
+        "description": "Join Mega contest @ Rs 1 on your first Cash Deposit\nPlay and get a chance to win 25 Lac \u0026 SUV Car.",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/m35olvcbOUnARdqy4NYoegy2",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 186458,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "MEGA.jpg",
+          "dimensions": {
+            "width": 1274,
+            "height": 546
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Play Now",
+            "postback": {
+              "data": "{\"orgMsgId\":\"4376a95c-9212-4706-a2a9-834a2ed3f190\",\"orgMsgSendTime\":\"2024-11-07T06:31:59.946644Z\",\"campaignId\":\"672b6a95c6b439d836a53c4f\",\"postback\":\"SA1L1C1\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://app.appsflyer.com/com.games24x7.my11circle.fantasycricket?pid\u003djioads_int\u0026af_siteid\u003d{siteidvalue}\u0026af_click_lookback\u003d7d\u0026clickid\u003d{cid}\u0026is_retargeting\u003dtrue\u0026af_reengagement_window\u003d7d\u0026c\u003dopen_brand_ps_android_panindia_newCh\u0026af_pmod_priority\u003dequal\u0026af_pmod_lookback_window\u003d7d\u0026af_channel\u003dm1c_mediabuy_blinkdigital_jioads\u0026utm_source\u003dm1c_mediabuy_blinkdigital_jioads\u0026af_adset\u003dmegaat1_INDvsSA_t20i\u0026utm_medium\u003dmegaat1_INDvsSA_t20i\u0026utm_campaign\u003dopen_brand_ps_android_panindia_newCh\u0026utm_content\u003dSMS_CPC_Eng\u0026af_ad\u003dSMS_CPC_Eng",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

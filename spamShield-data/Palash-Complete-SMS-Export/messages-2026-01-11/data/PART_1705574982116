@@ -1,0 +1,43 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "India\u0027s first learning book @ Rs 14,999/-",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/lrgcy7vrZUvYC1qhCOv8SoyU",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 89170,
+          "height": "TALL_HEIGHT",
+          "contentDescription": "Main.jpg",
+          "dimensions": {
+            "width": 676,
+            "height": 508
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Buy Now",
+            "postback": {
+              "data": "SA1L1C1"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://www.amazon.in/JioBook-NB1112MM-BLU-Mediatek-Octa-core/dp/B0CCDRPGD8"
+              }
+            }
+          }
+        }, {
+          "reply": {
+            "displayText": "Explore Benefits",
+            "postback": {
+              "data": "SR1L1C1"
+            }
+          }
+        }]
+      }
+    }
+  }
+}

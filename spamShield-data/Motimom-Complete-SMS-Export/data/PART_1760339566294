@@ -1,0 +1,38 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "Open Your Kotak811 Savings Account in Just 3 Minutes!",
+        "description": "Say goodbye to queues and paperwork.\nOpen your Kotak811 Savings Account digitally in just 3 minutes and enjoy seamless banking from the comfort of your home.",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/mgosg9u5Rj4N1IfhADWhcWgz",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 76662,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "1754554826662.jpeg",
+          "dimensions": {
+            "width": 1274,
+            "height": 546
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Open Now",
+            "postback": {
+              "data": "{\"orgMsgId\":\"42098DuYq0ce@157@0\",\"orgMsgSendTime\":\"2025-10-13T07:05:42.182377Z\",\"campaignId\":\"157\",\"postback\":\"SA1L1C1\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://tracking.icubeswire.co/aff_c?offer_id\u003d6429\u0026aff_id\u003d9508",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

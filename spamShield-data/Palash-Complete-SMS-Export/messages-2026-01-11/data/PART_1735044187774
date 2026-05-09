@@ -1,0 +1,71 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "JioTag Go- India\u0027s First Android Tag",
+        "description": "Millions of Android users across the world will help locate your lost valuables!",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/m4vaos3t4680jdXtiMBLWJ7R",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 86291,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "richcard.jpg",
+          "dimensions": {
+            "width": 1274,
+            "height": 546
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Buy on Amazon",
+            "postback": {
+              "data": "{\"orgMsgId\":\"fa570c9e-7e92-4415-9f8b-d830a215a98c\",\"orgMsgSendTime\":\"2024-12-24T12:43:05.791599Z\",\"campaignId\":\"676a5518807a3b71a2b7c784\",\"postback\":\"SA1L1C1\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://www.amazon.in/dp/ref\u003dJTA_SM3/B0DP9GHH86",
+                "application": "browser"
+              }
+            }
+          }
+        }, {
+          "action": {
+            "displayText": "Buy on JioMart",
+            "postback": {
+              "data": "{\"orgMsgId\":\"fa570c9e-7e92-4415-9f8b-d830a215a98c\",\"orgMsgSendTime\":\"2024-12-24T12:43:05.791634Z\",\"campaignId\":\"676a5518807a3b71a2b7c784\",\"postback\":\"SA2L1C1\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://bit.ly/49Ih5Hg",
+                "application": "browser"
+              }
+            }
+          }
+        }, {
+          "action": {
+            "displayText": "Know More",
+            "postback": {
+              "data": "{\"orgMsgId\":\"fa570c9e-7e92-4415-9f8b-d830a215a98c\",\"orgMsgSendTime\":\"2024-12-24T12:43:05.792165Z\",\"campaignId\":\"676a5518807a3b71a2b7c784\",\"postback\":\"SA3L1C1\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://www.jio.com/jiotag-go",
+                "application": "browser"
+              }
+            }
+          }
+        }, {
+          "reply": {
+            "displayText": "Learn More",
+            "postback": {
+              "data": "{\"orgMsgId\":\"fa570c9e-7e92-4415-9f8b-d830a215a98c\",\"orgMsgSendTime\":\"2024-12-24T12:43:05.792204Z\",\"campaignId\":\"676a5518807a3b71a2b7c784\",\"postback\":\"SR1L1C1\"}"
+            }
+          }
+        }]
+      }
+    }
+  }
+}

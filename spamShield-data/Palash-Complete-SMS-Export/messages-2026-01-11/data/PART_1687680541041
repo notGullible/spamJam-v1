@@ -1,0 +1,61 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "Bajaj Finserv Insta EMI Card",
+        "description": "Check your Bajaj Finserv Insta EMI Card offer with pre-approved limit upto Rs. 2 Lac \u0026 Enjoy No Cost EMI upto 24 months.",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/266457864543/ljaz6mq46SQvdXxdLqcr5Vmp",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 116640,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "4UPBNH6GD99TP7D8IZX4.jpeg",
+          "dimensions": {
+            "width": 1440,
+            "height": 720
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "GET IT NOW",
+            "postback": {
+              "data": "{\"clientId\":\"v5kZlWs2jDwTYgqC\",\"postback\":\"{\\\"action\\\":\\\"url_action\\\",\\\"action_index\\\":0,\\\"templateType\\\":\\\"rich_card\\\",\\\"suggested_text\\\":\\\"GET IT NOW\\\",\\\"postBackData\\\":\\\"GET IT NOW_insta_emi_card_5\\\",\\\"msg_id\\\":\\\"v5kZlWs2jDwTYgqCab9df5a0-18b8-4965-a249-d655a6c527c0\\\",\\\"a2p_msg_date\\\":\\\"2023-06-25T08:08:59.047\\\",\\\"template_id\\\":\\\"insta_emi_card_5\\\"}\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://www.bajajfinserv.in/insta-emi-network-card-apply-online?utm_source\u003dAFF\u0026utm_medium\u003dSinch\u0026utm_campaign\u003dAFF_SRC_Sinch"
+              }
+            }
+          }
+        }, {
+          "action": {
+            "displayText": "KNOW MORE",
+            "postback": {
+              "data": "{\"clientId\":\"v5kZlWs2jDwTYgqC\",\"postback\":\"{\\\"action\\\":\\\"url_action\\\",\\\"action_index\\\":1,\\\"templateType\\\":\\\"rich_card\\\",\\\"suggested_text\\\":\\\"KNOW MORE\\\",\\\"postBackData\\\":\\\"KNOW MORE_insta_emi_card_5\\\",\\\"msg_id\\\":\\\"v5kZlWs2jDwTYgqCab9df5a0-18b8-4965-a249-d655a6c527c0\\\",\\\"a2p_msg_date\\\":\\\"2023-06-25T08:08:59.047\\\",\\\"template_id\\\":\\\"insta_emi_card_5\\\"}\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://www.bajajfinserv.in/insta-emi-network-card-apply-online?utm_source\u003dAFF\u0026utm_medium\u003dSinch\u0026utm_campaign\u003dAFF_SRC_Sinch"
+              }
+            }
+          }
+        }, {
+          "action": {
+            "displayText": "SHOP NOW",
+            "postback": {
+              "data": "{\"clientId\":\"v5kZlWs2jDwTYgqC\",\"postback\":\"{\\\"action\\\":\\\"url_action\\\",\\\"action_index\\\":2,\\\"templateType\\\":\\\"rich_card\\\",\\\"suggested_text\\\":\\\"SHOP NOW\\\",\\\"postBackData\\\":\\\"SHOP NOW_insta_emi_card_5\\\",\\\"msg_id\\\":\\\"v5kZlWs2jDwTYgqCab9df5a0-18b8-4965-a249-d655a6c527c0\\\",\\\"a2p_msg_date\\\":\\\"2023-06-25T08:08:59.047\\\",\\\"template_id\\\":\\\"insta_emi_card_5\\\"}\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://www.bajajfinserv.in/insta-emi-network-card-apply-online?utm_source\u003dAFF\u0026utm_medium\u003dSinch\u0026utm_campaign\u003dAFF_SRC_Sinch"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

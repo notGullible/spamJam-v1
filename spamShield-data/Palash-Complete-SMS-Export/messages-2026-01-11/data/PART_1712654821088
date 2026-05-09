@@ -1,0 +1,37 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "India\u0027s first Multi-Utility Book",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/lumt3l4oDiydlqvSf0crwaK4",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 153121,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "BookCreative.png",
+          "dimensions": {
+            "width": 1274,
+            "height": 547
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Buy Now",
+            "postback": {
+              "data": "SA1L1C1"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://www.amazon.in/JioBook-NB1112MM-BLU-Mediatek-Octa-core/dp/B0CCDRPGD8",
+                "application": "BROWSER"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

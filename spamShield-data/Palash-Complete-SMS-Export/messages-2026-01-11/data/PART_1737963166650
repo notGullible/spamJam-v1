@@ -1,0 +1,38 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "Free Earbuds Every Hour on RummyCircle",
+        "description": "RummyCircle\u0027s Free Earbuds Bonanza is here! Play and win free earbuds every hour. Download and join now!",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/m6achyr3rskB6uEbRKpWcBrM",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 187424,
+          "height": "SHORT_HEIGHT",
+          "contentDescription": "Rummy-JAN24.jpeg",
+          "dimensions": {
+            "width": 1440,
+            "height": 448
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Play Now!",
+            "postback": {
+              "data": "{\"orgMsgId\":\"3e4a089a-f26a-4c86-ac0e-951dd06d9873\",\"orgMsgSendTime\":\"2025-01-27T07:24:37.385927Z\",\"campaignId\":\"6795258394b1f73f7e60a5af\",\"postback\":\"SA1L1C1\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://rummycircle.onelink.me/Ujjb?pid\u003djioads_int\u0026af_siteid\u003d%7Bsiteidvalue%7D\u0026af_click_lookback\u003d1d\u0026clickid\u003d%7Bcid%7D\u0026af_pmod_priority\u003dequal\u0026af_pmod_lookback_window\u003d1d\u0026af_android_url\u003dhttps://play.google.com/store/apps/details?id\u003dcom.games24x7.rummycircle.rummy\u0026af_channel\u003djioads_playstore_pub\u0026utm_source\u003djioads_playstore_pub\u0026af_adset\u003djiosms_core\u0026utm_medium\u003djiosms_core\u0026af_sub2\u003d%7Bclick_id%7D\u0026c\u003dapp_panindia\u0026utm_content\u003dTamannaah_Freenoiseearbuds\u0026af_redirect\u003dtrue\u0026af_ad\u003dTamannaah_Freenoiseearbuds\u0026deep_link_value\u003dhttps://www.rummycircle.com/lobby?dl\u003dtournamentLobbyL2\u0026tabId\u003d39",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

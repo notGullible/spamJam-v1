@@ -1,0 +1,50 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "Your Multi-Utility Notebook",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/mgrr90ujXIRP6DmAFGgGj0Mt",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 50524,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "1760515479669.jpeg",
+          "dimensions": {
+            "width": 800,
+            "height": 362
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Buy Now",
+            "postback": {
+              "data": "{\"orgMsgId\":\"38091DyFGlce@287@0\",\"orgMsgSendTime\":\"2025-10-15T09:15:38.143628Z\",\"campaignId\":\"287\",\"postback\":\"SA1L1C1\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://jfxv.akamaized.net/JBMCampaigns/userAgent/urlrd5.html?m\u003dcT07kjQkiOuJcsnevtwFP268ZPKzVMLEsQgiuAQSW0wQ1oNh8Dzq2+U\u003d\u0026rv\u003daHR0cHM6Ly93d3cuYW1hem9uLmluL0ppb0Jvb2stT2N0YS1Db3JlLUxQRERSNC1KaW9PUy1FeHBhbmRhYmxlL2RwL0IwQ0tYOVBZMUgvcmVmPXNyXzFfMz9jcmlkPTNRNUYzVDVBN0xXT0kmZGliPWV5SjJJam9pTVNKOS5tLXdoaGdjT3dTeXpnSkFCT2N4Skw4TVI4Tmx5N01qZHNZX0stNXlTekxycWZCd3F3QkpGQkxnVFlzRS1CNW9ZWnViTkM0MmZQWFlOT19OS0xxZHRVLTIydENHdmxPdF9NSWFKeG9GRmZMSllsVEN2OEtlRi1UUl8wUGs5NXhudVJIZElsX1NkdTYtcUxDOS1GcWRzbmNNM1UxY1B1NHBvNFFpOEdER0hjQUY4NHli\u0026lak\u003doiruhndkjdhteosjysj",
+                "application": "browser"
+              }
+            }
+          }
+        }, {
+          "action": {
+            "displayText": "Buy Now",
+            "postback": {
+              "data": "{\"orgMsgId\":\"38091DyFGlce@287@0\",\"orgMsgSendTime\":\"2025-10-15T09:15:38.143647Z\",\"campaignId\":\"287\",\"postback\":\"SA2L1C1\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://jfxv.akamaized.net/JBMCampaigns/userAgent/urlrd5.html?m\u003dcT07kjQkiOuJcsnevtwFP268ZPKzVMLEsQgiuAQSW0wQ1oNh8Dzq2+U\u003d\u0026rv\u003daHR0cHM6Ly9kbC5mbGlwa2FydC5jb20vcy91NDNaZzVOTk5O\u0026lak\u003doiruhndkjdhteosjysj",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

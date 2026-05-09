@@ -1,0 +1,206 @@
+{
+  "message": {
+    "generalPurposeCardCarousel": {
+      "layout": {
+        "cardWidth": "MEDIUM_WIDTH"
+      },
+      "content": [{
+        "title": "JioGamesStore is LIVE!",
+        "description": "Your one-stop shop for game top-ups, gift cards, store recharges and more.",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/m1esprrz1GZ4aXahPBI5UUWK",
+          "mediaContentType": "image/png",
+          "mediaFileSize": 277583,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "caro1.png",
+          "dimensions": {
+            "width": 676,
+            "height": 507
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Explore Now",
+            "postback": {
+              "data": "SA1L1C1"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://jiogames.page.link/JGSIntro",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }, {
+        "title": "Steam gift cards",
+        "description": "Add money to Steam wallet to buy your favourite games, in-game items \u0026 DLC\u0027s.",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/m1esprruVHaZpCEhTmrSKstA",
+          "mediaContentType": "image/png",
+          "mediaFileSize": 189488,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "caro3.png",
+          "dimensions": {
+            "width": 676,
+            "height": 507
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Get Now",
+            "postback": {
+              "data": "SA3L1C3"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://jiogames.page.link/JGSIntroSteam",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }, {
+        "title": "Google Play Recharge",
+        "description": "Recharge your Google Play wallet to purchase apps, games, and more.",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/m1esprs5MafvbfBA1xnrvRvI",
+          "mediaContentType": "image/png",
+          "mediaFileSize": 36760,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "caro2.png",
+          "dimensions": {
+            "width": 676,
+            "height": 507
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Recharge",
+            "postback": {
+              "data": "SA2L1C2"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://jiogames.page.link/JGSIntroGoogle",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }, {
+        "title": "Valorant gift cards",
+        "description": "Claim in-game goodies for next-level gameplay in Valorant.",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/m1esprryISOqc0TfLyFzsfDY",
+          "mediaContentType": "image/png",
+          "mediaFileSize": 180851,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "caro5.png",
+          "dimensions": {
+            "width": 676,
+            "height": 507
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Buy Now",
+            "postback": {
+              "data": "SA5L1C5"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://jiogames.page.link/JGSIntroValorant",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }, {
+        "title": "Play Station gift cards",
+        "description": "Redeem for games, subscriptions, add-ons, and more on your Play Station.",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/m1esprs0nOwC4QkLRrEJ7O0B",
+          "mediaContentType": "image/png",
+          "mediaFileSize": 32457,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "caro4.png",
+          "dimensions": {
+            "width": 676,
+            "height": 507
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Purchase Now",
+            "postback": {
+              "data": "SA4L1C4"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://jiogames.page.link/JGSIntroPlayStation",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }, {
+        "title": "Xbox Game Pass",
+        "description": "Purchase to enjoy from an exciting collection of console and PC games.",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/m1esprry30iObRHdq2QTBY3g",
+          "mediaContentType": "image/png",
+          "mediaFileSize": 50857,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "caro6.png",
+          "dimensions": {
+            "width": 676,
+            "height": 507
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Get Now",
+            "postback": {
+              "data": "SA6L1C6"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://jiogames.page.link/JGSIntroXbox",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }, {
+        "title": "FC Mobile top-ups",
+        "description": "Boost in-game squads and performance by purchasing FC points and Silvers.",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/m1esprrlGNnSVal8WGLD6ryK",
+          "mediaContentType": "image/png",
+          "mediaFileSize": 144937,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "caro7.png",
+          "dimensions": {
+            "width": 676,
+            "height": 507
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Upgrade Now",
+            "postback": {
+              "data": "SA7L1C7"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://jiogames.page.link/JGSIntroFCMobile",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }]
+    }
+  }
+}

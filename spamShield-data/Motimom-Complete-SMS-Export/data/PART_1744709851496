@@ -1,0 +1,38 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "🍽️ Get FREE Zomato Gold with NeuCard – Dine \u0026 Save Big!",
+        "description": "Enjoy 10% savings every time you shop!*\n\nUnlock exclusive perks with the Tata Neu HDFC Bank Credit Card – ZERO joining fee, MAXIMUM benefits!\n\n✅ FREE Zomato Gold Membership – Dine like a VIP! 🍕\n💸 10% savings on Tata Brands 🛍️\n🧾 5% off on Bills \u0026 Insurance 💡\n💳 1.5% cashback on UPI Payments 💰\n🛫 12 FREE Airport Lounge Access per year ✈️\n⏳ Limited Time Offer – Apply Now!",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/m9173ulqv653mVBe6Li4OXgm",
+          "mediaContentType": "image/png",
+          "mediaFileSize": 372434,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "jan06.png",
+          "dimensions": {
+            "width": 1274,
+            "height": 546
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Apply Now",
+            "postback": {
+              "data": "{\"orgMsgId\":\"7e0b2d8e-ea8e-4668-a260-346336aca7d2\",\"orgMsgSendTime\":\"2025-04-15T09:37:26.862592Z\",\"campaignId\":\"67fe21c81462b81e0b5803e9\",\"postback\":\"SA1L1C1\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://www.tataneu.com/v2/finance/creditcard/pdp/neucard-Zom?utm_source\u003dPartnerships_external\u0026utm_medium\u003dJBM\u0026utm_campaign\u003dMKT_ST-FS_HD-PRF_BS-NTT_PL-BOT_CH-AL_TP-PLC_DT-20250220_CT-NC_OJ-ACQ_LP-TN_BD-NCD_CO-NewPDP_Zomato",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "Jio Humsafar GPS Tracker: Track 24/7!",
+        "description": "Keep yourself stress free. Track \u0026 secure your vehicles 24*7 with Jio Humsafar GPS Tracker.",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/mcbjxjl0Cht3DxvEjxFOrZq3",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 135172,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "1747825478183.jpeg",
+          "dimensions": {
+            "width": 1275,
+            "height": 547
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Buy Now",
+            "postback": {
+              "data": "{\"orgMsgId\":\"371df31e-94b8-4a7a-9720-ffe70f1dd573\",\"orgMsgSendTime\":\"2025-07-04T05:58:13.284841Z\",\"campaignId\":\"68668f7ffed30199af2047b3\",\"postback\":\"SA1L1C1\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://www.amazon.in/dp/B0DR8DNDPF",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

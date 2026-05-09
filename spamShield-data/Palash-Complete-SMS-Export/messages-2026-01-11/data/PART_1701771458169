@@ -1,0 +1,37 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "Exclusive Loan Offer: Act Now for Instant Approval!",
+        "description": "Hi 918200715854,\n\n🚨 Don\u0027t Miss Out! Act Now Fast! 🚨\n\n*Incredible exclusive Personal Loan Offer just curated for you, but you need to act fast!*\n\nWhy should you seize this offer before it\u0027s too late?\n\n✅Exclusively For YOU!\n✅Instant Disbursement\n✅Paperless\n✅100% Safe \u0026 Secure\n\nDon\u0027t let this amazing opportunity slip through your fingers!\n Click below 👇 to check your loan offer now🏃‍♀️.",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/920082519307/lp0vlidjQ7560JwEGfuKWuJR",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 77964,
+          "height": "SHORT_HEIGHT",
+          "contentDescription": "PCK2UG38FOUYR82WF88C.jpeg",
+          "dimensions": {
+            "width": 1440,
+            "height": 480
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Apply Now",
+            "postback": {
+              "data": "{\"clientId\":\"BPGgCBI3WEWcMVBE\",\"postback\":\"{\\\"action\\\":\\\"url_action\\\",\\\"templateType\\\":\\\"rich_card\\\",\\\"postBackData\\\":\\\"Apply Now\\\",\\\"action_index\\\":0,\\\"suggested_text\\\":\\\"Apply Now\\\",\\\"msg_id\\\":\\\"BPGgCBI3WEWcMVBE410169631205084025297444\\\",\\\"a2p_msg_date\\\":\\\"2023-12-05T10:17:36.846\\\",\\\"template_id\\\":\\\"rcs_cardsa_prefr_1\\\"}\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "http://1kx.in/QjqrkBnZE4R"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

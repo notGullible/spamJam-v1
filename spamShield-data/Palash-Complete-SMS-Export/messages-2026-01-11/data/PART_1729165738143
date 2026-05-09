@@ -1,0 +1,38 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "Get 500rs Cashback Coupon",
+        "description": "Play Ludo for just Rs 1 and win upto Rs. 1 Lakh! Compete with 17.5 Crore+ Indians. Instant Cash Withdrawal.",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/m1qin3e28ZNulbzJOwE7ZC6y",
+          "mediaContentType": "image/png",
+          "mediaFileSize": 767295,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "500_Cashback_1274x546_eng.png",
+          "dimensions": {
+            "width": 1274,
+            "height": 546
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Download Now",
+            "postback": {
+              "data": "{\"orgMsgId\":\"26067339-2c6b-4fe8-b66f-b360633d3526\",\"orgMsgSendTime\":\"2024-10-17T11:48:56.024237Z\",\"campaignId\":\"6710ba638b403e7afae7b706\",\"postback\":\"SA1L1C1\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://app.appsflyer.com/com.winzo.gold-Web?pid\u003djioads_int\u0026af_r\u003dhttps%3A%2F%2Fwww.winzogames.com%2Fget-app-af\u0026af_siteid\u003d{site%20id%20value}\u0026c\u003d{Campaign}\u0026af_adset\u003d{adset}\u0026af_ad\u003d{ad}\u0026is_retargeting\u003dtrue\u0026af_reengagement_window\u003dundefined\u0026af_inactivity_window\u003d7d\u0026af_click_lookback\u003d7d\u0026clickid\u003d{cid}\u0026utm_source\u003djioads_int",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

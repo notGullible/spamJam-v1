@@ -1,0 +1,38 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "Your FREEEEE cash awaits!💵",
+        "description": "We have credited FREE Zepto Cash only for you🤩\nShop anything you need with your ₹125 Zepto Cash now💸💸\nDon\u0027t miss the chance to save💥",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/334852147892/mbrvyxd4G7TV8W2iddhjdbxG",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 90357,
+          "height": "SHORT_HEIGHT",
+          "contentDescription": "39a72879c49f4eb086ef2b3175dc683e.jpg",
+          "dimensions": {
+            "width": 1440,
+            "height": 480
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Use your FREE Zepto Cash!",
+            "postback": {
+              "data": "freecash||c_cred_125_12J::2217495517241239642#3#2#0#0#410131350612101911098501#1749704086137#2617497040861149513"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://zepto-prod.onelink.me/tC90/exirgiti",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

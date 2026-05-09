@@ -1,0 +1,38 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "Think beyond end-to-end encryption with JioSafe",
+        "description": "MAKE YOUR CALLS TRULY SECURE with multiple layers of security.",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/m42ogqbkCYs3cFigeYV2Gjvb",
+          "mediaContentType": "image/png",
+          "mediaFileSize": 487928,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "richcard.png",
+          "dimensions": {
+            "width": 1274,
+            "height": 546
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Download Now",
+            "postback": {
+              "data": "{\"orgMsgId\":\"17197272-4387-44fd-a0be-cd87d9508e6e\",\"orgMsgSendTime\":\"2024-12-04T03:48:47.734529Z\",\"campaignId\":\"674eee0489efe2e06dac5fa5\",\"postback\":\"SA1L1C1\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://teu24.app.goo.gl/RCS",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

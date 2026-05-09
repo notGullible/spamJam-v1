@@ -1,0 +1,38 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "🎮 Steam Autumn Sale – Save Big 🔥",
+        "description": "Buy Steam Wallet codes on JioGames Store \u0026 get ready to grab deals before they vanish.\n⚡ Instant Steam codes delivery\n💸 Huge discounts on AAA \u0026 Indie games\n🔐 100% safe checkout",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/mgj7vf7vTOaNDKsvCRSKuHg8",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 91716,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "1759211261851.jpeg",
+          "dimensions": {
+            "width": 1274,
+            "height": 546
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Buy Steam Gift Cards",
+            "postback": {
+              "data": "{\"orgMsgId\":\"8bedbeae-8fd0-4682-94ab-aafbbea34020\",\"orgMsgSendTime\":\"2025-10-09T09:32:30.710807Z\",\"campaignId\":\"68e769cc979ecc6bf528574f\",\"postback\":\"SA1L1C1\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://qrurl.co/LqyPA",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

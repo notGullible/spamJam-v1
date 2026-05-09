@@ -1,0 +1,38 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "When Fashion Gets Generous 😄",
+        "description": "• Styles you’ve been eyeing, now cheaper 👀\n• Jaw-dropping deals across fashion 👕\n• Min. 50% OFF 🔥\n• Everyday looks, suddenly more tempting 😎\n• Blink, and the prices change again ⚡\n• This is your sign to scroll slower 🛒",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/mk210iec56IWvVs03JCd6Vx9",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 122025,
+          "height": "TALL_HEIGHT",
+          "contentDescription": "1767619500402.jpeg",
+          "dimensions": {
+            "width": 960,
+            "height": 720
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Shop Now!",
+            "postback": {
+              "data": "{\"orgMsgId\":\"RCS0154590_1445715679\",\"orgMsgSendTime\":\"2026-01-06T03:42:49.188239Z\",\"campaignId\":\"\",\"postback\":\"RCS0154590_BTN1\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://www.jiomart.com/c/fashion/best-deals/style20jan/45481?utm_source\u003drra\u0026utm_medium\u003drcs\u0026utm_campaign\u003dn1pg_crm_bau_fsh_fnl_06jan26_402",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

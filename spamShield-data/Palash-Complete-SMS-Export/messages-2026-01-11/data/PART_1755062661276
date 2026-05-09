@@ -1,0 +1,38 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "Multiplayer Racing Game 🏎️💨",
+        "description": "Join the 🏆 SUNDAY TOURNAMENT, race on thrilling highways and win rewards. ⚡\n🚘 Experience hyper cars in a stunning 3D world.\n🚀 Easy-to-learn, hard-to-master challenges!\n🎮 Race your friends in private PvP battles.\n🏅 Earn trophies and show off your racing skills!\n🔌Play offline or online anytime",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/mdn10yj0PwCIqiUr03aj5WUL",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 105700,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "1753697334454.jpeg",
+          "dimensions": {
+            "width": 1274,
+            "height": 546
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Play Now",
+            "postback": {
+              "data": "{\"orgMsgId\":\"f2d5300b-9bd7-4bf1-87e2-31f01b659745\",\"orgMsgSendTime\":\"2025-08-13T05:20:39.90335Z\",\"campaignId\":\"689c10e6ec220d7409d7d4f0\",\"postback\":\"SA1L1C1\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://qrurl.co/edlti",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

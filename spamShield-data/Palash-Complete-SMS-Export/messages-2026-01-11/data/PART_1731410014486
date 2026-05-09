@@ -1,0 +1,38 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "ACKO Auto Insurance",
+        "description": "Get upto 85%* off on Auto insurance with Acko",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/m32vytdhlfH4iw5RV7FpUIyf",
+          "mediaContentType": "image/png",
+          "mediaFileSize": 599032,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "acko1.png",
+          "dimensions": {
+            "width": 1274,
+            "height": 546
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Car Insurance",
+            "postback": {
+              "data": "{\"orgMsgId\":\"41c3abde-e800-4ede-85eb-cf00244f0320\",\"orgMsgSendTime\":\"2024-11-12T11:13:32.562715Z\",\"campaignId\":\"6732d3b8c0bc317692153b11\",\"postback\":\"SA1L1C1\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://www.acko.com/gi/lp/new-car-comprehensive?utm_source\u003dpartnership\u0026utm_campaign\u003djioads",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "Dominate the Highways 🏎️💨",
+        "description": "The most thrilling racing game is here! Play offline or online anytime. ⚡🏆\n\n🚘 Experience hypercars in a stunning 3D world.\n🚀 Easy-to-learn, hard-to-master racing challenges!\n🎮 Race your friends in private PvP battles.\n🏅 Earn trophies and show off your racing skills!",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/m98h7r9xHRvvVaSbG3kBYV6s",
+          "mediaContentType": "image/gif",
+          "mediaFileSize": 1879481,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "MR-RACER-RCS-Banner1-April03.gif",
+          "dimensions": {
+            "width": 1274,
+            "height": 546
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Play Now!",
+            "postback": {
+              "data": "{\"orgMsgId\":\"3e93d786-54f0-48c5-9be1-17a8c6386e5c\",\"orgMsgSendTime\":\"2025-04-11T12:31:43.763434Z\",\"campaignId\":\"67f902d08223f5617d3f2cae\",\"postback\":\"SA1L1C1\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://play.google.com/store/apps/details?id\u003dcom.jiogames.mrracer\u0026referrer\u003dutm_source%3DRCS%26utm_medium%3Dcard%26utm_campaign%3DP040425",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

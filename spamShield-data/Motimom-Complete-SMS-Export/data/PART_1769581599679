@@ -1,0 +1,38 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "Are you born between 1975–2000? Then this plan is for you!",
+        "description": "Launch Alert: BSE 500 Value 50 Index Pension Fund under the Forever Young Pension Plan.\nStart at NAV ₹10 and build your long-term retirement corpus with value-driven growth.\nNFO: 16 Jan – 3 Feb 2026\nLimited Period. Available with Axis Max Life ULIPs.\n👉 Invest Smart for a Secure Future",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/mkgux7yaLTapJ8r9I74Jtf6f",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 115090,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "1768566391728.jpeg",
+          "dimensions": {
+            "width": 1274,
+            "height": 546
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Buy Now",
+            "postback": {
+              "data": "{\"orgMsgId\":\"55405BoByfce@4451@0\",\"orgMsgSendTime\":\"2026-01-28T06:26:35.337502Z\",\"campaignId\":\"4451\",\"postback\":\"SA1L1C1\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://jfxv.akamaized.net/JBMCampaigns/userAgent/urlrd5.html?m\u003d7Ta2X4al0fyKi9xiwDxF+uEVMf/dnNbv66r01IisDjYuv5CepKJ2mSE\u003d\u0026rv\u003daHR0cHM6Ly93d3cuYXhpc21heGxpZmUuY29tL2ludmVzdG1lbnQtcGxhbnMvaW52ZXN0bWVudC1jYWxjdWxhdG9yP3V0bUNvZGU9MTQzNzEyNjcyJnV0bV9zb3VyY2U9UGFydG5lcnNoaXBfSmlvX1NhdmluZ3MmdXRtX21lZGl1bT1TdGF0aWNCYW5uZXImdXRtX2NvbnRlbnQ9TWVzc2FnZTEmdXRtX3RoZW1lPVVMSVAmdXRtX3Rlcm09U3RhdGljX1JTQ2VsZWJfQlNFNTAwX0VhcnNfMTYwMTI2\u0026lak\u003doiruhndkjdhteosjysj",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

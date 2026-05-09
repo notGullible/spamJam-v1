@@ -1,0 +1,39 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL",
+        "imageAlignment": "LEFT"
+      },
+      "content": {
+        "title": "Alert! Our Multibagger CUPID went UP From Rs. 110 to 330++",
+        "description": "Next Multibagger Coming on Monday",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/920082519307/mjr64axyBj1GQFHgJTCL0J5A",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 80445,
+          "height": "SHORT_HEIGHT",
+          "contentDescription": "06e0e405-14d8-4efe-bfac-88e6ce7c7f01.jpg",
+          "dimensions": {
+            "width": 1440,
+            "height": 480
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Click Here To JOIN FREE",
+            "postback": {
+              "data": "{\"clientId\":\"j37i8A0pRCcVxRDVxc\",\"postback\":\"{\\\"action\\\":\\\"url_action\\\",\\\"templateType\\\":\\\"rich_card\\\",\\\"postBackData\\\":\\\"Click Here To JOIN FREE\\\",\\\"action_index\\\":0,\\\"suggested_text\\\":\\\"Click Here To JOIN FREE\\\",\\\"msg_id\\\":\\\"j37i8A0pRCcVxRDVxc176804754934548277191820071585491975\\\",\\\"a2p_msg_date\\\":\\\"2026-01-10T12:29:35.861\\\",\\\"template_id\\\":\\\"29thdec\\\"}\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://1rcs.in/tsrcs?logid\u003d176804754934548277191820071585491975\u0026tsurl\u003dcustom_param0",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

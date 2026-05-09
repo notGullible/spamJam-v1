@@ -1,0 +1,38 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "You have a missed call from: UNLIMITED CASHBACK👀",
+        "description": "Introducing the YES BANK POP-CLUB RuPay Credit Card\n\n⚡ Unlimited 5% cashback on all POP UPI spends\n⚡ Unlimited vouchers from Zomato, Blinkit, Cleartrip \u0026 more via POPcoins\n⚡ Unlimited 10% POPcoins on every online spend\n\n💥 Apply for the POP-CLUB Rupay Card💳!",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/mfp29i4yT9WuTQqZMU4n8rn6",
+          "mediaContentType": "image/png",
+          "mediaFileSize": 413353,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "1754463343851.png",
+          "dimensions": {
+            "width": 960,
+            "height": 720
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Apply now",
+            "postback": {
+              "data": "{\"orgMsgId\":\"43bf0dc8-6b07-44df-8179-6ba4779ac34c\",\"orgMsgSendTime\":\"2025-09-18T07:02:32.879743Z\",\"campaignId\":\"68cba3c77fb0dc3e26db20b5\",\"postback\":\"SA1L1C1\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://jio.getpopcard.co/?utm_source\u003dJIO_ADS\u0026utm_campaign\u003dAUGC1\u0026utm_medium\u003dJIO_RCS",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

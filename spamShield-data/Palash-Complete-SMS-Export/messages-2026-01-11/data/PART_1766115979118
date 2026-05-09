@@ -1,0 +1,38 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "🤔Yeh nahi khela, toh kya hi khela?!🎮",
+        "description": "Enjoy the most-loved games on JioGames app with just a tap!⭐😉\n🎮500+ Free-to-play games\n🤩Zero downloads, max fun\n👌Many genres to play from\n😎Anywhere, anytime",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/mj2q0sskwwtTBdSG894hb6gl",
+          "mediaContentType": "image/gif",
+          "mediaFileSize": 2496902,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "1765534483678.gif",
+          "dimensions": {
+            "width": 1274,
+            "height": 546
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Play Now",
+            "postback": {
+              "data": "{\"orgMsgId\":\"68708ixhDxce@2654@0\",\"orgMsgSendTime\":\"2025-12-19T03:46:15.742048Z\",\"campaignId\":\"2654\",\"postback\":\"SA1L1C1\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://jfxv.akamaized.net/JBMCampaigns/userAgent/urlrd5.html?m\u003dFiZ+t6iUlvOf01gy49Lezg4npYpQ7fotIcGD6l5e8J611/n89BN81fc\u003d\u0026rv\u003daHR0cHM6Ly9xcnVybC5jby95ZUd2Sg\u003d\u003d\u0026lak\u003doiruhndkjdhteosjysj",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

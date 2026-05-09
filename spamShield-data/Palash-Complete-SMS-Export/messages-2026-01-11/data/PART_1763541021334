@@ -1,0 +1,38 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "Tum Logon Ke Patakhe Khatm Hogaye Ho Toh...Mai Dhamaka Shuru Karu…",
+        "description": "Witness the Boldest Trailer of the Year!\n \nDhurandhar Trailer Out Now. Share your reactions in the comments to win a feature on Jio Studios Social Media handles!",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/mi5nd1qmjqnTgHz7H7G15qpg",
+          "mediaContentType": "image/png",
+          "mediaFileSize": 1046375,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "1763535027556.png",
+          "dimensions": {
+            "width": 1274,
+            "height": 546
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Watch Trailer Now",
+            "postback": {
+              "data": "{\"orgMsgId\":\"12256qftT5ce@1442@0\",\"orgMsgSendTime\":\"2025-11-19T08:30:14.957546Z\",\"campaignId\":\"1442\",\"postback\":\"SA1L1C1\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://jfxv.akamaized.net/JBMCampaigns/userAgent/urlrd5.html?m\u003d19v1Vz0IrB2Sh7+QmRKaH+kC6mJklH8Y5RbZI6KgYU5zsiHIpZ2/HyA\u003d\u0026rv\u003daHR0cHM6Ly95b3V0dS5iZS9CS09WekhjakVJbz9zaT1mQXdpOE5DVWY3SFV2ejls\u0026lak\u003doiruhndkjdhteosjysj",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

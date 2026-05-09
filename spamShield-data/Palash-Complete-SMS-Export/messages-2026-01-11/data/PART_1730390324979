@@ -1,0 +1,38 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "SINGHAM! SINGHAM!! JAI JAI SINGHAM!!!",
+        "description": "Roaring In Cinemas\n \nDiwali ki choice SINGHAM AGAIN 🚨\nExperience the Biggest Blockbuster of the Year with your entire family and friends. ❤️\n \nAa gayi hai Police aap ke saath Diwali manane!💥",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/m2x95xb6xzfyxlkPLrfiEOw4",
+          "mediaContentType": "image/png",
+          "mediaFileSize": 407830,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "173036634361.png",
+          "dimensions": {
+            "width": 800,
+            "height": 342
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Click here to book ticket",
+            "postback": {
+              "data": "{\"orgMsgId\":\"b9eb8abc-58a7-4465-a3d2-d5b00f75bbb6\",\"orgMsgSendTime\":\"2024-10-31T15:58:43.836597Z\",\"campaignId\":\"\",\"postback\":\"call_back_data_for_button_1_goes_here\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://bit.ly/SinghamAgain_Tickets",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

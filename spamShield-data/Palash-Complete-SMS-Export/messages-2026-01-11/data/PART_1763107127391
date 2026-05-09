@@ -1,0 +1,51 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "🎮 IRUSU Contest - Final Week 💥",
+        "description": "Compete in Island of Treasures game, top the leaderboard \u0026 win IRUSU gadgets!\n🎁 Earbuds, Chargers, Mousepad \u0026 more\n🎮 Play daily to increase your chances\n⏰ Contest ends on 16th Nov 2025",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/mhvmpcajd0w0lL7UmIX7vT1M",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 92771,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "1762929365101.jpeg",
+          "dimensions": {
+            "width": 1274,
+            "height": 546
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Play to Win",
+            "postback": {
+              "data": "{\"orgMsgId\":\"16585m24i4ce@1205@0\",\"orgMsgSendTime\":\"2025-11-14T07:58:47.714583Z\",\"campaignId\":\"1205\",\"postback\":\"SA1L1C1\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://jfxv.akamaized.net/JBMCampaigns/userAgent/urlrd5.html?m\u003dDlxfa8AoU0n0+lmUA15fN1KrHT4/LGv70N/4ixw9k39rg1x0FggLeQw\u003d\u0026rv\u003daHR0cHM6Ly9xcnVybC5jby9ZSm5jZg\u003d\u003d\u0026lak\u003doiruhndkjdhteosjysj",
+                "application": "browser"
+              }
+            }
+          }
+        }, {
+          "action": {
+            "displayText": "Play on MyJio",
+            "postback": {
+              "data": "{\"orgMsgId\":\"16585m24i4ce@1205@0\",\"orgMsgSendTime\":\"2025-11-14T07:58:47.71459Z\",\"campaignId\":\"1205\",\"postback\":\"SA2L1C1\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://jfxv.akamaized.net/JBMCampaigns/userAgent/urlrd5.html?m\u003dDlxfa8AoU0n0+lmUA15fN1KrHT4/LGv70N/4ixw9k39rg1x0FggLeQw\u003d\u0026rv\u003daHR0cHM6Ly9xcnVybC5jby9YUXFueA\u003d\u003d\u0026lak\u003doiruhndkjdhteosjysj",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

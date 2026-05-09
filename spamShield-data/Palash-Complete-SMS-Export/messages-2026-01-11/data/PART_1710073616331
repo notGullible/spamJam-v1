@@ -1,0 +1,45 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "Price Drop on Home \u0026 Kitchen Appliances",
+        "description": "Upto 50% Off | 10% Instant Discount in Leading Banks CC/DC",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/ltlcrbpyXoOschLUDCSX3zG4",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 71910,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "welcome_home.jpg",
+          "dimensions": {
+            "width": 1274,
+            "height": 546
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Shop Now",
+            "postback": {
+              "data": "SA2L2C1"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://www.jiomart.com/c/bestdeals/rcs_sda/25227?utm_source\u003djiomart\u0026utm_medium\u003drcs\u0026utm_campaign\u003d1pgcrm_mobileandelectronicsfest_cdi_gen_12mar24_208",
+                "application": "BROWSER"
+              }
+            }
+          }
+        }, {
+          "reply": {
+            "displayText": "View Offers",
+            "postback": {
+              "data": "SR1L1C1"
+            }
+          }
+        }]
+      }
+    }
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "🚗 Insure Your Car in Just 2 Minutes!",
+        "description": "✨ Acko Car Insurance makes it quick \u0026 hassle-free:\n✅ Instant policy with zero paperwork\n✅ Up to 70% savings on premium\n✅ 24x7 customer support\n✅ Easy claim settlement\nInsure now\n\nUID 7205 | *T\u0026Cs apply\nAcko General Insurance Ltd.",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/mgrmfw0sRk5De3lbHEA7egB9",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 125703,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "1758718527577.jpeg",
+          "dimensions": {
+            "width": 1274,
+            "height": 546
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Car Insurance",
+            "postback": {
+              "data": "{\"orgMsgId\":\"65609WlXVHce@991@0\",\"orgMsgSendTime\":\"2025-11-06T05:42:45.761753Z\",\"campaignId\":\"991\",\"postback\":\"SA1L1C1\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://jfxv.akamaized.net/JBMCampaigns/userAgent/urlrd5.html?m\u003dI5PQREzMeUqzBHGbo3VIdnchjB6TOLhmVHDFNvxA4t5spuEMhn25hc8\u003d\u0026rv\u003daHR0cHM6Ly93d3cuYWNrby5jb20vZ2kvbHAvY2FyLWluc3VyYW5jZS9uZXcvP3V0bV9zb3VyY2U9cGFydG5lcnNoaXAmdXRtX2NhbXBhaWduPWppb2Fkcw\u003d\u003d\u0026lak\u003doiruhndkjdhteosjysj",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

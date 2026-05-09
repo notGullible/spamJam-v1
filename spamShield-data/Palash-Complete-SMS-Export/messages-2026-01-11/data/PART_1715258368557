@@ -1,0 +1,71 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "JioMotive - Transform Your Existing Car into a Smart Car!",
+        "description": "Connected Car Features in your Beloved Car with JioMotive!",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/lvf4w24zoEnjE4u64cVgEgDZ",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 132287,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "Welcome.jpg",
+          "dimensions": {
+            "width": 1275,
+            "height": 547
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Buy JioMotive on JioMart",
+            "postback": {
+              "data": "SA1L1C1"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://t.ly/JNsHy",
+                "application": "BROWSER"
+              }
+            }
+          }
+        }, {
+          "action": {
+            "displayText": "Buy JioMotive on Amazon",
+            "postback": {
+              "data": "SA2L1C1"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://t.ly/Y0O3c",
+                "application": "BROWSER"
+              }
+            }
+          }
+        }, {
+          "action": {
+            "displayText": "Learn More",
+            "postback": {
+              "data": "SA3L1C1"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://www.jio.com/jcms/jiomotive/",
+                "application": "BROWSER"
+              }
+            }
+          }
+        }, {
+          "reply": {
+            "displayText": "Explore More",
+            "postback": {
+              "data": "SR1L1C1"
+            }
+          }
+        }]
+      }
+    }
+  }
+}

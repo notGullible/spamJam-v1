@@ -1,0 +1,39 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL",
+        "imageAlignment": "LEFT"
+      },
+      "content": {
+        "title": "₹3,00,000 का लोन मंजूर है और EMI ₹3,000 से शुरू होती है",
+        "description": "→ पैसा तुरंत आपके बैंक अकाउंट में भेजने के लिए तैयार है\r\n\r\n→ सैलरी पाने वालों को सिर्फ 2 मिनट में अप्रूवल मिलेगा, बस कुछ ही मिनटों में प्रोसेस पूरा करें\r\n\r\nTo \u0027Opt-Out\u0027 reply STOP",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/920082519307/mcg0jwvqgjjkgxtVfYuvpjv0",
+          "mediaContentType": "image/png",
+          "mediaFileSize": 878638,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "9265_2bf22570b1db7df16d9c0888edc8f7de.png",
+          "dimensions": {
+            "width": 1440,
+            "height": 720
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "पैसे पाएं",
+            "postback": {
+              "data": "{\"clientId\":\"j3N2EeyQAXYZqRHV2W\",\"postback\":\"{\\\"action\\\":\\\"url_action\\\",\\\"templateType\\\":\\\"rich_card\\\",\\\"postBackData\\\":\\\"Custom\\\",\\\"action_index\\\":0,\\\"suggested_text\\\":\\\"पैसे पाएं\\\",\\\"msg_id\\\":\\\"j3N2EeyQAXYZqRHV2WK2I0WpHqAy_498457_31011_6654310\\\",\\\"a2p_msg_date\\\":\\\"2025-07-04T02:14:27.125\\\",\\\"template_id\\\":\\\"BDL_HIN_JN28_1\\\"}\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://vl.gl/s/K2I0WpHqAy",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

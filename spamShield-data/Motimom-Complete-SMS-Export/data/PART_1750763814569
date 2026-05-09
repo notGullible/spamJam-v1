@@ -1,0 +1,39 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL",
+        "imageAlignment": "LEFT"
+      },
+      "content": {
+        "title": "અમે તમને ₹3,00,000 લોન આપવા તૈયાર છીએ",
+        "description": "ઈન્સ્ટન્ટ લોન માટે નીચે આપેલી વિગતો જરૂરી છે:\r\n\r\nપાત્રતા માપદંડો:\r\n\r\n—\u003e CIBIL સ્કોર: 725 કરતા વધુ | ઉંમર: 23 વર્ષથી વધુ\r\n\r\n—\u003e લાગુ પડે છે: નોકરીવાળા | સ્વરોજગારી\r\n\r\n—\u003e માસિક આવક: ₹25,000થી વધુ\r\n\r\nTo \u0027Opt-Out\u0027 reply STOP\u2028",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/920082519307/mcafddrbXcBIzoDTUvLIaBB3",
+          "mediaContentType": "image/png",
+          "mediaFileSize": 861200,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "9265_bb5ea980c5a6126ace49b42875a29f1f.png",
+          "dimensions": {
+            "width": 1440,
+            "height": 720
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "પૈસા મેળવો",
+            "postback": {
+              "data": "{\"clientId\":\"j3IzTjd3wS3FQIFSmI\",\"postback\":\"{\\\"action\\\":\\\"url_action\\\",\\\"templateType\\\":\\\"rich_card\\\",\\\"postBackData\\\":\\\"Custom\\\",\\\"action_index\\\":0,\\\"suggested_text\\\":\\\"પૈસા મેળવો\\\",\\\"msg_id\\\":\\\"j3IzTjd3wS3FQIFSmIoUJ0U4QX5p_491309_131338_6350780\\\",\\\"a2p_msg_date\\\":\\\"2025-06-24T11:16:51.669\\\",\\\"template_id\\\":\\\"PRF_GUJ_JN24_NC3\\\"}\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://vl.gl/s/oUJ0U4QX5p",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

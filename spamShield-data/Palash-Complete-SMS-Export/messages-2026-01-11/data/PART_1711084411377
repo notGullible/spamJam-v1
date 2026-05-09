@@ -1,0 +1,37 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "Funding up to 90%* of Property Cost. Reduce EMI burden with 30 Years tenure.",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/ltr24r4ouYMcE5OgJXSvzvfT",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 120781,
+          "height": "TALL_HEIGHT",
+          "contentDescription": "HomeLoan.jpg",
+          "dimensions": {
+            "width": 960,
+            "height": 720
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Apply now!",
+            "postback": {
+              "data": "SA1L1C1"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://www.pnbhousing.com/landing-home-loan?utm_source\u003dDDB\u0026utm_medium\u003dJioRcs\u0026utm_campaign\u003dHomeloan",
+                "application": "BROWSER"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

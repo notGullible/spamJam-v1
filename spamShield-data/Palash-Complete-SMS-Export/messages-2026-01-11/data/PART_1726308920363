@@ -1,0 +1,38 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "Step into the future by upgrading to the all-new iPhone 16 series with AMAZING Offers at TRiBE!",
+        "description": "Pre-Book today \u0026 enjoy:\n\n• Up to ₹5,000 instant cashback on Credit Cards \u0026 Easy EMI\n• Get up to ₹12,000 Exchange Bonus\n• Flat 5% off on AppleCare+ and Protect+ with AppleCare Services\n\nSome features you cannot miss:\n• Capture every moment your way with Camera Control\n• Say \"Hi\" to the High IQ of the new A18 Chip \n\u0026 many more\n\nHurry, Pre-Book now by visiting your nearest TRiBE store to enjoy limited-period offers!",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/334852147892/m11we3abAT2fRnRVBKz3KxV3",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 58978,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "581b76ac76bf4488b45bdb5fa23075c2.png",
+          "dimensions": {
+            "width": 1440,
+            "height": 720
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Pre-Book now",
+            "postback": {
+              "data": "Pre-Book now||rcs_appl24_tribe2_13::2172629222413080020#3#2#0#0#410141940914154518372430#1726308918404"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "http://1kx.in/wFwRkuux0sQ",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

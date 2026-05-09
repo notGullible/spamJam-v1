@@ -1,0 +1,38 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "Fresh 🆕 games, full of fun! 😎👌🔥",
+        "description": "Enjoy the latest additions from our collection now!\n\n🏃 Om Nom Run\n🏹 Archery\n🏍️ Bike Rush\n🔎 Word Search\n🐾 Pets Rush \n🏓 Table Tennis\n\nAnd many more to explore …",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/m24d60zrrLhOLcU2UIAGD2vG",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 108481,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "NewArrivals.jpg",
+          "dimensions": {
+            "width": 1274,
+            "height": 546
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Play Now",
+            "postback": {
+              "data": "{\"orgMsgId\":\"a08e5a06-ed44-477c-8736-9a8c33b192fe\",\"orgMsgSendTime\":\"2024-10-16T09:56:08.83199Z\",\"campaignId\":\"670f88ddf8edacc41cb322ad\",\"postback\":\"SA1L1C1\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://jiogames.page.link/Aqzd",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

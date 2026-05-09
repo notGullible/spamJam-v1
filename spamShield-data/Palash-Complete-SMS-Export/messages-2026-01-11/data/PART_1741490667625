@@ -1,0 +1,38 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "🏆 Here comes one more opportunity to win.. for Team India and for YOU! 🏆\nFlat ₹1 entry just for you! ⚡️",
+        "description": "Top Prize - ₹2 Crore 💸\n🇮🇳 India vs New Zealand 🇳🇿\nPrize Pool - ₹65+ Crore 🤑\n\nOffer Applicable for users who have not joined any\npublic paid contest in Dream11 since January 01st, 2024.\n\nJoin the mega contest before 2:30 PM today 🕝",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/334852147892/m810gnonlDmXaZA8LzarhMKJ",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 186431,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "ca7c89e6ca1c4c9cbb7ecc83ca2f2f7d.jpg",
+          "dimensions": {
+            "width": 1440,
+            "height": 720
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "PLAY NOW",
+            "postback": {
+              "data": "PLAY NOW||090325_rcsret_eng50::2217414332771514326#3#2#0#0#410103350309031155747034#1741490667988#2617414906671633551"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "http://1kx.in/wIluOJpRSMq",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

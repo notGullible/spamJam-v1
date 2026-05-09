@@ -1,0 +1,38 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "Special ₹1 Entry, just for you! 💸\n₹4 Crore first prize. But sure, ignore this message. No big deal. 😌",
+        "description": "16 April, 7:30 PM\n🔵 DC vs RR 🔴\n\n🥇 Rank 1 – ₹4 Crore\n🤝 Rank 1-10 get to meet the teams LIVE\n\n🔥 Contest is LIVE \u0026 filling fast. Join now!",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/334852147892/m9jjyafmNPJ3ZDoWRlEGRQNr",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 190495,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "53517cbade5746bab50cf6169c0899fd.jpg",
+          "dimensions": {
+            "width": 1440,
+            "height": 720
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "PLAY NOW",
+            "postback": {
+              "data": "PLAY NOW||150425_ret_eng1::2217447228961611928#3#2#0#0#410100850416121101943790#1744785721862#2617447857211199349"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "http://1kx.in/w3dZDigDsA1",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

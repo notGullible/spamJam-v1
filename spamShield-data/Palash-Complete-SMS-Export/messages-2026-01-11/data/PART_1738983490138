@@ -1,0 +1,38 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "⚡ Mega ₹1 कॉन्टेस्ट चालू – मौका हाथ से मत जाने दो! ⚡",
+        "description": "सिर्फ ₹1 देकर खेलें! यह ऑफर जल्द खत्म हो जाएगा!\n\nIND vs ENG मुकाबला जारी – आप खेल रहे हैं ना? 🏆",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/m6up1yomxVuHF0I3lebb8oul",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 147780,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "my-hindiFeb07.jpg",
+          "dimensions": {
+            "width": 1274,
+            "height": 546
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "₹1 में खेलें",
+            "postback": {
+              "data": "{\"orgMsgId\":\"29f31047-21c6-4cf6-8dc8-c743b1395ca1\",\"orgMsgSendTime\":\"2025-02-08T02:58:06.677211Z\",\"campaignId\":\"67a61beafce291b41eba56d9\",\"postback\":\"SA1L1C1\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://app.appsflyer.com/com.games24x7.my11circle.fantasycricket?pid\u003djioads_int\u0026af_siteid\u003d%7Bsiteidvalue%7D\u0026af_click_lookback\u003d7d\u0026clickid\u003d%7Bcid%7D\u0026is_retargeting\u003dtrue\u0026af_reengagement_window\u003d7d\u0026c\u003dopen_brand_ps_android_panindia_newCh\u0026af_pmod_priority\u003dequal\u0026af_pmod_lookback_window\u003d7d\u0026af_channel\u003dm1c_mediabuy_blinkdigital_jioads\u0026utm_source\u003dm1c_mediabuy_blinkdigital_jioads\u0026af_adset\u003dmegaat1_INDvsENG_t20i\u0026utm_medium\u003dmegaat1_INDvsENG_t20i\u0026utm_campaign\u003dopen_brand_ps_android_panindia_newCh\u0026utm_content\u003dSMS_CPC_Hin\u0026af_ad\u003dSMS_CPC_Hin",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

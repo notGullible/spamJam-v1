@@ -1,0 +1,37 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "Your Multi-Utility Notebook",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/mkc6p5iseuUZkQN3ccLYCIpS",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 52187,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "1768283822863.jpeg",
+          "dimensions": {
+            "width": 800,
+            "height": 362
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Only Amazon",
+            "postback": {
+              "data": "{\"orgMsgId\":\"29806vLcSGce@4558@0\",\"orgMsgSendTime\":\"2026-01-30T07:42:10.183415Z\",\"campaignId\":\"4558\",\"postback\":\"SA1L1C1\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://jfxv.akamaized.net/JBMCampaigns/userAgent/urlrd5.html?m\u003dWmtZYl+s5EV6qTTIyhM5dXzymdPBkBkoiHbofIfMhzs3aXqvTQEt5mY\u003d\u0026rv\u003daHR0cHM6Ly93d3cuYW1hem9uLmluL0ppb0Jvb2stT2N0YS1Db3JlLUxQRERSNC1KaW9PUy1FeHBhbmRhYmxlL2RwL0IwQ0tYOVBZMUgvcmVmPXNyXzFfMz9jcmlkPTNRNUYzVDVBN0xXT0kmZGliPWV5SjJJam9pTVNKOS5tLXdoaGdjT3dTeXpnSkFCT2N4Skw4TVI4Tmx5N01qZHNZX0stNXlTekxycWZCd3F3QkpGQkxnVFlzRS1CNW9ZWnViTkM0MmZQWFlOT19OS0xxZHRVLTIydENHdmxPdF9NSWFKeG9GRmZMSllsVEN2OEtlRi1UUl8wUGs5NXhudVJIZElsX1NkdTYtcUxDOS1GcWRzbmNNM1UxY1B1NHBvNFFpOEdER0hjQUY4NHli\u0026lak\u003doiruhndkjdhteosjysj",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

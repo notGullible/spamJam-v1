@@ -1,0 +1,34 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "Markets change. So do we",
+        "description": "SBI Quant Fund adapts your portfolio to changing market trends for significant growth",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/m5gdrb4h4a0sia0sCv1j8PM6",
+          "mediaContentType": "video/mp4",
+          "mediaFileSize": 8943308,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "video.mp4"
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Invest Now",
+            "postback": {
+              "data": "{\"orgMsgId\":\"6c0005d5-fb8b-44df-93ea-fb191002739e\",\"orgMsgSendTime\":\"2025-01-03T12:01:02.837051Z\",\"campaignId\":\"6777cf18de908e1e9e615383\",\"postback\":\"SA1L1C1\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://www.sbimf.com/easy-checkout?uuid\u003d4afec854-d87f-46d0-95af-c1ceb8cea6f0\u0026partnerAccessKey\u003ddd6bcc57-4f74-40be-aafd-b849e8b605b5\u0026type\u003dgeneric_checkout\u0026amcCode\u003dSBI\u0026returnUrl\u003dhttps%3A%2F%2Fwww.sbimf.com",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

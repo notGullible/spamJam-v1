@@ -1,0 +1,50 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL",
+        "imageAlignment": "LEFT"
+      },
+      "content": {
+        "title": "🛒 Shop Now, Pay Later with Your Bajaj Insta EMI Card! 🌟",
+        "description": "💳 Get the Power of Financial Freedom with Exclusive Rewards \n🤩 No More Waiting - Enjoy What You Love Instantly\n🌐 Shop Anywhere, Anytime\n💰 Flexible Repayment Options\n\nExclusive Welcome Benefits on Completing Your Journey Today!!!!\nT\u0026c*",
+        "media": {
+          "mediaUrl": "https://rbm-us.storage.googleapis.com/920082519307/lo9le1ev6ZJVXh6BwpKCzVtG",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 130965,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "88KWCMJEKQK1QXDU9RGV.jpg",
+          "dimensions": {
+            "width": 1440,
+            "height": 720
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "GET IT NOW",
+            "postback": {
+              "data": "{\"clientId\":\"XwRpbZ8gg5dNxVqR\",\"postback\":\"{\\\"action\\\":\\\"url_action\\\",\\\"templateType\\\":\\\"rich_card\\\",\\\"postBackData\\\":\\\"f62e3019-3609-4e46-9637-faf87432a569\\\",\\\"action_index\\\":0,\\\"suggested_text\\\":\\\"GET IT NOW\\\",\\\"msg_id\\\":\\\"XwRpbZ8gg5dNxVqRf62e3019-3609-4e46-9637-faf87432a569\\\",\\\"a2p_msg_date\\\":\\\"2023-10-29T05:20:37.356\\\",\\\"template_id\\\":\\\"apm_ca_ft_1000_v4\\\"}\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://www.bajajfinserv.in/webform/emicard/login?utm_source\u003dAPM\u0026utm_medium\u003dCA\u0026utm_campaign\u003dAPM_CA_FT_1000_V4"
+              }
+            }
+          }
+        }, {
+          "action": {
+            "displayText": "KNOW MORE",
+            "postback": {
+              "data": "{\"clientId\":\"XwRpbZ8gg5dNxVqR\",\"postback\":\"{\\\"action\\\":\\\"url_action\\\",\\\"templateType\\\":\\\"rich_card\\\",\\\"postBackData\\\":\\\"f62e3019-3609-4e46-9637-faf87432a569\\\",\\\"action_index\\\":1,\\\"suggested_text\\\":\\\"KNOW MORE\\\",\\\"msg_id\\\":\\\"XwRpbZ8gg5dNxVqRf62e3019-3609-4e46-9637-faf87432a569\\\",\\\"a2p_msg_date\\\":\\\"2023-10-29T05:20:37.356\\\",\\\"template_id\\\":\\\"apm_ca_ft_1000_v4\\\"}\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://www.bajajfinserv.in/webform/emicard/login?utm_source\u003dAPM\u0026utm_medium\u003dCA\u0026utm_campaign\u003dAPM_CA_FT_1000_V4"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

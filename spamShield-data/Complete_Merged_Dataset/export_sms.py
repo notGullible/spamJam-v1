@@ -1,0 +1,1 @@
+adb emu sms send +91800715854 ""

@@ -1,0 +1,39 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL",
+        "imageAlignment": "LEFT"
+      },
+      "content": {
+        "title": "Sell Your Car With Ease, Not Stress! 🚗",
+        "description": "⏲️ Online Quotes In Minutes\n🆓 Free Car Inspection\n⌛ Quick RC Transfer\n🌎 Sell From Anywhere\n\nTo Optout type STOP\nT\u0026C Apply*",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/920082519307/ly6r8c49Wfwnh0zkJ6MCV25W",
+          "mediaContentType": "image/png",
+          "mediaFileSize": 979523,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "6JB9P5JBBD7APTODKCQW.png",
+          "dimensions": {
+            "width": 1440,
+            "height": 720
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Apply Now",
+            "postback": {
+              "data": "{\"clientId\":\"uHM41s1wSxNs4RzC\",\"postback\":\"{\\\"action\\\":\\\"url_action\\\",\\\"templateType\\\":\\\"rich_card\\\",\\\"postBackData\\\":\\\"NA\\\",\\\"action_index\\\":0,\\\"suggested_text\\\":\\\"Apply Now\\\",\\\"msg_id\\\":\\\"uHM41s1wSxNs4RzCda2e350f-df63-40ad-8584-b2889c42256e\\\",\\\"a2p_msg_date\\\":\\\"2024-07-04T04:40:31.377\\\",\\\"template_id\\\":\\\"CARS24_02_Jul_WCM\\\"}\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "http://gmg.im/oYKF24",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

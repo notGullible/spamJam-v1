@@ -1,0 +1,38 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "PlayBeyond | GameExpo Dubai",
+        "description": "Tune in to watch Two Side Gamers battle it out against creators from around the world! \n 1. Follow Jash Dhoka \u0026 Ritik Jain\u0027s journey onto the global stage of the Dubai Esports and Games Festival \n2. Watch the live broadcast of GameExpo on JioGamesWatch on 3rd-5th May, 3:30 PM onwards",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/lvqoqs4yN3N63unN1gPrjAkg",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 82379,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "Jio-Games.jpg",
+          "dimensions": {
+            "width": 1274,
+            "height": 546
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Click here to Watch",
+            "postback": {
+              "data": "SA1L1C1"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://jiogames.page.link/DbwM",
+                "application": "BROWSER"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL",
+        "imageAlignment": "LEFT"
+      },
+      "content": {
+        "title": "The BIG Match is here 🔥",
+        "description": "🔴 Bengaluru ⚔️ Chennai 🟡\nMEGA Contest Prize Pool \u003d ₹75 Crore💰\n\n11 Crorepatis!\n\nRank 1 - ₹1 Crore\nRank 2 - ₹1 Crore\nRank 3 - ₹1 Crore\nRank 4 - ₹1 Crore\nRank 5 - ₹1 Crore\nRank 6 - ₹1 Crore\nRank 7 - ₹1 Crore\nRank 8 - ₹1 Crore\nRank 9 - ₹1 Crore\nRank 10 - ₹1 Crore\nRank 11 - ₹1 Crore\n\nLess than 40% spots left!",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/920082519307/lu24h2lj4yKdzQ2uq4uuXFEE",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 223358,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "ZIFGHCT1DXTJB4LH9YCY.jpeg",
+          "dimensions": {
+            "width": 1440,
+            "height": 720
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "PLAY NOW",
+            "postback": {
+              "data": "{\"clientId\":\"pYb9zkFAtrCYyIp1\",\"postback\":\"{\\\"action\\\":\\\"url_action\\\",\\\"templateType\\\":\\\"rich_card\\\",\\\"postBackData\\\":\\\"#tc:22mar_rcs_ds\\\",\\\"action_index\\\":0,\\\"suggested_text\\\":\\\"PLAY NOW\\\",\\\"msg_id\\\":\\\"pYb9zkFAtrCYyIp13mElWQLWMUD6vzWh0ac12005-ba3b-426e-b444-00e10d3a6271\\\",\\\"a2p_msg_date\\\":\\\"2024-03-22T06:20:07.867\\\",\\\"template_id\\\":\\\"22mar_rcs_ds\\\"}\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://www.dream11.com/cricket/leagues/match/4027/81939",
+                "application": "BROWSER"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

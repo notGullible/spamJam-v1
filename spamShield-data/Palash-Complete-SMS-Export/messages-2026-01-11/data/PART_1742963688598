@@ -1,0 +1,66 @@
+{
+  "message": {
+    "generalPurposeCardCarousel": {
+      "layout": {
+        "cardWidth": "MEDIUM_WIDTH"
+      },
+      "content": [{
+        "title": "Challenge Accepted?",
+        "description": "Push your limits, compete with others, and win big! Every challenge is a step closer to a healthier you. Are you ready?",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/m8fqu8ahQQDe1pc0kKv6ZFkY",
+          "mediaContentType": "image/png",
+          "mediaFileSize": 204830,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "RCS_1.png",
+          "dimensions": {
+            "width": 960,
+            "height": 647
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Join Now on JioFit",
+            "postback": {
+              "data": "{\"orgMsgId\":\"ef5eeeda-0203-4468-9a39-9817bc55de6f\",\"orgMsgSendTime\":\"2025-03-26T04:34:45.465633Z\",\"campaignId\":\"67e297b53163f87ecc3e710f\",\"postback\":\"SA1L1C1\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://play.google.com/store/apps/details?id\u003dcom.jio.jiofit\u0026referrer\u003dutm_source%3DJioRCS%26utm_medium%3Drcs_card_1%26utm_term%3Dtryjiofit%26utm_content%3Dtryjiofit%26utm_campaign%3Djiofit_download_card1%26anid%3Daarki%26aclid%3D%7Bclick_id%7D%26cp1%3D%7Bapp_id%7D",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }, {
+        "title": " Step Up to Smarter Fitness!",
+        "description": "JioFit’s advanced on-device tracking lets you monitor your walks, runs, squats, pushups, and cycling sprints, even offline. Ace challenges and climb the leaderboard!",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/m8fqu8addUwZSbrT35kCrf06",
+          "mediaContentType": "image/png",
+          "mediaFileSize": 215388,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "RCS_2.png",
+          "dimensions": {
+            "width": 960,
+            "height": 647
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Get JioFit Today",
+            "postback": {
+              "data": "{\"orgMsgId\":\"ef5eeeda-0203-4468-9a39-9817bc55de6f\",\"orgMsgSendTime\":\"2025-03-26T04:34:45.465655Z\",\"campaignId\":\"67e297b53163f87ecc3e710f\",\"postback\":\"SA2L1C2\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://play.google.com/store/apps/details?id\u003dcom.jio.jiofit\u0026referrer\u003dutm_source%3DJioRCS%26utm_medium%3Drcs_card_2%26utm_term%3Dtryjiofit%26utm_content%3Dtryjiofit%26utm_campaign%3Djiofit_download_card2%26anid%3Daarki%26aclid%3D%7Bclick_id%7D%26cp1%3D%7Bapp_id%7D",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }]
+    }
+  }
+}

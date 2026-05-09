@@ -1,0 +1,38 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "Hurry! Win Mahindra Thar On My11Circle.🚙 Prize Pool: 1 Crore + Mahindra Thar.",
+        "description": "🎉🏏 Exciting News Alert! 🏏🎉\n\n🌟 Get Ready for Action on My11circle! 🌟\n\n🎁 Claim your Rs.5000 Bonus and dive into the thrill of fantasy cricket! 🎁\n\n💰 Prize Pool: A whopping Rs. 15,67,00,000 (15.67 Crore)* 💰\n\n🥇 1st Prize: A staggering Rs.1,00,00,000 awaits the champion! 🥇\n\n🚙 Ranks 2-10 stand a chance to win the iconic Mahindra Thar! 🚙\n\n💸 Entry Fee: Only Rs.49! That\u0027s it! 💸\n\nTo Optout type STOP\n\n*T\u0026C Apply",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/920082519307/lu43nmkukwjP8dheyNCbpLmT",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 264477,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "B29IGNLLA3XNYNGUD3OX.jpeg",
+          "dimensions": {
+            "width": 1440,
+            "height": 720
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Download Now",
+            "postback": {
+              "data": "{\"clientId\":\"Bpvg0x5UfNbmZe6M\",\"postback\":\"{\\\"action\\\":\\\"url_action\\\",\\\"templateType\\\":\\\"rich_card\\\",\\\"postBackData\\\":\\\"Download Now\\\",\\\"action_index\\\":0,\\\"suggested_text\\\":\\\"Download Now\\\",\\\"msg_id\\\":\\\"Bpvg0x5UfNbmZe6M410176040326103331946239\\\",\\\"a2p_msg_date\\\":\\\"2024-03-26T10:40:03.690\\\",\\\"template_id\\\":\\\"Dada_Shubman_1\\\"}\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "http://1kx.in/wgP3FvXWpdt",
+                "application": "BROWSER"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

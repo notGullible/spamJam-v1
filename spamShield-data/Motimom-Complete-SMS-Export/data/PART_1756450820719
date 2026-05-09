@@ -1,0 +1,38 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "Are you born between 1980-2000? It’s time to secure your future",
+        "description": "✨Axis Max Life has designed a special term plan just for you — don’t miss it!\n✅ 100% premium return\n✅ 3-hour insta claim\n✅ ₹578/month premium\n✅ Salaried? Get 15% extra off\n👉 Click to Buy Now",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/mewhb2buMKGk9Jbn6zi8eMEq",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 87117,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "175368853616.jpeg",
+          "dimensions": {
+            "width": 1274,
+            "height": 546
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Buy Now",
+            "postback": {
+              "data": "{\"orgMsgId\":\"dafbb287-e93f-465a-be89-317f4c09bfc5\",\"orgMsgSendTime\":\"2025-08-29T07:00:16.335801Z\",\"campaignId\":\"68b13900ec220d7409d8987c\",\"postback\":\"SA1L1C1\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://www.axismaxlife.com/term-insurance-plans/premium-calculator?utmCode\u003d143712664\u0026utm_source\u003dPartnership_Jio\u0026utm_medium\u003dRCS\u0026utm_campaign\u003dCohort1\u0026utm_content\u003dMessage1\u0026utm_theme\u003d1Crore\u0026utm_term\u003d578_1Cr_AgeBetweenYoungandOld__250725",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

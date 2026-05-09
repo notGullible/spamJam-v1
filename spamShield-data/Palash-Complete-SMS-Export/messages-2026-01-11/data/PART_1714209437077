@@ -1,0 +1,38 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "eISL Finals",
+        "description": "Witness the thrilling conclusion of eISL Season 3 finale, where India\u0027s finest compete for a chance to represent India at the global stage. \n \n• 6 clubs, 6 players, 1 goal \n• INR 25,00,000 prize pool \n• Winner will represent India at the FC World Pro Championships \n• Live streaming on JioGamesWatch, JioTV, JioTV+ and JioCinema",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/lvgkop9f4onaHRv6YGyyvCDa",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 144943,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "Playoffs.jpg",
+          "dimensions": {
+            "width": 1274,
+            "height": 546
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Watch now",
+            "postback": {
+              "data": "SA1L1C1"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://jiogames.page.link/RwzK",
+                "application": "BROWSER"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

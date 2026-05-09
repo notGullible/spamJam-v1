@@ -1,0 +1,37 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "Your Multi-Utility Notebook",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/mdsxa85dwAPog1RNYEHiQqjO",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 39441,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "1754047876930.jpeg",
+          "dimensions": {
+            "width": 800,
+            "height": 362
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Buy Now",
+            "postback": {
+              "data": "{\"orgMsgId\":\"cf1ee367-f59f-4a9f-a0d3-629bea107b20\",\"orgMsgSendTime\":\"2025-08-04T04:50:42.856095Z\",\"campaignId\":\"68903591ec220d7409d767ae\",\"postback\":\"SA1L1C1\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://www.amazon.in/JioBook-Octa-Core-LPDDR4-JioOS-Expandable/dp/B0CKX9PY1H/ref\u003dsr_1_3?crid\u003d3Q5F3T5A7LWOI\u0026dib\u003deyJ2IjoiMSJ9.m-whhgcOwSyzgJABOcxJL8MR8Nly7MjdsY_K-5ySzLrqfBwqwBJFBLgTYsE-B5oYZubNC42fPXYNO_NKLqdtU-22tCGvlOt_MIaJxoFFfLJYlTCv8KeF-TR_0Pk95xnuRHdIl_Sdu6-qLC9-FqdsncM3U1cPu4po4Qi8GDGHcAF84yb40rAt36uFBu55rxx4yHkihfYl0w3zhPI9JDckh23wkgWZ0F_UcPd_ym6co-4.XQHKPgbzoA0PeQUmuwVmxWzNM4dhV1K8eAmkc3rzV4A\u0026dib_tag\u003dse\u0026keywords\u003djiobook\u0026qid\u003d1736404173\u0026sprefix\u003djioboo%2Caps%2C263\u0026sr\u003d8-3",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

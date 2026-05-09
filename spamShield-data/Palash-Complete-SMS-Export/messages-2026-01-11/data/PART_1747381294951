@@ -1,0 +1,38 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "Dream11 prizes are now bigger and better! ⚡️\nNot one, but two big top prizes - ₹5 Crore and ₹4 Crore!",
+        "description": "🔴 RCB vs KKR 🟣\n\nJoin before 7:30 PM today! 🕢\nIsse bada kuch nahi, toh jao team banao! 🔥",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/334852147892/maqhazfdi2yUVxI4OHNFxjAl",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 209610,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "4a9236146d164bcf8d0e76cb05ae341b.jpg",
+          "dimensions": {
+            "width": 1440,
+            "height": 720
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "PLAY NOW",
+            "postback": {
+              "data": "PLAY NOW||160525_ret_eng::2217473103851627254#3#2#0#0#410174950516131039865214#1747381293736#2617473812931929675"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "http://1kx.in/w3WkPkrTBmf",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "ACKO Health Insurance",
+        "description": "Get 100% hospital bills and tax deductions upto INR 75K with Acko health plans",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/lucxuvq47fgEqQewiKJg3URh",
+          "mediaContentType": "image/png",
+          "mediaFileSize": 334934,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "acko_health.png",
+          "dimensions": {
+            "width": 1274,
+            "height": 546
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Get Insured",
+            "postback": {
+              "data": "SA1L1C1"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://www.acko.com/gi/p/health/semBuyV3?utm_source\u003daffiliate\u0026utm_medium\u003djioads",
+                "application": "BROWSER"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

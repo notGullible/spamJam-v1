@@ -1,0 +1,38 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "Fun fact: Raj \u0026 Simran shopped at Croma for their dream home after the big day! ✨",
+        "description": "With Croma’s wedding gifting combos, you can also make your new beginnings unforgettable! 😎\n \n- Combo 1 starting @₹29,990* includes TV, Fridge, \u0026 Washing Machine - the perfect start to your new life! 🤩\n- Combo 2 starting @₹82,490* includes Combo 1 + Water Purifier, Microwave, \u0026 Mixer Grinder - why settle for less when you can have it all? 😌\n- Explore our range of Kitchen Appliances, Laundry Care, \u0026 much more, all under ₹2,999* 😍\n- Check out Croma Gift Cards - the secret ingredient to a happy marriage (after love, of course)! 🤭\n \nVisit your nearest Croma store now and make wedding gifting a breeze! 😄\n \nT\u0026C apply",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/334852147892/m4f8c7jc0Uh1DE2DkuBMVjRB",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 180039,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "b85333a24dbe418aa4b68496fe53ed45.jpg",
+          "dimensions": {
+            "width": 1440,
+            "height": 720
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Locate Nearest Store",
+            "postback": {
+              "data": "Locate Nearest Store||wedding_roi_06Dec24::2217334847101778038#3#2#0#0#410143341212184731588305#1734009452096#2617340094521993172"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "http://1kx.in/Qo4S9Ly3dHx",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

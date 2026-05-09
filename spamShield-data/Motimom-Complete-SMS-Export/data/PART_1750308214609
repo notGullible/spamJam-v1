@@ -1,0 +1,39 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL",
+        "imageAlignment": "LEFT"
+      },
+      "content": {
+        "title": "₹3,00,000 લોન રકમ તમારા બેંકમાં ટ્રાન્સફર માટે તૈયાર છે",
+        "description": "→ તમારો મોબાઈલ નંબર વેરીફાય કરો અને બેંક વિગતો આપો\r\n\r\n→ માત્ર 3 મિનિટમાં પૈસા તમારા બેંક ખાતામાં મેળવો\r\n\r\nTo \u0027Opt-Out\u0027 reply STOP",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/920082519307/mc2vyo4vU6UI6btClYJZEUaD",
+          "mediaContentType": "image/png",
+          "mediaFileSize": 815928,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "9265_d6a49a3e40a6b421b6d5c1927a4d49f0.png",
+          "dimensions": {
+            "width": 1440,
+            "height": 720
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "રકમ મેળવો",
+            "postback": {
+              "data": "{\"clientId\":\"j3IzTjd3wS3FQIFSmI\",\"postback\":\"{\\\"action\\\":\\\"url_action\\\",\\\"templateType\\\":\\\"rich_card\\\",\\\"postBackData\\\":\\\"Custom\\\",\\\"action_index\\\":0,\\\"suggested_text\\\":\\\"રકમ મેળવો\\\",\\\"msg_id\\\":\\\"j3IzTjd3wS3FQIFSmIAnq0UaBYRW_486356_27448_7652040\\\",\\\"a2p_msg_date\\\":\\\"2025-06-19T04:40:09.307\\\",\\\"template_id\\\":\\\"PRF_GUJ_3L_JUN15_WC2\\\"}\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://vl.gl/s/Anq0UaBYRW",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

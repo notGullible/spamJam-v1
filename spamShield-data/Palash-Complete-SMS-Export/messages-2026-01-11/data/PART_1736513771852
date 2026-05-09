@@ -1,0 +1,38 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "MR RACER",
+        "description": "Best Multiplayer Highway Car Racing Game with realistic locations and race tracks! 🚘🚗!\n\n⚔️ Realtime PvP private race with your friends!\n\n🏎️💨 Play with 15 Super hyper-cars!\n\n🎨  Stunning 3D graphics \u0026 realistic lighting!\n\n🏁 100+ racing challenges to conquer!\n\nꔮ Multiple game modes.",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/m5m9cdbsHZZ0HWTGiCDne7Pn",
+          "mediaContentType": "image/gif",
+          "mediaFileSize": 1879481,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "MR-RACER-RCS-Banner1.gif",
+          "dimensions": {
+            "width": 1274,
+            "height": 546
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Play Now!",
+            "postback": {
+              "data": "{\"orgMsgId\":\"463ac58a-fa84-4acd-8abd-382bb9da7986\",\"orgMsgSendTime\":\"2025-01-10T12:56:10.718238Z\",\"campaignId\":\"678024030db5b7d0484f924f\",\"postback\":\"SA1L1C1\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://play.google.com/store/apps/details?id\u003dcom.jiogames.mrracer\u0026referrer\u003dutm_source%3DRCS%26utm_medium%3Dcard%26utm_campaign%3DNG_040125",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

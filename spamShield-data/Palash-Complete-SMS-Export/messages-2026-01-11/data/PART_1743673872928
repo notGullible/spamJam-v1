@@ -1,0 +1,38 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "First Prize ₹3 crore + 100 Lakhpatis + watch a match with film stars 😍",
+        "description": "🟣 KKR vs. SRH 🟠\nPrize Pool \u003d ₹70 Crore+\n\nRank 1 \u003d ₹3 Crore 🤑\nRank 1-5 watch a LIVE match screening with Ranbir Kapoor \u0026 Kriti Sanon 📣\nRank 2 - 101 \u003d Lakhpatis\n\nJoin before 7:30 PM today 🕢",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/334852147892/m911dgsg7nezsM7oEFAqvmwe",
+          "mediaContentType": "image/png",
+          "mediaFileSize": 1325109,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "28a331c56459437b825a1f414a03383e.png",
+          "dimensions": {
+            "width": 1440,
+            "height": 720
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "PLAY NOW",
+            "postback": {
+              "data": "PLAY NOW||030425_retb_eng::2217436527701415597#3#2#0#0#410171150403143033171602#1743673868839#2617436738681052845"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "http://1kx.in/wfJZ7G1t4iM",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

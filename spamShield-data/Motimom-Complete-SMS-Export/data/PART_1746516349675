@@ -1,0 +1,38 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "💰 Get Back 200% of What You Pay!",
+        "description": "Axis Max Life gives you double your premiums back if you outlive the term!\n\n✅ 200% Premium Return\n✅ 15% Discount for Salaried Employees\n✅ 30% Discount for Women\n✅ Terminal Illness Cover\n✅ 3-Hour Insta Claim\n\nSecure your future \u0026 get rewarded!",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/ma6igy8t3tWBrrdPayfIGbXm",
+          "mediaContentType": "image/png",
+          "mediaFileSize": 267596,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "1746113503441.png",
+          "dimensions": {
+            "width": 1274,
+            "height": 546
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Buy Now",
+            "postback": {
+              "data": "{\"orgMsgId\":\"ea98631a-b776-43a6-a33c-b0b1d21fec04\",\"orgMsgSendTime\":\"2025-05-06T07:22:07.87841Z\",\"campaignId\":\"6819b73bc97248d92aaac2d9\",\"postback\":\"SA1L1C1\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://www.axismaxlife.com/term-insurance-plans/premium-calculator?utmCode\u003d143712664\u0026utm_source\u003dPartnership_Jio\u0026utm_medium\u003dRCS\u0026utm_campaign\u003dBFSI\u0026utm_content\u003dMessage1\u0026utm_theme\u003d2Crore\u0026utm_term\u003d875_2CR_RS_Cheque_290425",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

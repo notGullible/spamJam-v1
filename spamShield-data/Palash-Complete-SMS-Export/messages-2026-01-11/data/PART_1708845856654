@@ -1,0 +1,27 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "Your crisp shirts remains pristine !",
+        "description": "Raymond presents the Fearless Collection, spill-resistant fabrics for your shirts, tailored to perfection.\nWalk into your nearest The Raymond Shop \u0026 get your shirt stitched today!",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/920082519307/lt11335fq10MhEO4jq0XVUAK",
+          "mediaContentType": "video/mp4",
+          "mediaFileSize": 7139485,
+          "thumbnailUrl": "https://rbm-ap.storage.googleapis.com/920082519307/lt11335fq10MhEO4jq0XVUAK.thumbnail",
+          "thumbnailContentType": "image/jpeg",
+          "thumbnailFileSize": 21860,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "6OAFVVYNOS822B5H21N1.mp4",
+          "dimensions": {
+            "width": 770,
+            "height": 335
+          }
+        }
+      }
+    }
+  }
+}

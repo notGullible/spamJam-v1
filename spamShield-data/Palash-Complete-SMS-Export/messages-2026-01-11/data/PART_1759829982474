@@ -1,0 +1,41 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "NFO closes today",
+        "description": "Explore the benefits of investing in JioBlackRock Flexi Cap Fund in Gujarati",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/mggd629x7jFZWmqmOiFv7noU",
+          "mediaContentType": "video/mp4",
+          "mediaFileSize": 9888596,
+          "thumbnailUrl": "https://rbm-ap.storage.googleapis.com/456340535902/mggd629x7jFZWmqmOiFv7noU.thumbnail",
+          "thumbnailContentType": "image/png",
+          "thumbnailFileSize": 18129,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "1759816967289.mp4",
+          "dimensions": {
+            "width": 770,
+            "height": 335
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Invest Now",
+            "postback": {
+              "data": "{\"orgMsgId\":\"0fef469b-8891-474c-b80a-6575a4fa6ad5\",\"orgMsgSendTime\":\"2025-10-07T09:39:42.509703Z\",\"campaignId\":\"68e4d4a2a4497dc16b698c55\",\"postback\":\"SA1L1C1\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://www.jioblackrockamc.com/funds/jioblackrock-flexi-cap-fund?utm_source\u003dbroadcast\u0026utm_medium\u003drcs-guj\u0026utm_campaign\u003dnfo-flexicap\u0026utm_term\u003djio-android",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

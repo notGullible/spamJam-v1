@@ -1,0 +1,64 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "JioFind Series- Truly Wireless Portable GPS Trackers starting 1499 only",
+        "description": "Live Tracking, Movement History, Remote Voice Monitoring, GeoFencing Alerts and more",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/mfza8pu46l9HuRbwt8tHbFOH",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 157094,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "1758531976569.jpeg",
+          "dimensions": {
+            "width": 1275,
+            "height": 547
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Buy JioFind at 1499 Only",
+            "postback": {
+              "data": "{\"orgMsgId\":\"bee1c0f9-74ef-4933-9806-b971e3282408\",\"orgMsgSendTime\":\"2025-09-25T10:42:31.572927Z\",\"campaignId\":\"68d50ed6ec220d7409d9f3a5\",\"postback\":\"SA1L1C1\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://www.amazon.in/dp/B0FDWRPR8L",
+                "application": "browser"
+              }
+            }
+          }
+        }, {
+          "action": {
+            "displayText": "Buy JioFind Pro at 2499",
+            "postback": {
+              "data": "{\"orgMsgId\":\"bee1c0f9-74ef-4933-9806-b971e3282408\",\"orgMsgSendTime\":\"2025-09-25T10:42:31.572938Z\",\"campaignId\":\"68d50ed6ec220d7409d9f3a5\",\"postback\":\"SA2L1C1\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://www.amazon.in/dp/B0FDWPR786",
+                "application": "browser"
+              }
+            }
+          }
+        }, {
+          "action": {
+            "displayText": "Learn More",
+            "postback": {
+              "data": "{\"orgMsgId\":\"bee1c0f9-74ef-4933-9806-b971e3282408\",\"orgMsgSendTime\":\"2025-09-25T10:42:31.572945Z\",\"campaignId\":\"68d50ed6ec220d7409d9f3a5\",\"postback\":\"SA3L1C1\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://www.jio.com/jiofind",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

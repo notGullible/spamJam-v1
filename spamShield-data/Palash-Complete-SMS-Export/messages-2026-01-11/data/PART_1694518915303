@@ -1,0 +1,37 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "Play thrilling Rummy games on RummyCircle \u0026 Win Cash Prizes!",
+        "description": "Play thrilling Rummy games on RummyCircle \u0026 Win Cash Prizes!\n\nJoin Now, Play \u0026 Get Rs. 2000* Welcome Bonus!\n\nExperience 100% safe payments \u0026 withdraw your cash winnings instantly!\n\nJoin 5 Crore+ Real Rummy Players now!\n\n*Terms \u0026 Conditions Apply",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/920082519307/llm4e7znBxZubq7Nig1YQa2x",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 205398,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "AP2H73H7LQTA3OLQITUN.jpeg",
+          "dimensions": {
+            "width": 1440,
+            "height": 720
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Click To Join",
+            "postback": {
+              "data": "{\"clientId\":\"jGb62Y93vkVH8vYD\",\"postback\":\"{\\\"action\\\":\\\"url_action\\\",\\\"templateType\\\":\\\"rich_card\\\",\\\"postBackData\\\":\\\"rc_cpl_vl_3\\\",\\\"action_index\\\":0,\\\"suggested_text\\\":\\\"Click To Join\\\",\\\"msg_id\\\":\\\"jGb62Y93vkVH8vYD410148030912094218526037\\\",\\\"a2p_msg_date\\\":\\\"2023-09-12T11:41:50.268\\\",\\\"template_id\\\":\\\"ply_rum_win_cash_vl3\\\"}\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "http://1kx.in/SnAYc3DfD1F"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

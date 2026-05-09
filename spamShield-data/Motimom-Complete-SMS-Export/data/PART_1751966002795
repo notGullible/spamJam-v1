@@ -1,0 +1,39 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL",
+        "imageAlignment": "LEFT"
+      },
+      "content": {
+        "title": "💰₹10,000 का लोन मंज़ूर हो गया है, डिस्बर्सल के लिए तैयार है!",
+        "description": "—\u003e सिर्फ 3 क्लिक में आसान प्रोसेस, 2 मिनट में अप्रूवल\r\n\r\n—\u003e डिटेल्स वेरीफाई करें और पैसा सीधे बैंक अकाउंट में पाएं\r\n\r\nTo \u0027Opt-Out\u0027 reply STOP",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/920082519307/mcsp913vwJsOnEeHuZkcWiNq",
+          "mediaContentType": "image/png",
+          "mediaFileSize": 790991,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "9267_20323abf9ac35056c46badcb395e831f.png",
+          "dimensions": {
+            "width": 1440,
+            "height": 720
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "पैसे पाएं",
+            "postback": {
+              "data": "{\"clientId\":\"j3O7q0UVjMKP26b1yQ\",\"postback\":\"{\\\"action\\\":\\\"url_action\\\",\\\"templateType\\\":\\\"rich_card\\\",\\\"postBackData\\\":\\\"Custom\\\",\\\"action_index\\\":0,\\\"suggested_text\\\":\\\"पैसे पाएं\\\",\\\"msg_id\\\":\\\"j3O7q0UVjMKP26b1yQx6F0W6C4EQ_501963_48143_7231710\\\",\\\"a2p_msg_date\\\":\\\"2025-07-08T09:13:16.773\\\",\\\"template_id\\\":\\\"BK_HIN_Jul7_L3\\\"}\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://vl.gl/s/x6F0W6C4EQ",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

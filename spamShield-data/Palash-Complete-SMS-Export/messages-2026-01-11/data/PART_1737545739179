@@ -1,0 +1,37 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "Your Multi-Utility Notebook",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/m5uoznvs8teii7gG5ofqWehE",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 140728,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "JioBook_RCS.jpg",
+          "dimensions": {
+            "width": 1274,
+            "height": 546
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Buy Now",
+            "postback": {
+              "data": "{\"orgMsgId\":\"4770ba00-c3aa-44f0-a6c2-8eb01b748498\",\"orgMsgSendTime\":\"2025-01-22T11:35:38.513278Z\",\"campaignId\":\"6790b0a88145534b65843003\",\"postback\":\"SA1L1C1\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://www.jiomart.com/p/electronics/jiobook-11-2023-ultimate-learning-partner-nb1112mm-blu-4g-lte-mediatek-2-0-ghz-octa-core-4-gb-lpddr4-64-gb-emmc-jioos-expandable-256-gb-29-46-cm-11-6-inch/609664147",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

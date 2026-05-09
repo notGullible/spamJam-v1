@@ -1,0 +1,38 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "Get 50% OFF on iCruze Sitewide products.",
+        "description": "Coupon Code: JIOAD08HTSL",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/lzkyhvwpvRu2HBRLpw0gsHL0",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 108223,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "iCruzeUpdated.jpg",
+          "dimensions": {
+            "width": 1274,
+            "height": 546
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Grab Now!",
+            "postback": {
+              "data": "SA1L1C1"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://icruze-digital.com/collections/hot-selling?utm_source\u003dJioAds\u0026utm_medium\u003dCpc\u0026utm_campaign\u003dJioAds_hotselling50-August",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

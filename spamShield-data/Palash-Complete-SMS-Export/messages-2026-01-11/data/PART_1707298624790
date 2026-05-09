@@ -1,0 +1,44 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "14 Days of Beauty",
+        "description": "Tira: Your new beauty shopping destination. Extra flat ₹700 off with code 14DAYS",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/lsbdk93sD2OIP6BSVINWVsTj",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 82257,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "tira_firstcard.jpeg",
+          "dimensions": {
+            "width": 1274,
+            "height": 546
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Shop now on Tira",
+            "postback": {
+              "data": "SA1L1C1"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://tirabeauty.onelink.me/grRk/x0avc919"
+              }
+            }
+          }
+        }, {
+          "reply": {
+            "displayText": "Explore More",
+            "postback": {
+              "data": "SR1L1C1"
+            }
+          }
+        }]
+      }
+    }
+  }
+}

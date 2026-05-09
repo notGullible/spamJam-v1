@@ -1,0 +1,51 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "Winter with a tag. . .",
+        "description": "Forget losing this winter with JioTag Go for Android users\nFind your tagged items globally from anywhere..\n\n#NeverLoseIt #GoogleFindHub",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/mimsw9zxLsYZB608xQB5i7C6",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 77105,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "1764572021554.jpeg",
+          "dimensions": {
+            "width": 1274,
+            "height": 546
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Buy JioTag Go on Amazon",
+            "postback": {
+              "data": "{\"orgMsgId\":\"38276YF2TXce@2169@0\",\"orgMsgSendTime\":\"2025-12-08T03:40:39.406087Z\",\"campaignId\":\"2169\",\"postback\":\"SA1L1C1\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://jfxv.akamaized.net/JBMCampaigns/userAgent/urlrd5.html?m\u003d2Ml6NBkV3vaQWwW85xBxHg+VLk8cLoip3KVNFA/MNvGMFMW17f7qcVM\u003d\u0026rv\u003daHR0cHM6Ly9hbXpuLmluL2QvZ3JaZFA1Rw\u003d\u003d\u0026lak\u003doiruhndkjdhteosjysj",
+                "application": "browser"
+              }
+            }
+          }
+        }, {
+          "action": {
+            "displayText": "Buy JioTag Go on JioMart",
+            "postback": {
+              "data": "{\"orgMsgId\":\"38276YF2TXce@2169@0\",\"orgMsgSendTime\":\"2025-12-08T03:40:39.406095Z\",\"campaignId\":\"2169\",\"postback\":\"SA2L1C1\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://jfxv.akamaized.net/JBMCampaigns/userAgent/urlrd5.html?m\u003d2Ml6NBkV3vaQWwW85xBxHg+VLk8cLoip3KVNFA/MNvGMFMW17f7qcVM\u003d\u0026rv\u003daHR0cHM6Ly93d3cuamlvbWFydC5jb20vcC9lbGVjdHJvbmljcy9qaW90YWctZ28teWVsbG93LWluZGlhLXMtZmlyc3QtZ29vZ2xlLWZpbmQtbXktZGV2aWNlLW5ldHdvcmstaXRlbS1maW5kZXItd29ybGR3aWRlLXRyYWNraW5nLWZvci15b3VyLWl0ZW1zLWxpa2Uta2V5cy13YWxsZXRzLWx1Z2dhZ2UtZ2FkZ2V0cy1hbmQtcGV0cy11cHRvLTEteWVhci1iYXR0ZXJ5LWxpZmUtbm8tc2ltLW5lZWRlZC1mb3ItYW5kcm9pZC1waG9uZXMtb25seS82MTA3NjYwODE\u003d\u0026lak\u003doiruhndkjdhteosjysj",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

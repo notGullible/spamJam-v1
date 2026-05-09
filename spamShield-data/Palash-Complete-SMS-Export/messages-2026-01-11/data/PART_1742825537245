@@ -1,0 +1,39 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL",
+        "imageAlignment": "LEFT"
+      },
+      "content": {
+        "title": "₹1500 का तुरंत Cash Bonus पाएं अपनी पहली Deposit पर! 💸",
+        "description": "—\u003e ₹1 में टीम बनाएं और जीतें (💰 3 Crore) का Jackpot! \r\n\r\n—\u003e My11Circle के साथ बड़े सपने देखें और करोड़पति बनें! \r\n\r\nReply STOP to Unsubscribe",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/920082519307/m8ih6dh9dIqBfKR45loMvTHe",
+          "mediaContentType": "image/png",
+          "mediaFileSize": 1011785,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "9227_75bf78f50649be3b3a450bba38e1122c.png",
+          "dimensions": {
+            "width": 1440,
+            "height": 720
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Download \u0026 Get ₹1500",
+            "postback": {
+              "data": "{\"clientId\":\"Bb4tvjCjJa0q5via\",\"postback\":\"{\\\"action\\\":\\\"url_action\\\",\\\"templateType\\\":\\\"rich_card\\\",\\\"postBackData\\\":\\\"Custom\\\",\\\"action_index\\\":0,\\\"suggested_text\\\":\\\"Download \u0026 Get ₹1500\\\",\\\"msg_id\\\":\\\"Bb4tvjCjJa0q5viaeNw0PoPudh_448957_459578_8052610\\\",\\\"a2p_msg_date\\\":\\\"2025-03-24T14:12:15.817\\\",\\\"template_id\\\":\\\"_MY11_HIN_MAR21__\\\"}\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://vl.gl/s/eNw0PoPudh",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

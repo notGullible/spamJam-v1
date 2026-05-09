@@ -1,0 +1,24 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "🎇✨ Happy Diwali \u0026 Prosperous New Year! ✨🎇",
+        "description": "This festive season, we thank you for your trust and support. 🙏\nYour faith inspires us to keep your journeys smooth, safe \u0026 joyful every day. 🚗💛\n\nMay the lights of Diwali bring happiness, and the New Year fill your life with prosperity \u0026 beautiful drives. 🌸🪔\n\n– Team Kataria Automobiles",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/mgz1re5wdipo0CsfddlcayJS",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 70205,
+          "height": "SHORT_HEIGHT",
+          "contentDescription": "RCS.jpeg",
+          "dimensions": {
+            "width": 1274,
+            "height": 546
+          }
+        }
+      }
+    }
+  }
+}

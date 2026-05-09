@@ -1,0 +1,39 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL",
+        "imageAlignment": "LEFT"
+      },
+      "content": {
+        "title": "Skip the Hassle! Sell Your Car Right from Your Doorstep!",
+        "description": "-Instant Payment!\r\n-Simple and Quick Documentation\r\n-Free and Easy RC Transfer\r\n-Free Car Inspection",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/920082519307/mbrg56wd6Nfqxh2fMh3Wg4qw",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 133790,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "8844_f289979b038f4a8b688715edba9b1aaf.jpg",
+          "dimensions": {
+            "width": 1280,
+            "height": 640
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Sell Now",
+            "postback": {
+              "data": "{\"clientId\":\"WKWFR3P15ZM1vxP8\",\"postback\":\"{\\\"action\\\":\\\"url_action\\\",\\\"templateType\\\":\\\"rich_card\\\",\\\"postBackData\\\":\\\"Custom\\\",\\\"action_index\\\":0,\\\"suggested_text\\\":\\\"Sell Now\\\",\\\"msg_id\\\":\\\"WKWFR3P15ZM1vxP8K1b0S8nvSl_480301_72249_3879660\\\",\\\"a2p_msg_date\\\":\\\"2025-06-11T04:27:44.454\\\",\\\"template_id\\\":\\\"SellCar_Cars24_1\\\"}\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://vl.gl/s/K1b0S8nvSl",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

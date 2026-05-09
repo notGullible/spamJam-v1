@@ -1,0 +1,38 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "Breaking News! 🚨 Term Insurance @ 0% GST",
+        "description": "Were you born between 1980–2000? Axis Max Life has a special plan just for you:\n✨ 100% Premium Return\n⚡ 3-Hour Insta Claim\n💰 Just ₹578/month\n💼 Extra 15% OFF for salaried\n📈 Save up to ₹54,600 in tax benefits\n👉 Tap to Buy Now \u0026 Lock Your Rate",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/mgd96nfi9ihFxR2iMryY57Z0",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 164341,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "1757997861521.jpeg",
+          "dimensions": {
+            "width": 1274,
+            "height": 546
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Buy Now",
+            "postback": {
+              "data": "{\"orgMsgId\":\"189eb9bc-6f2f-4ce2-b1db-33fede5a4bf8\",\"orgMsgSendTime\":\"2025-10-05T05:21:55.384518Z\",\"campaignId\":\"68e1f4e9979ecc6bf52821b4\",\"postback\":\"SA1L1C1\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://www.axismaxlife.com/term-insurance-plans/premium-calculator?utmCode\u003d143712664\u0026utm_source\u003dPartnership_Jio\u0026utm_medium\u003dRCS\u0026utm_campaign\u003dCohort1\u0026utm_content\u003dMessage2\u0026utm_theme\u003d1Crore\u0026utm_term\u003d578_1Cr_AgeBetweenYoungandOld__250725_JSP1",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

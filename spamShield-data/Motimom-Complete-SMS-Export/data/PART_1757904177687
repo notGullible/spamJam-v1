@@ -1,0 +1,39 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL",
+        "imageAlignment": "LEFT"
+      },
+      "content": {
+        "title": "₹3,00,000 મંજૂર – ફક્ત એપ્લિકેશન સબમિટ કરો",
+        "description": "—\u003e થોડા સેકન્ડમાં વેરિફિકેશન, પૈસા સીધા બેંકમાં\r\n\r\n—\u003e ક્યારે પણ, ક્યાંય પણ રકમ વાપરો\r\n\r\nTo \u0027Opt-Out\u0027 reply STOP\u2028",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/920082519307/mfkip0zj5zjE7SWEBfNgYMLc",
+          "mediaContentType": "image/png",
+          "mediaFileSize": 556516,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "9269_f23acef2d862d5bce69702cd59db893e.png",
+          "dimensions": {
+            "width": 1440,
+            "height": 720
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "કેશ લો",
+            "postback": {
+              "data": "{\"clientId\":\"uQPCTvLv3rdlaru8\",\"postback\":\"{\\\"action\\\":\\\"url_action\\\",\\\"templateType\\\":\\\"rich_card\\\",\\\"postBackData\\\":\\\"Custom\\\",\\\"action_index\\\":0,\\\"suggested_text\\\":\\\"કેશ લો\\\",\\\"msg_id\\\":\\\"uQPCTvLv3rdlaru8qxo04U4EaQ_539123_40915_965250\\\",\\\"a2p_msg_date\\\":\\\"2025-09-15T02:42:50.015\\\",\\\"template_id\\\":\\\"Gujarati_S17\\\"}\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://op2.in/s/qxo04U4EaQ",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

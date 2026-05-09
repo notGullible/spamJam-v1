@@ -1,0 +1,68 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "JioMotive- New Year\u0027s Smartest Upgrade for Your Car",
+        "description": "Unleash the Power of Connected Car Features",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/lrixzpzjESyieMhojmX0csQz",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 121509,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "main.jpg",
+          "dimensions": {
+            "width": 1274,
+            "height": 547
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Buy JioMotive on JioMart",
+            "postback": {
+              "data": "SA1L1C1"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://t.ly/JNsHy"
+              }
+            }
+          }
+        }, {
+          "action": {
+            "displayText": "Buy JioMotive on Amazon",
+            "postback": {
+              "data": "SA2L1C1"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://t.ly/Y0O3c"
+              }
+            }
+          }
+        }, {
+          "action": {
+            "displayText": "Learn More",
+            "postback": {
+              "data": "SA3L1C1"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://www.jio.com/jcms/jiomotive/"
+              }
+            }
+          }
+        }, {
+          "reply": {
+            "displayText": "Explore Benefits",
+            "postback": {
+              "data": "SR1L1C1"
+            }
+          }
+        }]
+      }
+    }
+  }
+}

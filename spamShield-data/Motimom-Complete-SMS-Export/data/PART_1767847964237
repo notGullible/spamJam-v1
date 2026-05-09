@@ -1,0 +1,38 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "Step Into Deals You’ll Love 👟",
+        "description": "• Shoes, slippers \u0026 sandals for every plan 👞\n• Everyday comfort with easy style 😎\n• From daily wear to quick outings 🎯\n• Deals that don’t come around often ⏳\n• Starting at just ₹99 💸",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/mk43zj74Qm1Wy4CmgpzjuSx5",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 93547,
+          "height": "TALL_HEIGHT",
+          "contentDescription": "1767793200315.jpeg",
+          "dimensions": {
+            "width": 960,
+            "height": 720
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Shop Now!",
+            "postback": {
+              "data": "{\"orgMsgId\":\"RCS0154864_1464009086\",\"orgMsgSendTime\":\"2026-01-08T04:52:39.441301Z\",\"campaignId\":\"\",\"postback\":\"RCS0154864_BTN1\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://www.jiomart.com/c/fashion/best-deals/rfcfut/38008?utm_source\u003drra\u0026utm_medium\u003drcs\u0026utm_campaign\u003dn1pg_crm_bau_fsh_fow_08jan26_472",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

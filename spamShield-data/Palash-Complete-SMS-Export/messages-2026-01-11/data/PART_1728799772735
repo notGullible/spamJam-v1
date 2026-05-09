@@ -1,0 +1,38 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "Play Ludo \u0026 Win Cash Daily ",
+        "description": "Instant Withdrawal | Safe and Secure | Rs 50 Signup Bonus",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/m1qgd3q2x30XDKleHwopAcMm",
+          "mediaContentType": "image/png",
+          "mediaFileSize": 791868,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "RushApp_camp1.png",
+          "dimensions": {
+            "width": 1274,
+            "height": 546
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": " Download Now",
+            "postback": {
+              "data": "670b43bf41aa8f2a08cc99bb$$SA1L1C1"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://rushbyhike.app.link/Cwu8u4pTHLb?%243p\u003da_jio\u0026~click_id\u003d{cid}\u0026~secondary_publisher\u003dJio-RCS",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "Today is the deadline for FREE cash 💵😱",
+        "description": "It’s Sunday, and your ₹50 FREE cash expires tonight ⌛\nTap now for snacks, staples, and sweet savings in 10 mins🛒🚀\nUse Zepto Cash today, or it’s gone forever 💸💸💸",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/334852147892/me9krtjezIHCHddGgHaOXTTW",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 85407,
+          "height": "SHORT_HEIGHT",
+          "contentDescription": "b74ab15abc2f435b86c1c97774b9783d.jpg",
+          "dimensions": {
+            "width": 1440,
+            "height": 480
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Tap to shop",
+            "postback": {
+              "data": "Tap to shop||wa_50_17Au::2217550227891055479#3#2#0#0#410106150817102040683623#1755406731524#2617554067311170839"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://zepto-prod.onelink.me/tC90/0bme6bkv",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

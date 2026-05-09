@@ -1,0 +1,38 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "NMIMS Online MBA for Working Professionals",
+        "description": "👨‍💼 For Working Professionals\n📚 Modules from Harvard Business Publishing Education based on KSA (Knowledge, Skills \u0026 Attitude)\n🎓 Earn an MBA from NMIMS while continuing your career 💼",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/mhn85w5iyxJZPvHAY2mYVneY",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 77187,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "1762411258636.jpeg",
+          "dimensions": {
+            "width": 960,
+            "height": 720
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Apply Now",
+            "postback": {
+              "data": "{\"orgMsgId\":\"89070jHAbge1@1826@0\",\"orgMsgSendTime\":\"2025-11-29T04:38:34.160985Z\",\"campaignId\":\"1826\",\"postback\":\"SA1L1C1\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://jfxv.akamaized.net/JBMCampaigns/userAgent/urlrd5.html?m\u003dmTsBTebgdf9gJRsYchuzKigUGbOa/XZsYbMRjSeb0wxhaeHz4C05QBk\u003d\u0026rv\u003daHR0cHM6Ly9jYW1wYWlnbi5vbmxpbmUubm1pbXMuZWR1L21iYS13eC1vdHA/dXRtX3NvdXJjZT1qaW8mdXRtX21lZGl1bT1jcGMmdXRtX2NhbXBhaWduPWppb193eCZhZz1yY3NfMjAyNQ\u003d\u003d\u0026lak\u003doiruhndkjdhteosjysj",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

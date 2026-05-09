@@ -1,0 +1,38 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "2 MEGA CROREPATIS tonight? Yes please! 💥",
+        "description": "⚫️ GT vs LSG 🟢\n\nTop Prizes 🏆\n₹5 Crore and ₹4 Crore 💸\n\nSpots filling fast — don’t say “will do it tomorrow!” 🙅‍♂️\nJoin before 7:30 PM and win BIG! 🕢",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/334852147892/maz68l8yMRQxy3LxIwMhGBze",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 147433,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "87f51f45c35a4c8bae813e61a089f0c3.jpg",
+          "dimensions": {
+            "width": 1440,
+            "height": 720
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "PLAY NOW",
+            "postback": {
+              "data": "PLAY NOW||220525_ret_eng::2217478213161627808#3#2#0#0#410173950522160439455193#1747910085004#2617479100851473153"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "http://1kx.in/SbcGiWWzTuy",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

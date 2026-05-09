@@ -1,0 +1,38 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "💳 Your Stylish Metal Credit Card is Here!",
+        "description": "✨ 𝐎𝐧𝐞𝐂𝐚𝐫𝐝 – Smart. Stylish. Rewarding.\r\n\r\n🔹 𝐌𝐚𝐝𝐞 𝐟𝐫𝐨𝐦 𝟏𝟔𝐠 𝐨𝐟 𝐦𝐞𝐭𝐚𝐥\r\n🔹 𝐋𝐢𝐟𝐞𝐭𝐢𝐦𝐞 𝐟𝐫𝐞𝐞 – ₹𝟎 𝐣𝐨𝐢𝐧𝐢𝐧𝐠 \u0026 𝐚𝐧𝐧𝐮𝐚𝐥 𝐟𝐞𝐞𝐬\r\n🔹 5️⃣ 𝐱 𝐫𝐞𝐰𝐚𝐫𝐝𝐬 on your top 2 spend categories\r\n🔹 𝐂𝐨𝐧𝐯𝐞𝐫𝐭 𝐬𝐩𝐞𝐧𝐝𝐬 𝐭𝐨 𝐄𝐌𝐈𝐬 anytime in-app\r\n\r\n👉 𝐀𝐩𝐩𝐥𝐲 𝐍𝐨𝐰",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/334852147892/meza8xt2V4RATenBwrwYUCFR",
+          "mediaContentType": "image/png",
+          "mediaFileSize": 366389,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "1898d17a3f804cd6a011e9107a781f3e.png",
+          "dimensions": {
+            "width": 1440,
+            "height": 720
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Apply Now",
+            "postback": {
+              "data": "Apply Now||Onecard20Aug::2217556040201338114#3#2#0#0#410117250831112021479234#1756620094594#2617566200941808475"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "http://1kx.in/NslOBO",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

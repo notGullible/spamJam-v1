@@ -1,0 +1,66 @@
+{
+  "message": {
+    "generalPurposeCardCarousel": {
+      "layout": {
+        "cardWidth": "MEDIUM_WIDTH"
+      },
+      "content": [{
+        "title": "Make Every Move Count!",
+        "description": "Level up your fitness, take on challenges, and score amazing rewards!",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/m7ugpozt5eMeYXNuXZABUZqB",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 80609,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "1000000151.jpg",
+          "dimensions": {
+            "width": 960,
+            "height": 647
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Get JioFit Today",
+            "postback": {
+              "data": "{\"orgMsgId\":\"39c204d0-e864-4781-989e-9fa7ed87e1c2\",\"orgMsgSendTime\":\"2025-03-06T12:59:53.228275Z\",\"campaignId\":\"67c9989e0204cf059a4f8f9d\",\"postback\":\"SA1L1C1\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://play.google.com/store/apps/details?id\u003dcom.jio.jiofit\u0026referrer\u003dutm_source%3DJioRCS%26utm_medium%3Drcs_card_1%26utm_term%3Dtryjiofit%26utm_content%3Dtryjiofit%26utm_campaign%3Djiofit_download_card1%26anid%3Daarki%26aclid%3D%7Bclick_id%7D%26cp1%3D%7Bapp_id%7D",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }, {
+        "title": "Unleash Your Potential.",
+        "description": "Stay on top of your fitness, challenge your friends, and unlock awesome rewards!",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/m7ugpozjep5lhcvIbVfrHxfj",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 70624,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "1000000152.jpg",
+          "dimensions": {
+            "width": 960,
+            "height": 647
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Download JioFit Now",
+            "postback": {
+              "data": "{\"orgMsgId\":\"39c204d0-e864-4781-989e-9fa7ed87e1c2\",\"orgMsgSendTime\":\"2025-03-06T12:59:53.228308Z\",\"campaignId\":\"67c9989e0204cf059a4f8f9d\",\"postback\":\"SA2L1C2\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://play.google.com/store/apps/details?id\u003dcom.jio.jiofit\u0026referrer\u003dutm_source%3DJioRCS%26utm_medium%3Drcs_card_2%26utm_term%3Dtryjiofit%26utm_content%3Dtryjiofit%26utm_campaign%3Djiofit_download_card2%26anid%3Daarki%26aclid%3D%7Bclick_id%7D%26cp1%3D%7Bapp_id%7D",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }]
+    }
+  }
+}

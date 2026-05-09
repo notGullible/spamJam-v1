@@ -1,0 +1,39 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL",
+        "imageAlignment": "LEFT"
+      },
+      "content": {
+        "title": "💸 ₹5,500 कैश आपकी वॉलेट में – Withdraw Now ⚡",
+        "description": "साइन अप करें और अपने अकाउंट में तुरंत ₹5,500 पाएं। 🤩\r\n\r\nअब जमा करें और ₹25,00,000 तक जीतने का मौका पाएं! 💰\r\n\r\n💵 तुरंत UPI से Withdraw करें। ✅\r\n\r\nSend Stop to Unsubscribe",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/920082519307/m70bvmf74FeBs61s1Ooo1P2G",
+          "mediaContentType": "image/gif",
+          "mediaFileSize": 5583591,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "1_a04035ce2be0e96eec63c3a65a4ea6ab.gif",
+          "dimensions": {
+            "width": 1440,
+            "height": 720
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Download Now",
+            "postback": {
+              "data": "{\"clientId\":\"iBtJomcTURN7kcTc\",\"postback\":\"{\\\"action\\\":\\\"url_action\\\",\\\"templateType\\\":\\\"rich_card\\\",\\\"postBackData\\\":\\\"Custom\\\",\\\"action_index\\\":0,\\\"suggested_text\\\":\\\"Download Now\\\",\\\"msg_id\\\":\\\"iBtJomcTURN7kcTclPN0OnsVLY_439548_128953_6622900\\\",\\\"a2p_msg_date\\\":\\\"2025-02-26T03:53:38.674\\\",\\\"template_id\\\":\\\"TR_HIN_FEB_11_WN\\\"}\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://vl.gl/s/lPN0OnsVLY",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

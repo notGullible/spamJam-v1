@@ -1,0 +1,38 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "Fresh fits at crazy lows 😍",
+        "description": "Your cart deserves a glow-up\n• Explore tees, dresses, sweatshirts, and more\n• Prices start at ₹109\n• Use Style20 to save up to ₹50 on orders ₹149+ 🛍️✨",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/miu37x8qRSAFFyRo5BzTf3gq",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 602751,
+          "height": "TALL_HEIGHT",
+          "contentDescription": "1764758489653.jpeg",
+          "dimensions": {
+            "width": 4000,
+            "height": 3000
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Shop Now!",
+            "postback": {
+              "data": "{\"orgMsgId\":\"RCS0151578_1030985468\",\"orgMsgSendTime\":\"2025-12-06T10:22:10.358682Z\",\"campaignId\":\"\",\"postback\":\"RCS0151578_BTN1\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://www.jiomart.com/c/fashion/best-deals/fl_3p_coupon_20/44774?utm_source\u003drra\u0026utm_medium\u003drcs\u0026utm_campaign\u003dn1pg_crm_bau_fsh_gen_06dec25_583",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

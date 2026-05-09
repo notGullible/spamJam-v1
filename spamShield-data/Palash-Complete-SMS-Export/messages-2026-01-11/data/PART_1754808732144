@@ -1,0 +1,37 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "Introducing the XUV 3XO REVX starting at just Rs. 8.94 Lakh*",
+        "description": "Performance where it matters. Features that stand apart without trying too hard.\n\nNot following trends, setting its own rhythm. Because in world full of noise, different is in.\nTap on ‘Call Now’ option below to know more.\n*ex-showroom price for Petrol MT variant",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/mdod3rtsrqqyGHYUZYtWiRmH",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 120120,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "1753782452818.jpeg",
+          "dimensions": {
+            "width": 1274,
+            "height": 546
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "𝐂𝐚𝐥𝐥 𝐍𝐨𝐰",
+            "postback": {
+              "data": "{\"orgMsgId\":\"1d58291e-bf5d-45f4-8abc-e429b43f2329\",\"orgMsgSendTime\":\"2025-08-10T06:52:10.658912Z\",\"campaignId\":\"689839d1ec220d7409d7b1e2\",\"postback\":\"SA1L1C1\"}"
+            },
+            "dialerAction": {
+              "dialPhoneNumber": {
+                "phoneNumber": "18002679929"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

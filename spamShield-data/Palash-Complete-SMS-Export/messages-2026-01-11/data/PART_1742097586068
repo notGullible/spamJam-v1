@@ -1,0 +1,38 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "100% Winners on Dream11 in the first three matches of Indian T20 League! 💰\r\nBonus: 1st Rank in Match 1 gets Rohit Sharma’s Lamborghini! 🏎️ 🔥",
+        "description": "MEGA contest prize pool - ₹165 Crore - open now 😍\r\nJoin before the bigest prize pool ever fills!",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/334852147892/m8b0t26kfU2vPh0YRT7vvOB0",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 135324,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "012a638af4fd4217ad97cc02ae607a33.jpeg",
+          "dimensions": {
+            "width": 1440,
+            "height": 720
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "PLAY NOW",
+            "postback": {
+              "data": "PLAY NOW||160325_rcsret_eng::2217420414551644833#3#2#0#0#410109850316083705272386#1742097581171#2617420975811827817"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "http://1kx.in/w3fPheKsGRq",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

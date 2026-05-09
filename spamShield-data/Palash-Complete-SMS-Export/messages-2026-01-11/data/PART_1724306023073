@@ -1,0 +1,38 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "Dream Farm: Harvest Day",
+        "description": "Hey! It’s harvest day. Come build the farm of your dreams to grow, build and thrive.\n\n🌱 Grow crops \u0026 raise animals\n🏭 Build factories \u0026 expand farm\n🚚 Deliver goods by train \u0026 drone\n🛒 Run a supermarket \u0026 earn coins\n🤝 Compete with friends, decorate home",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/lzwrfa6437PqlLfuefmkrs8Q",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 100420,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "DreamFarm.jpg",
+          "dimensions": {
+            "width": 1274,
+            "height": 546
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Play Now",
+            "postback": {
+              "data": "SA1L1C1"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://dreamfarm.page.link/new",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

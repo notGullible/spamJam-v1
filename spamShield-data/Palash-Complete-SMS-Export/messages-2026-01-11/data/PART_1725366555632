@@ -1,0 +1,38 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "Get ₹11,001* Shubh Welcome Bonus!",
+        "description": "Dive into the thrilling world of RummyCircle and Win Cash Prizes *T\u0026C Apply.",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/m021oa4jnozSGHjrKSvh5D3x",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 126202,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "RummyCircle1.jpeg",
+          "dimensions": {
+            "width": 1274,
+            "height": 546
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Download Now",
+            "postback": {
+              "data": "SA1L1C1"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://rummycircle.onelink.me/Ujjb?pid\u003djioads_int\u0026af_siteid\u003d{site id value}\u0026af_click_lookback\u003d7d\u0026clickid\u003d{cid}\u0026af_pmod_priority\u003dequal\u0026af_pmod_lookback_window\u003d7d\u0026af_android_url\u003dhttps://play.google.com/store/apps/details?id\u003dcom.games24x7.rummycircle.rummy\u0026af_channel\u003djioads_playstore_pub\u0026utm_source\u003djioads_playstore_pub\u0026af_adset\u003djiosms\u0026utm_medium\u003djiosms\u0026af_sub2\u003d{click_id}\u0026c\u003dapp_panindia\u0026utm_content\u003dMunmun11Kwbrummycarnival\u0026af_redirect\u003dtrue\u0026af_ad\u003dMunmun11Kwbrummycarnival\u0026deep_link_value\u003dhttps://www.rummycircle.com/addCash",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

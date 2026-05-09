@@ -1,0 +1,38 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "🎆 New Year. New Race. New Wins! 🏎️",
+        "description": "Kickstart 2026 with speed \u0026 rewards in MR RACER Irusu New Year Tournament!\n⏰ Jan 05 - 11, 2026\n🚀 Top the leaderboard to win rewards\n🎁 Earbud, Charger \u0026 VR Headset\n🎮 Play daily to increase your chances",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/mk0oxycvtwKvlIco0ekJAxvv",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 137056,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "1767588644350.jpeg",
+          "dimensions": {
+            "width": 1274,
+            "height": 546
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Play to win",
+            "postback": {
+              "data": "{\"orgMsgId\":\"71199XuwuNe1@3506@0\",\"orgMsgSendTime\":\"2026-01-09T08:11:15.713012Z\",\"campaignId\":\"3506\",\"postback\":\"SA1L1C1\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://jfxv.akamaized.net/JBMCampaigns/userAgent/urlrd5.html?m\u003d1zFXZjC4TSvYEMerQkImVCfduS7zPvFVf9uPa32f5e1337e7UFc3d58\u003d\u0026rv\u003daHR0cHM6Ly9xcnVybC5jby9UcG9Bag\u003d\u003d\u0026lak\u003doiruhndkjdhteosjysj",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL",
+        "imageAlignment": "LEFT"
+      },
+      "content": {
+        "title": "SRI KRISHNA JANMASHTAMI | HARE KRISHNA | 1 Lakh Free meals",
+        "description": "Dear Well-wisher,\n\nToday is the most auspicious occasion of Sri Krishna Janmashtami. \n\nWe offer our heartfelt prayers to Sri Sri Radha Krishna, seeking Their divine blessings of health, abundance, and joy for you and your dear family.\n\nOn this occasion, ISKCON is distributing 1 lakh free meals to the underprivileged over one week.\n\nTo support our ANNA-DAAN, please visit www.iskconattapur.com/janmashtami-seva-annadaan.\nAVAIL TAX EXEMPTION\n\nWe warmly invite you to participate in ANNA-DAAN (free food distribution) and other selfless activities.\n\nA very significant day for charity and get abundant blessings of Lord on this day.\n\nThank you for your compassion.\n\nYours in service of Sri Krishna,\nISKCON",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/920082519307/m0aebkoqPJofizc5ynWWM3BO",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 200891,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "0169UKIH9G3OK168T8CD.jpeg",
+          "dimensions": {
+            "width": 1440,
+            "height": 720
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "JANMASHTAMI ANNA-DAAN",
+            "postback": {
+              "data": "{\"clientId\":\"Cn6b2pirtwj5g3Gz\",\"postback\":\"{\\\"action\\\":\\\"url_action\\\",\\\"templateType\\\":\\\"rich_card\\\",\\\"postBackData\\\":\\\"Opened Link\\\",\\\"action_index\\\":0,\\\"suggested_text\\\":\\\"JANMASHTAMI ANNA-DAAN\\\",\\\"msg_id\\\":\\\"Cn6b2pirtwj5g3Gz5bfadd53-2d34-4d9d-b14c-a0e10fae7087\\\",\\\"a2p_msg_date\\\":\\\"2024-08-26T04:46:07.365\\\",\\\"template_id\\\":\\\"Janmashtami_STP\\\"}\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://www.iskconattapur.com/janmashtami-seva-annadaan",
+                "application": "browser"
+              }
+            }
+          }
+        }, {
+          "reply": {
+            "displayText": "PRAY FOR OUR FAMILY",
+            "postback": {
+              "data": "{\"clientId\":\"Cn6b2pirtwj5g3Gz\",\"postback\":\"{\\\"action\\\":\\\"reply\\\",\\\"templateType\\\":\\\"rich_card\\\",\\\"postBackData\\\":\\\"Please visit our website\\\",\\\"action_index\\\":1,\\\"suggested_text\\\":\\\"PRAY FOR OUR FAMILY\\\",\\\"msg_id\\\":\\\"Cn6b2pirtwj5g3Gz5bfadd53-2d34-4d9d-b14c-a0e10fae7087\\\",\\\"a2p_msg_date\\\":\\\"2024-08-26T04:46:07.365\\\",\\\"template_id\\\":\\\"Janmashtami_STP\\\"}\"}"
+            }
+          }
+        }, {
+          "reply": {
+            "displayText": "STOP / UNSUBSCRIBE",
+            "postback": {
+              "data": "{\"clientId\":\"Cn6b2pirtwj5g3Gz\",\"postback\":\"{\\\"action\\\":\\\"reply\\\",\\\"templateType\\\":\\\"rich_card\\\",\\\"postBackData\\\":\\\"Noted, Hare Krishna\\\",\\\"action_index\\\":2,\\\"suggested_text\\\":\\\"STOP / UNSUBSCRIBE\\\",\\\"msg_id\\\":\\\"Cn6b2pirtwj5g3Gz5bfadd53-2d34-4d9d-b14c-a0e10fae7087\\\",\\\"a2p_msg_date\\\":\\\"2024-08-26T04:46:07.365\\\",\\\"template_id\\\":\\\"Janmashtami_STP\\\"}\"}"
+            }
+          }
+        }]
+      }
+    }
+  }
+}

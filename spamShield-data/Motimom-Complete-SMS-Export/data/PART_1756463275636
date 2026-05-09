@@ -1,0 +1,39 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL",
+        "imageAlignment": "LEFT"
+      },
+      "content": {
+        "title": "Aditya Birla Capital હવે ₹3,00,000 મંજૂર થયું છે",
+        "description": "—\u003e તમારો નંબર ચકાસો અને બેંક વિગતો ભરો\r\n\r\n—\u003e 3 મિનિટમાં રૂપિયા તમારા ખાતામાં જમા થશે\r\n\r\nTo \u0027Opt-Out\u0027 reply STOP",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/920082519307/mewoulumAALTg7qdWn8V33uy",
+          "mediaContentType": "image/png",
+          "mediaFileSize": 415739,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "9269_d191147bfa1c4938ddf4ffbe84937dcf.png",
+          "dimensions": {
+            "width": 1440,
+            "height": 720
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "રોકડ મેળવો",
+            "postback": {
+              "data": "{\"clientId\":\"eSldI1Lb8gkBFRi7\",\"postback\":\"{\\\"action\\\":\\\"url_action\\\",\\\"templateType\\\":\\\"rich_card\\\",\\\"postBackData\\\":\\\"Custom\\\",\\\"action_index\\\":0,\\\"suggested_text\\\":\\\"રોકડ મેળવો\\\",\\\"msg_id\\\":\\\"eSldI1Lb8gkBFRi7eMS030tRd7_532695_24264_9584160\\\",\\\"a2p_msg_date\\\":\\\"2025-08-29T10:27:39.440\\\",\\\"template_id\\\":\\\"Gujarati_S14\\\"}\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://op2.in/s/eMS030tRd7",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "₹125 FREE cash…yours to claim!💵",
+        "description": "Get straight savings on your essentials with ₹125 FREE cash🤑\nNo conditions, just shop and save big at Zepto!💥\nDon\u0027t miss this exciting opportunity to shop more😁",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/334852147892/mcd5la277I10rX0BD2btjFZY",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 89496,
+          "height": "SHORT_HEIGHT",
+          "contentDescription": "4d66677ac82349c890de2bd246626017.jpg",
+          "dimensions": {
+            "width": 1440,
+            "height": 480
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Use your FREE cash",
+            "postback": {
+              "data": "freecash||wait_bank_125_27J_n::2217508403921239171#3#2#0#0#410169750704093242537399#1751606150009#2617516061501105581"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://zepto-prod.onelink.me/tC90/k2esd37n",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

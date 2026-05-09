@@ -1,0 +1,38 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "🏆 Tata IPL is Back – 1st MEGA Contest at Just ₹1! 🏏💰",
+        "description": "🔥 Start Your IPL Journey – 1st Prize 3 Crore! 💸\n\n⏳ Limited Time – Make Your Team!",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/m8govcq5rdkpMWvUAUPddAha",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 126773,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "my11-english.jpg",
+          "dimensions": {
+            "width": 1274,
+            "height": 546
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Play Now",
+            "postback": {
+              "data": "{\"orgMsgId\":\"d3c22d26-cfac-4a46-a761-e2d724076963\",\"orgMsgSendTime\":\"2025-03-20T04:40:49.533786Z\",\"campaignId\":\"67db0871a83099ddc1447728\",\"postback\":\"SA1L1C1\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://app.appsflyer.com/com.games24x7.my11circle.fantasycricket?pid\u003djioads_int\u0026af_siteid\u003d%7Bsiteidvalue%7D\u0026af_click_lookback\u003d7d\u0026clickid\u003d%7Bcid%7D\u0026is_retargeting\u003dtrue\u0026af_reengagement_window\u003d7d\u0026c\u003dopen_brand_ps_android_panindia_newCh\u0026af_pmod_priority\u003dequal\u0026af_pmod_lookback_window\u003d7d\u0026af_channel\u003dm1c_mediabuy_blinkdigital_jioads\u0026utm_source\u003dm1c_mediabuy_blinkdigital_jioads\u0026af_adset\u003dcombo_IPL\u0026utm_medium\u003dcombo_IPL\u0026utm_campaign\u003dopen_brand_ps_android_panindia_newCh\u0026utm_content\u003dSMS_CPC_Eng\u0026af_ad\u003dSMS_CPC_Eng",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

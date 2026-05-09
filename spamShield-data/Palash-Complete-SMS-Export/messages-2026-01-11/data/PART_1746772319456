@@ -1,0 +1,38 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "Lifetime Free Axis Neo Credit Card – Apply Now!",
+        "description": "🎉 Get 10% OFF on BookMyShow 🍿, Myntra 👗, Blinkit 🛒 \u0026 more!\n\n💳 0 Joining Fee\n🔁 0 Annual Fee\n✨ Rewards start from Day 1!",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/mab2iycsQLL2JaQRJ7s35QG0",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 97609,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "1746436144945.jpeg",
+          "dimensions": {
+            "width": 1274,
+            "height": 546
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Apply Now!",
+            "postback": {
+              "data": "{\"orgMsgId\":\"76de966a-bd9e-4263-aef1-bfcf52c80e48\",\"orgMsgSendTime\":\"2025-05-09T06:31:57.715957Z\",\"campaignId\":\"681d9b785cd5a8af867b1c95\",\"postback\":\"SA1L1C1\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://web.axisbank.co.in/DigitalChannel/WebForm/?ipa20\u0026axisreferralcode\u003djioadsjbm",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

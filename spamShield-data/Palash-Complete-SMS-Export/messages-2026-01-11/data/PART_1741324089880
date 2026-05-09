@@ -1,0 +1,39 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL",
+        "imageAlignment": "LEFT"
+      },
+      "content": {
+        "title": "Sell Your Car From Your Home Or Office",
+        "description": "-Free Car Inspection \r\n-Free RC Transfer\r\n-Hassle-Free Documentation\r\n-Instant Payment",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/920082519307/m7ob7lxmnt1GMRqowslGMwBo",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 111667,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "8844_bb96421b33093bfe91c9e4002eadba5d.jpeg",
+          "dimensions": {
+            "width": 1280,
+            "height": 640
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Sell Now",
+            "postback": {
+              "data": "{\"clientId\":\"vqhugp4XBrU5wOWq\",\"postback\":\"{\\\"action\\\":\\\"url_action\\\",\\\"templateType\\\":\\\"rich_card\\\",\\\"postBackData\\\":\\\"Custom\\\",\\\"action_index\\\":0,\\\"suggested_text\\\":\\\"Sell Now\\\",\\\"msg_id\\\":\\\"vqhugp4XBrU5wOWqzPt0OFPRMz_442831_105432_3808880\\\",\\\"a2p_msg_date\\\":\\\"2025-03-07T05:08:08.452\\\",\\\"template_id\\\":\\\"Cars24_Creative_2\\\"}\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://vl.gl/s/zPt0OFPRMz",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

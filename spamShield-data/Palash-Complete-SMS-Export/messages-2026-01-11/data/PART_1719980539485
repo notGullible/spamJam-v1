@@ -1,0 +1,39 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL",
+        "imageAlignment": "LEFT"
+      },
+      "content": {
+        "title": "₹18550 जमा हो गए हैं।",
+        "description": "🤑Register पर ₹10,000 स्वागत बोनस🤑\r\n\r\n🔄अपने बैंक खाते में सीधे Transfer करें🔄",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/920082519307/ly5bx9mbaiRxfXQLdkluX0YO",
+          "mediaContentType": "image/png",
+          "mediaFileSize": 304535,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "8604_3a111380c6e157b3db3a256011f94ea2.png",
+          "dimensions": {
+            "width": 1440,
+            "height": 720
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "तुरंत Signup करें।",
+            "postback": {
+              "data": "{\"clientId\":\"kwMGYlv0t1B3ziSZ\",\"postback\":\"{\\\"action\\\":\\\"url_action\\\",\\\"templateType\\\":\\\"rich_card\\\",\\\"postBackData\\\":\\\"Custom\\\",\\\"action_index\\\":0,\\\"suggested_text\\\":\\\"तुरंत Signup करें।\\\",\\\"msg_id\\\":\\\"kwMGYlv0t1B3ziSZnNl0KD72NX_387142_352958_3369320\\\",\\\"a2p_msg_date\\\":\\\"2024-07-03T04:22:17.354\\\",\\\"template_id\\\":\\\"Share_RC_Jun19\\\"}\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://vl.gl/s/nNl0KD72NX",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

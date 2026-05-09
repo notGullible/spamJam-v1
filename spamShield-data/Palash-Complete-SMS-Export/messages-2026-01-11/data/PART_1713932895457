@@ -1,0 +1,45 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "Tira Turns One",
+        "description": "Enjoy up to 60% off on makeup, skincare \u0026 more",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/lvc8jc2sNuddyLy44IMumWt7",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 71586,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "MainUpdated.jpg",
+          "dimensions": {
+            "width": 1274,
+            "height": 546
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Shop now on Tira",
+            "postback": {
+              "data": "SA1L1C1"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://tirabeauty.onelink.me/grRk/v4m2lmgb",
+                "application": "BROWSER"
+              }
+            }
+          }
+        }, {
+          "reply": {
+            "displayText": "Explore More",
+            "postback": {
+              "data": "SR1L1C1"
+            }
+          }
+        }]
+      }
+    }
+  }
+}

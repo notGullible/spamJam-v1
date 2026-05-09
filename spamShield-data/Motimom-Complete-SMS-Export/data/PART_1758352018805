@@ -1,0 +1,38 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "Your Kotak811 Credit Card is ready!",
+        "description": " No CIBIL score is needed to get your FD-backed Credit Card, Open your Kotak811 Savings A/c and apply for your credit card today!",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/mfrxbleq79BZKp0ZC7xIPaiV",
+          "mediaContentType": "image/png",
+          "mediaFileSize": 218290,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "175448586197.png",
+          "dimensions": {
+            "width": 1274,
+            "height": 546
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Apply now.",
+            "postback": {
+              "data": "{\"orgMsgId\":\"898df7b0-8c21-4923-a93f-95f0ff1eb3d8\",\"orgMsgSendTime\":\"2025-09-20T07:06:50.062841Z\",\"campaignId\":\"68cdbb68ec220d7409d9acc7\",\"postback\":\"SA1L1C1\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://tinyurl.com/96jdcpn2",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

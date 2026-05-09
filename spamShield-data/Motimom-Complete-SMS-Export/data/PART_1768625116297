@@ -1,0 +1,38 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "Neend ho gehri, sapne ho sweet. Bedsheet ho comfy, toh sleep ho complete 😌",
+        "description": "✨ Bedsheet Savings LIVE\n💸 Flat ₹100 OFF on bedsheets\n\n🎟️ Use Code: BEDSHEET100\n\n👉 Tap karo, comfort ghar lao",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/mkht0accnYGOddFzoNIOeKuT",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 91520,
+          "height": "TALL_HEIGHT",
+          "contentDescription": "1768568429629.jpeg",
+          "dimensions": {
+            "width": 960,
+            "height": 720
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Shop Now!",
+            "postback": {
+              "data": "{\"orgMsgId\":\"RCS0156039_1558624781\",\"orgMsgSendTime\":\"2026-01-17T04:44:52.661845Z\",\"campaignId\":\"\",\"postback\":\"RCS0156039_BTN1\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://www.jiomart.com/c/bestdeals/coupon-bedsheet-ju25/39554?utm_source\u003drra\u0026utm_medium\u003drcs\u0026utm_campaign\u003dn1pg_crm_bau_gme_gmh_17jan25_724",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

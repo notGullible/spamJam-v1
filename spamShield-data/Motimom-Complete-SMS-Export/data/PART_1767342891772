@@ -1,0 +1,38 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "💳 IDFC FIRST Bank Lifetime Free Credit Card",
+        "description": "✅ Zero Joining \u0026 Annual Fees – Forever\n 🎬 Buy 1 Get 1 Movie Tickets \n✈️ Global \u0026 Indian Airport/Railway Lounge Access\n💸 Interest-free Cash Withdrawals\nT\u0026C Apply \n",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/mjh4g99uqe9RSftK5nIUHpem",
+          "mediaContentType": "image/gif",
+          "mediaFileSize": 1212600,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "1766405632667.gif",
+          "dimensions": {
+            "width": 800,
+            "height": 453
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Apply Now",
+            "postback": {
+              "data": "{\"orgMsgId\":\"84757niLdPce@3213@0\",\"orgMsgSendTime\":\"2026-01-02T08:34:44.787576Z\",\"campaignId\":\"3213\",\"postback\":\"SA1L1C1\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://jfxv.akamaized.net/JBMCampaigns/userAgent/urlrd5.html?m\u003dqnk+GHMGGzI6a/jO9f65oHondmSf/fqG/WWweNy24TUVaj4tR+3pXQw\u003d\u0026rv\u003daHR0cHM6Ly9iaXQubHkvM0tWRDJ1dg\u003d\u003d\u0026lak\u003doiruhndkjdhteosjysj",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

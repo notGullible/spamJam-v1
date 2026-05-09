@@ -1,0 +1,38 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "Your Location. Your Forecast",
+        "description": "Get forecasts, alerts \u0026 insights—Skymet brings everything you need in one All-in-One Weather App",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/mgj5pqxbgeGJ38hdhwl86bRh",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 49641,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "1759574602716.jpeg",
+          "dimensions": {
+            "width": 800,
+            "height": 343
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Download",
+            "postback": {
+              "data": "{\"orgMsgId\":\"33528400-56a2-4bd4-84f6-c72a1180bfb2\",\"orgMsgSendTime\":\"2025-10-09T08:32:39.921068Z\",\"campaignId\":\"68e76dc9979ecc6bf528577d\",\"postback\":\"SA1L1C1\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://play.google.com/store/apps/details?id\u003dcom.skymet.indianweather\u0026hl\u003den_IN",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

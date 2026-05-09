@@ -1,0 +1,52 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL",
+        "imageAlignment": "LEFT"
+      },
+      "content": {
+        "title": "🏗️ The nation is under construction: Find out who’s gaining!",
+        "description": "Hey there,\n\nFrom 55,000 km of expressways to 200 new Vande Bharat trains and booming factory activity — India is building like never before.\nBudget 2025 has sparked massive investments across railways, power, and manufacturing. \n\nCurious who stands to benefit — and how your portfolio can too?\n\n🚀 Tap below to explore what’s driving India’s next big leap.",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/920082519307/mbymlbtbhckRfszQRmolmhNz",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 67113,
+          "height": "SHORT_HEIGHT",
+          "contentDescription": "N82JHVPDD9NIJLLKRS1H.jpeg",
+          "dimensions": {
+            "width": 1440,
+            "height": 480
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Explore now",
+            "postback": {
+              "data": "{\"clientId\":\"eS03rmtbWDorvaJ9\",\"postback\":\"{\\\"action\\\":\\\"url_action\\\",\\\"templateType\\\":\\\"rich_card\\\",\\\"postBackData\\\":\\\"#tc:omnimagnates_investe\\\",\\\"action_index\\\":0,\\\"suggested_text\\\":\\\"Explore now\\\",\\\"msg_id\\\":\\\"eS03rmtbWDorvaJ9oKjztJbaHF9JJSzH71bdb0c8-6324-4b2f-853b-b1f051b030ec\\\",\\\"a2p_msg_date\\\":\\\"2025-06-16T05:02:28.821\\\",\\\"template_id\\\":\\\"omnimagnates_investe\\\"}\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://go.smallcase.com/gIQT?af_web_dp\u003dhttps%3A%2F%2Fhelp.smallcase.com%2Fsmallcasebp%2Fdirectories%3Futm_source%3DCOMMS%26utm_medium%3DRCS%26utm_campaign%3DAdHoc-SUB%26utm_term%3Dinthespotlight-omnimagnates-invested-explorenow%26utm_content%3Dsubsadhoc\u0026af_xp\u003dsocial\u0026pid\u003dComms\u0026deep_link_value\u003dsmallcase%3A%2F%2Fapp_story%2FIn_the_spotlight_omni_manufacturing_strategy_13jun25%3Futm_source%3DCOMMS%26utm_medium%3DRCS%26utm_campaign%3DAdHoc-SUB%26utm_content%3Dinthespotlight-omnimagnates-explorenow%26utm_term%3Dsubsadhoc\u0026af_dp\u003dsmallcase%3A%2F%2Fapp_story%2FIn_the_spotlight_omni_manufacturing_strategy_13jun25%3Futm_source%3DCOMMS%26utm_medium%3DRCS%26utm_campaign%3DAdHoc-SUB%26utm_content%3Dinthespotlight-omnimagnates-explorenow%26utm_term%3Dsubsadhoc\u0026af_adset\u003dAdHoc-SUB\u0026af_ad\u003dinthespotlight-omnimagnates-explorenow\u0026af_channel\u003dsubsadhoc\u0026c\u003dRCS\u0026af_adset_id\u003d\u0026af_ad_id\u003d",
+                "application": "browser"
+              }
+            }
+          }
+        }, {
+          "action": {
+            "displayText": "Disclosures",
+            "postback": {
+              "data": "{\"clientId\":\"eS03rmtbWDorvaJ9\",\"postback\":\"{\\\"action\\\":\\\"url_action\\\",\\\"templateType\\\":\\\"rich_card\\\",\\\"postBackData\\\":\\\"#tc:omnimagnates_investe\\\",\\\"action_index\\\":1,\\\"suggested_text\\\":\\\"Disclosures\\\",\\\"msg_id\\\":\\\"eS03rmtbWDorvaJ9oKjztJbaHF9JJSzH71bdb0c8-6324-4b2f-853b-b1f051b030ec\\\",\\\"a2p_msg_date\\\":\\\"2025-06-16T05:02:28.821\\\",\\\"template_id\\\":\\\"omnimagnates_investe\\\"}\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://go.smallcase.com/gIQT?af_web_dp\u003dhttps%3A%2F%2Fwww.smallcase.com%2Fmeta%2Fdisclosures%3Futm_source%3DCOMMS%26utm_medium%3DRCS%26utm_campaign%3DAdHoc-SUB%26utm_term%3Dinthespotlight-omnimagnates-invested-chatwithus%26utm_content%3Dsubsadhoc\u0026af_xp\u003dsocial\u0026pid\u003dComms\u0026deep_link_value\u003dmeta%2Fdisclosures%3Futm_source%3DCOMMS%26utm_medium%3DRCS%26utm_campaign%3DAdHoc-SUB%26utm_content%3Dinthespotlight-omnimagnates-explorenow%26utm_term%3Dsubsadhoc\u0026af_dp\u003dmeta%2Fdisclosures%3Futm_source%3DCOMMS%26utm_medium%3DRCS%26utm_campaign%3DAdHoc-SUB%26utm_content%3Dinthespotlight-omnimagnates-explorenow%26utm_term%3Dsubsadhoc\u0026af_adset\u003dAdHoc-SUB\u0026af_ad\u003dinthespotlight-omnimagnates-explorenow\u0026af_channel\u003dsubsadhoc\u0026c\u003dRCS\u0026af_adset_id\u003d\u0026af_ad_id\u003d",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

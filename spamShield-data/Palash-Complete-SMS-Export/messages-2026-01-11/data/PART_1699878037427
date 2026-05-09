@@ -1,0 +1,38 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL",
+        "imageAlignment": "LEFT"
+      },
+      "content": {
+        "title": "Looking for quick financing to boost your business this festive season? Get a Business Loan up to Rs. 55 lakh in just 48 hours*, at nominal interest rates. Apply online with minimal paperwork.",
+        "description": "\"Looking for a hassle-free way to finance your business expenses, this festive season? Look no further than our tailor-made loan for business owners and self-employed individuals.\n\nYou can get funds up to Rs. 55 lakh in just a few clicks when you choose our Business Loan. And with the added advantage of disbursal of funds within 48 hours*, you can make your business plans a reality sooner than you expected.\n\nOur business loan provides you the added convenience of paying interest-only EMIs with the Flexi Loan facility. You have a longer repayment tenure of up to 8 years, making it easier for you to manage your monthly payments.\n\nOur loan is collateral-free and requires no guarantor, making it simple and straightforward to access the funds you need. With attractive interest rates, you can easily manage your finances and repay your loan on time.\n\nThe best part? There are no restrictions on the usage of funds. You can use them in whichever way you want to fulfill your business needs.\n\nOur loan requires minimal paperwork only, so the process is quick and easy. So why wait? Apply for a Business Loan online now and take the first step towards achieving your business goals. \"",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/920082519307/los90l3yavYZtkho8Ye2vfav",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 106196,
+          "height": "SHORT_HEIGHT",
+          "contentDescription": "V4W49CCZQIDA1FDOK3TO.jpg",
+          "dimensions": {
+            "width": 1440,
+            "height": 480
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "APPLY NOW",
+            "postback": {
+              "data": "{\"clientId\":\"QXwY0Q2tIrHv8Lyp\",\"postback\":\"{\\\"action\\\":\\\"url_action\\\",\\\"templateType\\\":\\\"rich_card\\\",\\\"postBackData\\\":\\\"07de05c7-5736-4924-9443-6c0594353703\\\",\\\"action_index\\\":0,\\\"suggested_text\\\":\\\"APPLY NOW\\\",\\\"msg_id\\\":\\\"QXwY0Q2tIrHv8Lyp07de05c7-5736-4924-9443-6c0594353703\\\",\\\"a2p_msg_date\\\":\\\"2023-11-13T12:20:34.715\\\",\\\"template_id\\\":\\\"m_bl1_01_11_00\\\"}\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://www.bajajfinserv.in/business-loan?utm_source\u003drcs\u0026utm_medium\u003dsms\u0026utm_campaign\u003dwpb_SMEBL_031123_genericBL"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

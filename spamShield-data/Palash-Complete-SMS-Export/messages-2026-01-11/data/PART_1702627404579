@@ -1,0 +1,38 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL",
+        "imageAlignment": "LEFT"
+      },
+      "content": {
+        "title": "Looking for a Business Loan that\u0027s both affordable and high-value? You can get up to Rs. 55 lakh in just 48 hours*! Apply online now with minimal paperwork!",
+        "description": "\"Bajaj Finserv brings to you a fast way to manage all your expenses. Apply for our Business Loan to get finance of up to Rs. 55 lakh. Choose from among 3 exclusive variants - Term, Flexi Term, and Flexi Hybrid, and get the option to pay interest-only EMIs for a part of your tenure. What\u0027s more, our repayment tenures go up to 8 years, giving you ample time to repay the loan in affordable EMIs!\n\nNo collateral, no hidden charges, and no hassle. \n\nFill out the complete application form and submit to get your offer now! \"",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/920082519307/lq0lkzb2QM1ixqEK5kxh8L6d",
+          "mediaContentType": "image/png",
+          "mediaFileSize": 489191,
+          "height": "SHORT_HEIGHT",
+          "contentDescription": "ZM9Z1XC6AV6HHNS0ZVPK.png",
+          "dimensions": {
+            "width": 1440,
+            "height": 480
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "APPLY NOW",
+            "postback": {
+              "data": "{\"clientId\":\"QXwY0Q2tIrHv8Lyp\",\"postback\":\"{\\\"action\\\":\\\"url_action\\\",\\\"templateType\\\":\\\"rich_card\\\",\\\"postBackData\\\":\\\"3b41423d-4040-3d43-703b-443c3a3c3d3b3c3b3e445f3f3b403a41\\\",\\\"action_index\\\":0,\\\"suggested_text\\\":\\\"APPLY NOW\\\",\\\"msg_id\\\":\\\"QXwY0Q2tIrHv8Lyp3b41423d-4040-3d43-703b-443c3a3c3d3b3c3b3e445f3f3b403a41\\\",\\\"a2p_msg_date\\\":\\\"2023-12-15T08:03:23.839\\\",\\\"template_id\\\":\\\"m_bl1_10_12_00\\\"}\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://www.bajajfinserv.in/business-loan?utm_source\u003drcs\u0026utm_medium\u003dsms\u0026utm_campaign\u003dwpb_SMEBL_101223_genericBL"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

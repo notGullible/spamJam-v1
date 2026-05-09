@@ -1,0 +1,38 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "It’s Here: ₹125 Zepto Cash🎁",
+        "description": "Guess what? The FREE cash is now yours💵\nNo strings, no fine print—just pure savings!💰\nUse your FREE cash and save your budget from big bills🤩\nAll delivered in 10 mins🚀",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/334852147892/mc4jul2bxSCTWgsU2KF2PEZT",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 88888,
+          "height": "SHORT_HEIGHT",
+          "contentDescription": "4463fb13faa946ab8ebe2de78f85c133.jpg",
+          "dimensions": {
+            "width": 1440,
+            "height": 480
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Use FREE cash now!",
+            "postback": {
+              "data": "freecash||w_cred_125_23J::2217501811141239882#3#2#0#0#410157850624092333956419#1750739855147#2617507398551105585"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://zepto-prod.onelink.me/tC90/y2opom3d",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

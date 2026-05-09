@@ -1,0 +1,38 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "💡Triple Tile Matchup 🀄🀄🀄",
+        "description": "\nReady for a 🆕 puzzle obsession? Match tiles, clear the board \u0026 beat levels! 🎉🔥\n\n🕹️ Easy to play, hard to master\n\n🎉 Endless levels, endless fun\n\n🚀 Test your puzzle skills\n\n🧠 Boost your memory \u0026 focus",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/m3mzdyk038syLFIXCjaBfaGW",
+          "mediaContentType": "image/gif",
+          "mediaFileSize": 1524218,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "TTMAnimated.gif",
+          "dimensions": {
+            "width": 1274,
+            "height": 546
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Play Now",
+            "postback": {
+              "data": "{\"orgMsgId\":\"8d25f215-9806-49ff-917f-f8bb135e9465\",\"orgMsgSendTime\":\"2024-11-30T11:35:05.496804Z\",\"campaignId\":\"674aa4484676694b5f7cc816\",\"postback\":\"SA1L1C1\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://tripletilematchup.page.link/new",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

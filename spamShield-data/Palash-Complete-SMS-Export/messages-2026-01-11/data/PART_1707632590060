@@ -1,0 +1,44 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "Your one-stop shop for all things fashion",
+        "description": "Your greatest wardrobe update begins here! Shop for the biggest brands at lowest prices, only on AJIO!",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/lsfu73hxOSsMRoL4ytPbwE6S",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 207274,
+          "height": "TALL_HEIGHT",
+          "contentDescription": "Welcome card.jpg",
+          "dimensions": {
+            "width": 960,
+            "height": 720
+          }
+        },
+        "suggestions": [{
+          "reply": {
+            "displayText": "Reasons to Shop",
+            "postback": {
+              "data": "SR1L1C1"
+            }
+          }
+        }, {
+          "action": {
+            "displayText": "Download Now",
+            "postback": {
+              "data": "SA1L1C1"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://ajioapps.onelink.me/2ic3/ShopNow"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

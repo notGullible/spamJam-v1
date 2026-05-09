@@ -1,0 +1,39 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL",
+        "imageAlignment": "LEFT"
+      },
+      "content": {
+        "title": "Share \u0026 Earn आपको Rummy पर ₹15,000* का वेलकम बोनस दे रहा है!!!",
+        "description": "🤩 ₹10,00,000 का प्राइज पूल लाइव है!\r\n\r\n⚡ तुरंत अपना पैसा निकालें⚡\r\n✅ 100% सुरक्षित ✅\r\n🎁 गारंटी प्राइज पूल 🎁\r\n\r\n👇नीचे क्लिक करें और आज ही नकद जीतें!👇",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/920082519307/lwu9yr0lYOElHPHf7gYfYt21",
+          "mediaContentType": "image/png",
+          "mediaFileSize": 283944,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "1_d644ab2f6818fce9a99dbcba17ccb6a2.png",
+          "dimensions": {
+            "width": 1440,
+            "height": 720
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Click Here",
+            "postback": {
+              "data": "{\"clientId\":\"kwMGYlv0t1B3ziSZ\",\"postback\":\"{\\\"action\\\":\\\"url_action\\\",\\\"templateType\\\":\\\"rich_card\\\",\\\"postBackData\\\":\\\"Custom\\\",\\\"action_index\\\":0,\\\"suggested_text\\\":\\\"Click Here\\\",\\\"msg_id\\\":\\\"kwMGYlv0t1B3ziSZa9h0Kn7MDr_381645_551940_7408000\\\",\\\"a2p_msg_date\\\":\\\"2024-06-09T11:05:01.945\\\",\\\"template_id\\\":\\\"Demo_RC_30MAY_HIN\\\"}\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://vl.gl/s/a9h0Kn7MDr",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

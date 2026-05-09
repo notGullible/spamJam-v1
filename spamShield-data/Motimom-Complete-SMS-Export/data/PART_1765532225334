@@ -1,0 +1,38 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "Happy Hour Coupon for You (valid for today)",
+        "description": "Get additional 25%* Off on your JioMart Quick order by using Coupon Code 𝐎𝟐𝐓𝟓𝐔𝟏𝐑𝟒𝐀𝟎𝐍\n\n*Exclusion, T\u0026CA. Maximum off amount Rs.50 Per order.",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/mj2avt3aYd2XZ2EfvC0yWJMe",
+          "mediaContentType": "image/png",
+          "mediaFileSize": 143824,
+          "height": "TALL_HEIGHT",
+          "contentDescription": "176545668123.png",
+          "dimensions": {
+            "width": 960,
+            "height": 720
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Show Code",
+            "postback": {
+              "data": "{\"orgMsgId\":\"RCS1006039_85148619_oracle\",\"orgMsgSendTime\":\"2025-12-12T09:37:00.677934Z\",\"campaignId\":\"\",\"postback\":\"RCS1006039_BTN1\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://jm101.com",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

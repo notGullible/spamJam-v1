@@ -1,0 +1,39 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL",
+        "imageAlignment": "LEFT"
+      },
+      "content": {
+        "title": "₹10,000 का तुरंत लोन पाएं – बस अपने बैंक डिटेल्स जमा करें",
+        "description": "—\u003e अपना मोबाइल नंबर दर्ज करें और डिटेल्स को वेरीफाई करें।\r\n\r\n—\u003e सिर्फ 2 मिनट में पैसा आपके बैंक अकाउंट में आ जाएगा।\r\n\r\nTo \u0027Opt-Out\u0027 reply STOP",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/920082519307/m9mpebbuyTGRIVKWpTaR47TP",
+          "mediaContentType": "image/png",
+          "mediaFileSize": 683777,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "9227_821a2c18f4e3375cdd4083fc28cf9252.png",
+          "dimensions": {
+            "width": 1440,
+            "height": 720
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Get Cash Now",
+            "postback": {
+              "data": "{\"clientId\":\"j368nI5AzCWwQiscUN\",\"postback\":\"{\\\"action\\\":\\\"url_action\\\",\\\"templateType\\\":\\\"rich_card\\\",\\\"postBackData\\\":\\\"Custom\\\",\\\"action_index\\\":0,\\\"suggested_text\\\":\\\"Get Cash Now\\\",\\\"msg_id\\\":\\\"j368nI5AzCWwQiscUNhnc0Q3WUH4_459329_22312_1790510\\\",\\\"a2p_msg_date\\\":\\\"2025-04-19T13:57:24.190\\\",\\\"template_id\\\":\\\"RF_HIN_APR18_WE7\\\"}\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://vl.gl/s/hnc0Q3WUH4",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

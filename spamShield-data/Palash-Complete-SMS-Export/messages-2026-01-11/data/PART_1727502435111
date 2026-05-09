@@ -1,0 +1,71 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "JioMotive - India\u0027s No.1 4G GPS Tracker",
+        "description": "Make your festive season travels safer and joyful!",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/m1itmqb7seX7QrOc7GQooBPv",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 105150,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "Main.jpg",
+          "dimensions": {
+            "width": 1274,
+            "height": 546
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Buy JioMotive on JioMart",
+            "postback": {
+              "data": "66f789632e4d54c1d7b36a48$$SA1L1C1"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://t.ly/JNsHy",
+                "application": "browser"
+              }
+            }
+          }
+        }, {
+          "action": {
+            "displayText": "Buy JioMotive on Amazon",
+            "postback": {
+              "data": "66f789632e4d54c1d7b36a48$$SA2L1C1"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://t.ly/Y0O3c",
+                "application": "browser"
+              }
+            }
+          }
+        }, {
+          "action": {
+            "displayText": "Learn More",
+            "postback": {
+              "data": "66f789632e4d54c1d7b36a48$$SA3L1C1"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://www.jio.com/jcms/jiomotive/",
+                "application": "browser"
+              }
+            }
+          }
+        }, {
+          "reply": {
+            "displayText": "Explore More",
+            "postback": {
+              "data": "66f789632e4d54c1d7b36a48$$SR1L1C1"
+            }
+          }
+        }]
+      }
+    }
+  }
+}

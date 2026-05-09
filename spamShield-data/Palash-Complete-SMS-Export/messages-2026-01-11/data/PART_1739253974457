@@ -1,0 +1,78 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL",
+        "imageAlignment": "LEFT"
+      },
+      "content": {
+        "title": "🏏 ISPL Live Action \u0026 Victory Vibes",
+        "description": "The excitement is at its peak! Follow every ball, every run, and every wicket as it happens. Stay glued to the action!\n🎉 Watch, enjoy, and support all the talented street cricketers as they showcase their passion and skills on the field.\n\n\"Stay hooked to every thrilling moment of the game! 🚀\"",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/920082519307/m6yv0ct8YqGoDAzD02lW3cAy",
+          "mediaContentType": "image/png",
+          "mediaFileSize": 222297,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "9KLXCPKF88ORC7D6A037.png",
+          "dimensions": {
+            "width": 1440,
+            "height": 720
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Website",
+            "postback": {
+              "data": "{\"clientId\":\"j3RM66Dn2liXTrFlxu\",\"postback\":\"{\\\"action\\\":\\\"url_action\\\",\\\"templateType\\\":\\\"rich_card\\\",\\\"postBackData\\\":\\\"Website\\\",\\\"action_index\\\":0,\\\"suggested_text\\\":\\\"Website\\\",\\\"msg_id\\\":\\\"j3RM66Dn2liXTrFlxu4bbaf3d0-e83d-11ef-ade3-0a58a9feac02\\\",\\\"a2p_msg_date\\\":\\\"2025-02-11T06:06:12.122\\\",\\\"template_id\\\":\\\"Newtemplatecreation\\\"}\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://ispl-t10.com/",
+                "application": "browser"
+              }
+            }
+          }
+        }, {
+          "action": {
+            "displayText": "Instagram",
+            "postback": {
+              "data": "{\"clientId\":\"j3RM66Dn2liXTrFlxu\",\"postback\":\"{\\\"action\\\":\\\"url_action\\\",\\\"templateType\\\":\\\"rich_card\\\",\\\"postBackData\\\":\\\"Instagram\\\",\\\"action_index\\\":1,\\\"suggested_text\\\":\\\"Instagram\\\",\\\"msg_id\\\":\\\"j3RM66Dn2liXTrFlxu4bbaf3d0-e83d-11ef-ade3-0a58a9feac02\\\",\\\"a2p_msg_date\\\":\\\"2025-02-11T06:06:12.122\\\",\\\"template_id\\\":\\\"Newtemplatecreation\\\"}\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://www.instagram.com/ispl_t10?igsh\u003dYXI0eHJzcTB4ajk\u003d",
+                "application": "browser"
+              }
+            }
+          }
+        }, {
+          "action": {
+            "displayText": "iOS App",
+            "postback": {
+              "data": "{\"clientId\":\"j3RM66Dn2liXTrFlxu\",\"postback\":\"{\\\"action\\\":\\\"url_action\\\",\\\"templateType\\\":\\\"rich_card\\\",\\\"postBackData\\\":\\\"iOS App\\\",\\\"action_index\\\":2,\\\"suggested_text\\\":\\\"iOS App\\\",\\\"msg_id\\\":\\\"j3RM66Dn2liXTrFlxu4bbaf3d0-e83d-11ef-ade3-0a58a9feac02\\\",\\\"a2p_msg_date\\\":\\\"2025-02-11T06:06:12.122\\\",\\\"template_id\\\":\\\"Newtemplatecreation\\\"}\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://apps.apple.com/in/app/ispl/id6504962220",
+                "application": "browser"
+              }
+            }
+          }
+        }, {
+          "action": {
+            "displayText": "Android App: Play store",
+            "postback": {
+              "data": "{\"clientId\":\"j3RM66Dn2liXTrFlxu\",\"postback\":\"{\\\"action\\\":\\\"url_action\\\",\\\"templateType\\\":\\\"rich_card\\\",\\\"postBackData\\\":\\\"Android App: Play store\\\",\\\"action_index\\\":3,\\\"suggested_text\\\":\\\"Android App: Play store\\\",\\\"msg_id\\\":\\\"j3RM66Dn2liXTrFlxu4bbaf3d0-e83d-11ef-ade3-0a58a9feac02\\\",\\\"a2p_msg_date\\\":\\\"2025-02-11T06:06:12.122\\\",\\\"template_id\\\":\\\"Newtemplatecreation\\\"}\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://play.google.com/store/apps/details?id\u003dcom.cricclubs.isplt10",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

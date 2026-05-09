@@ -1,0 +1,39 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL",
+        "imageAlignment": "LEFT"
+      },
+      "content": {
+        "title": "માત્ર ₹1 થી રમીને આજે જ ₹1,00,000 સુધીનું કેશ કાઢો",
+        "description": "—\u003e તમારા વૉલેટમાં ₹550 નું કેશ બોનસ ક્રેડિટ કરવામાં આવ્યું છે\r\n\r\n—\u003e તત્કાળ UPI વિથડ્રૉ ઉપલબ્ધ છે\r\n\r\nTo \u0027Opt-Out\u0027 reply STOP",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/920082519307/mcr0vx5mWNZC8ibjsBN62j42",
+          "mediaContentType": "image/png",
+          "mediaFileSize": 1117590,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "9266_13dc282f18553a6e76e956129b3ae24c.png",
+          "dimensions": {
+            "width": 1440,
+            "height": 720
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "₹550 મેળવો",
+            "postback": {
+              "data": "{\"clientId\":\"j3wXrKRtdblpXJ9MgH\",\"postback\":\"{\\\"action\\\":\\\"url_action\\\",\\\"templateType\\\":\\\"rich_card\\\",\\\"postBackData\\\":\\\"Custom\\\",\\\"action_index\\\":0,\\\"suggested_text\\\":\\\"₹550 મેળવો\\\",\\\"msg_id\\\":\\\"j3wXrKRtdblpXJ9MgHpiC0XuDL8n_503602_20011_8416790\\\",\\\"a2p_msg_date\\\":\\\"2025-07-10T08:22:31.864\\\",\\\"template_id\\\":\\\"WNZ_GUJ_July_05\\\"}\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://vl.gl/s/piC0XuDL8n",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

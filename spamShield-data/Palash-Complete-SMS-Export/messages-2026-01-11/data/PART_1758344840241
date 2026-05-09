@@ -1,0 +1,341 @@
+{
+  "message": {
+    "generalPurposeCardCarousel": {
+      "layout": {
+        "cardWidth": "MEDIUM_WIDTH"
+      },
+      "content": [{
+        "description": "9 Days, 9 Colors \u0026 9 Different Looks to mark the Navratri Celebrations with Pantaloons!!\r\n\r\nFind them all at a Pantaloons store near you.",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/334852147892/mfrt0ad8AIkn2VrMKfKk89Ki",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 215470,
+          "height": "SHORT_HEIGHT",
+          "contentDescription": "b49a03f23c894c7e93d5093077ca2740.jpeg",
+          "dimensions": {
+            "width": 1800,
+            "height": 720
+          }
+        },
+        "suggestions": [{
+          "reply": {
+            "displayText": "9 DAYS- 9 Navratri Colors",
+            "postback": {
+              "data": "9 DAYS- 9 Navratri Colors||Navratri_5::2217583358321191957#4#1#0#0#75b6e428-39e5-4d8d-8c6f-394bbe8d5011#1758344838556#2617583448381970773"
+            }
+          }
+        }, {
+          "action": {
+            "displayText": "Shop Now",
+            "postback": {
+              "data": "Shop Now||Navratri_5::2217583358321191957#4#2#0#1#75b6e428-39e5-4d8d-8c6f-394bbe8d5011#1758344838556#2617583448381970773"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://bit.ly/4nCqp57",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }, {
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/334852147892/mfrt0ad43eNS7Ljb16ePzoUV",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 140899,
+          "height": "SHORT_HEIGHT",
+          "contentDescription": "dac9abb6c1ea4660902b72b7f2caca0a.jpeg",
+          "dimensions": {
+            "width": 1800,
+            "height": 720
+          }
+        },
+        "suggestions": [{
+          "reply": {
+            "displayText": "DAY 1 - WHITE",
+            "postback": {
+              "data": "DAY 1 - WHITE||Navratri_5::2217583358321191957#4#1#1#0#75b6e428-39e5-4d8d-8c6f-394bbe8d5011#1758344838556#2617583448381970773"
+            }
+          }
+        }, {
+          "action": {
+            "displayText": "Shop Now",
+            "postback": {
+              "data": "Shop Now||Navratri_5::2217583358321191957#4#2#1#1#75b6e428-39e5-4d8d-8c6f-394bbe8d5011#1758344838556#2617583448381970773"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://bit.ly/4gwFIdb",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }, {
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/334852147892/mfrt0ad62gq1qry0BLiGJ48V",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 168628,
+          "height": "SHORT_HEIGHT",
+          "contentDescription": "5993fac1aa12463f9e357d5f2f81b31e.jpeg",
+          "dimensions": {
+            "width": 1800,
+            "height": 720
+          }
+        },
+        "suggestions": [{
+          "reply": {
+            "displayText": "DAY 2 - RED",
+            "postback": {
+              "data": "DAY 2 - RED||Navratri_5::2217583358321191957#4#1#2#0#75b6e428-39e5-4d8d-8c6f-394bbe8d5011#1758344838556#2617583448381970773"
+            }
+          }
+        }, {
+          "action": {
+            "displayText": "Shop Now",
+            "postback": {
+              "data": "Shop Now||Navratri_5::2217583358321191957#4#2#2#1#75b6e428-39e5-4d8d-8c6f-394bbe8d5011#1758344838556#2617583448381970773"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://bit.ly/4nYSlR9",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }, {
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/334852147892/mfrt0ad37iYqKQnkL4Lkoxy9",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 165752,
+          "height": "SHORT_HEIGHT",
+          "contentDescription": "8ed5817814464131a46d8fda7fbcb51c.jpeg",
+          "dimensions": {
+            "width": 1800,
+            "height": 720
+          }
+        },
+        "suggestions": [{
+          "reply": {
+            "displayText": "DAY 3 - ROYAL BLUE",
+            "postback": {
+              "data": "DAY 3 - ROYAL BLUE||Navratri_5::2217583358321191957#4#1#3#0#75b6e428-39e5-4d8d-8c6f-394bbe8d5011#1758344838556#2617583448381970773"
+            }
+          }
+        }, {
+          "action": {
+            "displayText": "Shop Now",
+            "postback": {
+              "data": "Shop Now||Navratri_5::2217583358321191957#4#2#3#1#75b6e428-39e5-4d8d-8c6f-394bbe8d5011#1758344838556#2617583448381970773"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://bit.ly/4ms8ihb",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }, {
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/334852147892/mfrt0ad43CJWBm2ylc2Dos7W",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 159629,
+          "height": "SHORT_HEIGHT",
+          "contentDescription": "19e692bae00a41ac9ca06b751e9bcf37.jpeg",
+          "dimensions": {
+            "width": 1800,
+            "height": 720
+          }
+        },
+        "suggestions": [{
+          "reply": {
+            "displayText": "DAY 4 - YELLOW",
+            "postback": {
+              "data": "DAY 4 - YELLOW||Navratri_5::2217583358321191957#4#1#4#0#75b6e428-39e5-4d8d-8c6f-394bbe8d5011#1758344838556#2617583448381970773"
+            }
+          }
+        }, {
+          "action": {
+            "displayText": "Shop Now",
+            "postback": {
+              "data": "Shop Now||Navratri_5::2217583358321191957#4#2#4#1#75b6e428-39e5-4d8d-8c6f-394bbe8d5011#1758344838556#2617583448381970773"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://bit.ly/42wgg1M",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }, {
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/334852147892/mfrt0ad3EKB0ZhNntD0Km44O",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 154847,
+          "height": "SHORT_HEIGHT",
+          "contentDescription": "bed1784f39ad49eca2dd87832bd548e0.jpeg",
+          "dimensions": {
+            "width": 1800,
+            "height": 720
+          }
+        },
+        "suggestions": [{
+          "reply": {
+            "displayText": "DAY 5 - GREEN",
+            "postback": {
+              "data": "DAY 5 - GREEN||Navratri_5::2217583358321191957#4#1#5#0#75b6e428-39e5-4d8d-8c6f-394bbe8d5011#1758344838556#2617583448381970773"
+            }
+          }
+        }, {
+          "action": {
+            "displayText": "Shop Now",
+            "postback": {
+              "data": "Shop Now||Navratri_5::2217583358321191957#4#2#5#1#75b6e428-39e5-4d8d-8c6f-394bbe8d5011#1758344838556#2617583448381970773"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://bit.ly/4nmKufW",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }, {
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/334852147892/mfrt0ad4Wr0hsR2PJ1oUf2RX",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 58488,
+          "height": "SHORT_HEIGHT",
+          "contentDescription": "2bd2aee487504cf58216ab2b8ac6d265.jpeg",
+          "dimensions": {
+            "width": 1280,
+            "height": 512
+          }
+        },
+        "suggestions": [{
+          "reply": {
+            "displayText": "DAY 6 - GREY",
+            "postback": {
+              "data": "DAY 6 - GREY||Navratri_5::2217583358321191957#4#1#6#0#75b6e428-39e5-4d8d-8c6f-394bbe8d5011#1758344838556#2617583448381970773"
+            }
+          }
+        }, {
+          "action": {
+            "displayText": "Shop Now",
+            "postback": {
+              "data": "Shop Now||Navratri_5::2217583358321191957#4#2#6#1#75b6e428-39e5-4d8d-8c6f-394bbe8d5011#1758344838556#2617583448381970773"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://bit.ly/4n50l2I",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }, {
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/334852147892/mfrt0ad3X2FCUX9726cVUur1",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 150514,
+          "height": "SHORT_HEIGHT",
+          "contentDescription": "25fae006d5194cbc995b6cad030cb97e.jpeg",
+          "dimensions": {
+            "width": 1800,
+            "height": 720
+          }
+        },
+        "suggestions": [{
+          "reply": {
+            "displayText": "DAY 7 - ORANGE",
+            "postback": {
+              "data": "DAY 7 - ORANGE||Navratri_5::2217583358321191957#4#1#7#0#75b6e428-39e5-4d8d-8c6f-394bbe8d5011#1758344838556#2617583448381970773"
+            }
+          }
+        }, {
+          "action": {
+            "displayText": "Shop Now",
+            "postback": {
+              "data": "Shop Now||Navratri_5::2217583358321191957#4#2#7#1#75b6e428-39e5-4d8d-8c6f-394bbe8d5011#1758344838556#2617583448381970773"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://bit.ly/3VXjBmN",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }, {
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/334852147892/mfrt0ad421J73AJC42nUZqdH",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 150115,
+          "height": "SHORT_HEIGHT",
+          "contentDescription": "e259c42a693d4acd9ca10143339e4d5b.jpeg",
+          "dimensions": {
+            "width": 1800,
+            "height": 720
+          }
+        },
+        "suggestions": [{
+          "reply": {
+            "displayText": "DAY 8 - PEACOCK GREEN",
+            "postback": {
+              "data": "DAY 8 - PEACOCK GREEN||Navratri_5::2217583358321191957#4#1#8#0#75b6e428-39e5-4d8d-8c6f-394bbe8d5011#1758344838556#2617583448381970773"
+            }
+          }
+        }, {
+          "action": {
+            "displayText": "Shop Now",
+            "postback": {
+              "data": "Shop Now||Navratri_5::2217583358321191957#4#2#8#1#75b6e428-39e5-4d8d-8c6f-394bbe8d5011#1758344838556#2617583448381970773"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://bit.ly/3Keu62u",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }, {
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/334852147892/mfrt0ad5sLMUOMHDDxJDqxGQ",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 150924,
+          "height": "SHORT_HEIGHT",
+          "contentDescription": "f86a39030ba84eeabf97703f92447702.jpeg",
+          "dimensions": {
+            "width": 1800,
+            "height": 720
+          }
+        },
+        "suggestions": [{
+          "reply": {
+            "displayText": "DAY 9 - PINK",
+            "postback": {
+              "data": "DAY 9 - PINK||Navratri_5::2217583358321191957#4#1#9#0#75b6e428-39e5-4d8d-8c6f-394bbe8d5011#1758344838556#2617583448381970773"
+            }
+          }
+        }, {
+          "action": {
+            "displayText": "Shop Now",
+            "postback": {
+              "data": "Shop Now||Navratri_5::2217583358321191957#4#2#9#1#75b6e428-39e5-4d8d-8c6f-394bbe8d5011#1758344838556#2617583448381970773"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://bit.ly/4pmvKPI",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }]
+    }
+  }
+}

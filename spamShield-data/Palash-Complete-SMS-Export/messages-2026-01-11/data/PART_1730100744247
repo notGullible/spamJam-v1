@@ -1,0 +1,38 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "Get 500rs Cashback Coupon",
+        "description": "Play Ludo for just Rs 1 and win upto Rs. 1 Lakh! Compete with 17.5 Crore+ Indians. Instant Cash Withdrawal.",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/m1qin3e28ZNulbzJOwE7ZC6y",
+          "mediaContentType": "image/png",
+          "mediaFileSize": 767295,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "500_Cashback_1274x546_eng.png",
+          "dimensions": {
+            "width": 1274,
+            "height": 546
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Download Now",
+            "postback": {
+              "data": "{\"orgMsgId\":\"61649b68-2938-4376-a06b-94fd7697a9a2\",\"orgMsgSendTime\":\"2024-10-28T07:32:23.274701Z\",\"campaignId\":\"671f33308b403e7afa5a7ba9\",\"postback\":\"SA1L1C1\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://winzo.onelink.me/Iytn?pid\u003djioads_int\u0026c\u003dRCS\u0026af_click_lookback\u003d7d",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

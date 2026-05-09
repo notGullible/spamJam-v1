@@ -1,0 +1,47 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "JioUtsav on JioMart 🤩",
+        "description": "JioMart\u0027s biggest shopping bonanza is live now! Up to 80% on all products.",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/lnx6skbj8d1LKYD4VADYdBCk",
+          "mediaContentType": "video/mp4",
+          "mediaFileSize": 11086732,
+          "thumbnailUrl": "https://rbm-ap.storage.googleapis.com/456340535902/lnx6skbj8d1LKYD4VADYdBCk.thumbnail",
+          "thumbnailContentType": "image/jpeg",
+          "thumbnailFileSize": 76599,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "1.mp4",
+          "dimensions": {
+            "width": 1425,
+            "height": 611
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Start shopping on JioMart",
+            "postback": {
+              "data": "SA1L1C1"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://www.jiomart.com/?utm_source\u003djiomart\u0026utm_medium\u003drcs\u0026utm_campaign\u003dcrm_jioutsav_gen_gen__264"
+              }
+            }
+          }
+        }, {
+          "reply": {
+            "displayText": "Explore Offers",
+            "postback": {
+              "data": "SR1L1C1_JioMart19102023"
+            }
+          }
+        }]
+      }
+    }
+  }
+}

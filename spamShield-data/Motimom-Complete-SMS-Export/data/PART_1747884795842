@@ -1,0 +1,39 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL",
+        "imageAlignment": "LEFT"
+      },
+      "content": {
+        "title": "WinZO पर ₹550 का तुंरत कैश बोनस",
+        "description": "→ सिर्फ खेलो - जीतो तुंरत ₹10 लाख तक\r\n\r\n→ नीचे दिए गए लिंक से रजिस्टर करो और अपने वॉलेट में ₹550 पाओ\r\n\r\nTo opt-out reply STOP",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/920082519307/maxn3r64dHALRGohxptzQYzz",
+          "mediaContentType": "image/png",
+          "mediaFileSize": 780275,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "9266_70ecc8dc0abf8715627e74a3102649ee.png",
+          "dimensions": {
+            "width": 1440,
+            "height": 720
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Get ₹550",
+            "postback": {
+              "data": "{\"clientId\":\"j3wXrKRtdblpXJ9MgH\",\"postback\":\"{\\\"action\\\":\\\"url_action\\\",\\\"templateType\\\":\\\"rich_card\\\",\\\"postBackData\\\":\\\"Custom\\\",\\\"action_index\\\":0,\\\"suggested_text\\\":\\\"Get ₹550\\\",\\\"msg_id\\\":\\\"j3wXrKRtdblpXJ9MgHptz0R7hrth_470929_19362_4032130\\\",\\\"a2p_msg_date\\\":\\\"2025-05-22T03:32:48.526\\\",\\\"template_id\\\":\\\"WR_MAY21_10L_\\\"}\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://vl.gl/s/ptz0R7hrth",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

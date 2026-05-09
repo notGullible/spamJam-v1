@@ -1,0 +1,38 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "🏆 IND vs NZ फाइनल – पाएँ ₹5000 बोनस + 20% एक्स्ट्रा कैश! 🏏💰",
+        "description": "🔥 अंतिम मुकाबला आ गया है – खेलें और बड़ा जीतें!\n\n⏳ अभी अपनी टीम बनाएं – मौका न गंवाएं!",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/m7zl73kyZB4FgPvvuiZZiOvR",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 154481,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "my11-hindi-march6.jpg",
+          "dimensions": {
+            "width": 1274,
+            "height": 546
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "अभी क्लेम करें",
+            "postback": {
+              "data": "{\"orgMsgId\":\"4616b2cc-ac92-4d53-97ae-6f7db989ca12\",\"orgMsgSendTime\":\"2025-03-09T02:31:27.634654Z\",\"campaignId\":\"67cc0d3ea83099ddc148878d\",\"postback\":\"SA1L1C1\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://app.appsflyer.com/com.games24x7.my11circle.fantasycricket?pid\u003djioads_int\u0026af_siteid\u003d%7Bsiteidvalue%7D\u0026af_click_lookback\u003d7d\u0026clickid\u003d%7Bcid%7D\u0026is_retargeting\u003dtrue\u0026af_reengagement_window\u003d7d\u0026c\u003dopen_brand_ps_android_panindia_newCh\u0026af_pmod_priority\u003dequal\u0026af_pmod_lookback_window\u003d7d\u0026af_channel\u003dm1c_mediabuy_blinkdigital_jioads\u0026utm_source\u003dm1c_mediabuy_blinkdigital_jioads\u0026af_adset\u003d5000bonuscash+20%EC_INDvsNZ_odi\u0026utm_medium\u003d5000bonuscash+20%EC_INDvsNZ_odi\u0026utm_campaign\u003dopen_brand_ps_android_panindia_newCh\u0026utm_content\u003dSMS_CPC_Hin\u0026af_ad\u003dSMS_CPC_Hin",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

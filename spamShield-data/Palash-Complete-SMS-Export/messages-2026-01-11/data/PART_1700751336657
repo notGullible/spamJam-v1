@@ -1,0 +1,37 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "Win Rs. 2,00,000 Free Practice Chips + Rs. 5,000* in rewards. Join RummyTime Now",
+        "description": "🏆 Exclusive Rewards: For a limited time\n💰 Lightning-Fast Withdrawals\n🔒 100% Safe and Secure\nGet ready to play, win, and get rewarded like never before!",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/920082519307/lp2cejagAR3VMVHJUyPflJZK",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 89437,
+          "height": "SHORT_HEIGHT",
+          "contentDescription": "797QB093AYD1S9O8N0S4.png",
+          "dimensions": {
+            "width": 1440,
+            "height": 480
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Claim Now",
+            "postback": {
+              "data": "{\"clientId\":\"i14IpdptTPFZQnAo\",\"postback\":\"{\\\"action\\\":\\\"url_action\\\",\\\"templateType\\\":\\\"rich_card\\\",\\\"postBackData\\\":\\\"Claim Now\\\",\\\"action_index\\\":0,\\\"suggested_text\\\":\\\"Claim Now\\\",\\\"msg_id\\\":\\\"i14IpdptTPFZQnAo410161931123123835785115\\\",\\\"a2p_msg_date\\\":\\\"2023-11-23T14:55:34.816\\\",\\\"template_id\\\":\\\"Template_1\\\"}\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://lead.gotrackier.com/t/MjQxXzE5Mg/?source\u003dreplace_db"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

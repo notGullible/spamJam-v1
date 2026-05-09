@@ -1,0 +1,38 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "Get Free 4000 bonus cash.",
+        "description": "Get Free 4000 bonus cash on your first cash deposit. Play and get a chance to win 1 crore + SUV . Play Now!",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/lxy229rkOImthAMQbr2GZPW0",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 149815,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "FirstPrize.jpg",
+          "dimensions": {
+            "width": 1274,
+            "height": 546
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Make Your Team Now",
+            "postback": {
+              "data": "SA1L1C1"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://app.appsflyer.com/com.games24x7.my11circle.fantasycricket?pid\u003djioads_int\u0026af_siteid\u003d{siteidvalue}\u0026af_click_lookback\u003d7d\u0026clickid\u003d{cid}\u0026is_retargeting\u003dtrue\u0026af_reengagement_window\u003d7d\u0026c\u003dopen_brand_ps_android_panindia\u0026af_pmod_priority\u003dequal\u0026af_pmod_lookback_window\u003d7d\u0026af_channel\u003dm1c_mediabuy_blinkdigital_jioads\u0026utm_source\u003dm1c_mediabuy_blinkdigital_jioads\u0026af_adset\u003dcoupon-free4000bonuscash\u0026utm_medium\u003dcoupon-free4000bonuscash\u0026utm_campaign\u003dopen_brand_ps_android_panindia\u0026utm_content\u003dna_SMS_na_na_WC_free4000bonuscash_CPC_na_Eng\u0026af_ad\u003dna_SMS_na_na_IPL_free4000bonuscash_CPC_na_Eng",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

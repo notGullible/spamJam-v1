@@ -1,0 +1,40 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "𝐇𝐞𝐥𝐥𝐨, 𝐚𝐠𝐚𝐢𝐧.",
+        "description": "\nSophistication has a new name, the Mahindra XUV 7XO: \n•\tCoast-to-Coast Triple screen \n•\tAdrenox+ with enhanced features\n•\tHarman Kardon audio\n•\tCo-driver powered seat with Boss mode\n•\tAmbient Lighting\n\n✅𝐏𝐫𝐞-𝐛𝐨𝐨𝐤𝐢𝐧𝐠𝐬 𝐚𝐫𝐞 𝐨𝐩𝐞𝐧 𝐧𝐨𝐰\n\n📞 Tap on ‘Call Now’ option below to know more.\n\nReply STOP to unsubscribe",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/mjnv13gu2Opq613ePgV9C8yp",
+          "mediaContentType": "video/mp4",
+          "mediaFileSize": 2347220,
+          "thumbnailUrl": "https://rbm-ap.storage.googleapis.com/456340535902/mjnv13gu2Opq613ePgV9C8yp.thumbnail",
+          "thumbnailContentType": "image/jpeg",
+          "thumbnailFileSize": 40166,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "1766813131332.mp4",
+          "dimensions": {
+            "width": 770,
+            "height": 335
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Call Now",
+            "postback": {
+              "data": "{\"orgMsgId\":\"50932Ujspse1@3422@0\",\"orgMsgSendTime\":\"2026-01-07T10:04:11.049375Z\",\"campaignId\":\"3422\",\"postback\":\"SA1L1C1\"}"
+            },
+            "dialerAction": {
+              "dialPhoneNumber": {
+                "phoneNumber": "18002679929"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

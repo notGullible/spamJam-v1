@@ -1,0 +1,37 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "Enjoy all the action from FORMULA 1 on India\u0027s Premium Live Streaming app!",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/lue2bk8hwreSPQQwNavcVbZQ",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 150051,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "Richcard1.jpg",
+          "dimensions": {
+            "width": 1274,
+            "height": 546
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Install Now",
+            "postback": {
+              "data": "SA1L1C1"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://adsolut.gotrackier.com/t/NF8xMg/?p1\u003d{click_id}\u0026source\u003dJio",
+                "application": "BROWSER"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

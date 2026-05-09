@@ -1,0 +1,118 @@
+{
+  "message": {
+    "generalPurposeCardCarousel": {
+      "layout": {
+        "cardWidth": "MEDIUM_WIDTH"
+      },
+      "content": [{
+        "title": "Play with Family",
+        "description": "Unleash fun with loved ones. It’s game time, family time!",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/lp6y0vt6QeQWOLezHqnFO3VF",
+          "mediaContentType": "image/png",
+          "mediaFileSize": 194735,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "Play With Family.png",
+          "dimensions": {
+            "width": 676,
+            "height": 507
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Play Now",
+            "postback": {
+              "data": "SA1L1C1"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://jiogames.page.link/gMUL"
+              }
+            }
+          }
+        }]
+      }, {
+        "title": "Board Games",
+        "description": "Level up your fun with boards. Roll the dice and ignite joy!",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/lp6y0vt5QGWYnER4JjKqHCxm",
+          "mediaContentType": "image/png",
+          "mediaFileSize": 124381,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "Board Games.png",
+          "dimensions": {
+            "width": 676,
+            "height": 507
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Play Now",
+            "postback": {
+              "data": "SA2L1C2"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://jiogames.page.link/Pyy6"
+              }
+            }
+          }
+        }]
+      }, {
+        "title": "Card Games",
+        "description": "Unwrap joy with every card. Deal, play and celebrate!",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/lp6y0vt215Kvno3sU5bPlDiz",
+          "mediaContentType": "image/png",
+          "mediaFileSize": 189544,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "Card Games.png",
+          "dimensions": {
+            "width": 676,
+            "height": 507
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Play Now",
+            "postback": {
+              "data": "SA3L1C3"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://jiogames.page.link/U6xT"
+              }
+            }
+          }
+        }]
+      }, {
+        "title": "Match-3 Games",
+        "description": "Match, play, sparkle on and swipe into match-3 magic.",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/lp6y0vta1fTslCoInalQKyGI",
+          "mediaContentType": "image/png",
+          "mediaFileSize": 192910,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "Match3 Games.png",
+          "dimensions": {
+            "width": 676,
+            "height": 507
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Play Now",
+            "postback": {
+              "data": "SA4L1C4"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://jiogames.page.link/uCgG"
+              }
+            }
+          }
+        }]
+      }]
+    }
+  }
+}

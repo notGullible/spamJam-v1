@@ -1,0 +1,38 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL",
+        "imageAlignment": "LEFT"
+      },
+      "content": {
+        "title": "Business Loan up to Rs. 50 lakh.",
+        "description": "Money in bank in just 48 hours*. Flexi facility for lower EMIs.",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/920082519307/lne73tomoOFXNtCwlXj7HJ7z",
+          "mediaContentType": "image/png",
+          "mediaFileSize": 65864,
+          "height": "SHORT_HEIGHT",
+          "contentDescription": "PRLFPL0BQV7TC6GXVQ1E.png",
+          "dimensions": {
+            "width": 1440,
+            "height": 480
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "APPLY NOW",
+            "postback": {
+              "data": "{\"clientId\":\"QXwY0Q2tIrHv8Lyp\",\"postback\":\"{\\\"action\\\":\\\"url_action\\\",\\\"templateType\\\":\\\"rich_card\\\",\\\"postBackData\\\":\\\"31f6a7e9-c668-45b2-88f0-c0f055a5c0b8\\\",\\\"action_index\\\":0,\\\"suggested_text\\\":\\\"APPLY NOW\\\",\\\"msg_id\\\":\\\"QXwY0Q2tIrHv8Lyp31f6a7e9-c668-45b2-88f0-c0f055a5c0b8\\\",\\\"a2p_msg_date\\\":\\\"2023-10-06T05:58:53.720\\\",\\\"template_id\\\":\\\"m_bl_28_09_00\\\"}\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://www.bajajfinserv.in/business-loan?utm_source\u003drcs\u0026utm_medium\u003dsms\u0026utm_campaign\u003dwpb_SMEBL_280923_genericBL"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "Daily winnings up to Rs 40 Crores",
+        "description": "Play Ludo for just Rs 1 and win upto Rs. 1 Lakh! Compete with 17.5 Crore+ Indians. Instant Cash Withdrawal",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/lzds3p5kXWLlnrzJO51YbqJl",
+          "mediaContentType": "image/png",
+          "mediaFileSize": 886637,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "WinzoBanner.png",
+          "dimensions": {
+            "width": 1274,
+            "height": 546
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Download Now",
+            "postback": {
+              "data": "SA1L1C1"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://app.appsflyer.com/com.winzo.gold-Web?pid\u003djioads_int\u0026af_r\u003dhttps%3A%2F%2Fwww.winzogames.com%2Fget-app-af\u0026af_siteid\u003d{site id value}\u0026c\u003d{Campaign}\u0026af_adset\u003d{adset}\u0026af_ad\u003d{ad}\u0026is_retargeting\u003dtrue\u0026af_reengagement_window\u003dundefined\u0026af_inactivity_window\u003d7d\u0026af_click_lookback\u003d7d\u0026clickid\u003d{cid}\u0026utm_source\u003djioads_int",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

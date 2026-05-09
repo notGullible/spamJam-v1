@@ -1,0 +1,39 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL",
+        "imageAlignment": "LEFT"
+      },
+      "content": {
+        "title": "₹20,000 की मंज़ूरी और पुष्टि हो चुकी है।",
+        "description": "—\u003e अपना नंबर verify करें और बैंक details जमा करें।\r\n\r\n—\u003e मात्र 3 मिनट में पैसे अपने बैंक खाते में पाए।\r\n\r\nTo \u0027Opt-Out\u0027 reply STOP",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/920082519307/mb8s0s6322orhDD1glMWcgLm",
+          "mediaContentType": "image/png",
+          "mediaFileSize": 463195,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "1_d1cc8140660bef5e8c4e6b5eb7b79f83.png",
+          "dimensions": {
+            "width": 1440,
+            "height": 720
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Get Cash",
+            "postback": {
+              "data": "{\"clientId\":\"j368nI5AzCWwQiscUN\",\"postback\":\"{\\\"action\\\":\\\"url_action\\\",\\\"templateType\\\":\\\"rich_card\\\",\\\"postBackData\\\":\\\"Custom\\\",\\\"action_index\\\":0,\\\"suggested_text\\\":\\\"Get Cash\\\",\\\"msg_id\\\":\\\"j368nI5AzCWwQiscUNhnc0SvG4i0_474145_177658_1002250\\\",\\\"a2p_msg_date\\\":\\\"2025-05-29T07:57:21.206\\\",\\\"template_id\\\":\\\"RF_HinCreative_May28\\\"}\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://vl.gl/s/hnc0SvG4i0",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

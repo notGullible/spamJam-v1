@@ -1,0 +1,2 @@
+Your Astro Today,Tell us your sunsign to know your today's forecast! Reply with your sunsign. E.g. 'Aries', if you were born in the month of April.
+^Your sunsign

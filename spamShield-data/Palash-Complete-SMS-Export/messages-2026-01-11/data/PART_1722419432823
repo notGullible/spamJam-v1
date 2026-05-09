@@ -1,0 +1,51 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "લઈ આવો તમારો ઓલ-ઇન-વન બીજો ફોન",
+        "description": "ફોનની હંમેશા ચાર્જ રહેતી લાંબી બેટરી લાઇફ સાથે ગમે ત્યાં જાઓ, સુરક્ષિત UPI પેમેન્ટ્સ, નોન-સ્ટોપ મનોરંજન અને બીજું ઘણું બધુ પોસાય તેવા કિંમતે\nઆજે જ મેળવો તમારો બીજો ઓલ-ઇન-વન ફોન!!!",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/lz9nff795jwrfiXmkkONxLbC",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 117438,
+          "height": "TALL_HEIGHT",
+          "contentDescription": "Gujarati.jpg",
+          "dimensions": {
+            "width": 960,
+            "height": 720
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Shop On JioMart",
+            "postback": {
+              "data": "SA1L1C1"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://bit.ly/3Vg3ktz",
+                "application": "browser"
+              }
+            }
+          }
+        }, {
+          "action": {
+            "displayText": "Shop on Amazon",
+            "postback": {
+              "data": "SA2L1C1"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://www.amazon.in/dp/B0D91WC6BF?ie\u003dUTF8\u0026ref_\u003djiobharatj1",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "JioTag Air - Tag it. Track it Anywhere!",
+        "description": "With JioTag Air, no more worries about forgetting, misplacing or losing things",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/lytrlngaXJbojqwkWPiXEWyy",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 81907,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "BannerTag.jpg",
+          "dimensions": {
+            "width": 1274,
+            "height": 546
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Buy on JioMart ",
+            "postback": {
+              "data": "SA1L1C1"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://www.jiomart.com/c/bestdeals/jiotag_npi/29884?utm_source\u003djiowebsite\u0026utm_medium\u003dbanner\u0026utm_campaign\u003djiotagbrand",
+                "application": "browser"
+              }
+            }
+          }
+        }, {
+          "action": {
+            "displayText": "Buy on Amazon",
+            "postback": {
+              "data": "SA2L1C1"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://www.amazon.in/dp/B0D59VZ1RS?th\u003d1",
+                "application": "browser"
+              }
+            }
+          }
+        }, {
+          "reply": {
+            "displayText": "Learn More",
+            "postback": {
+              "data": "SR1L1C1"
+            }
+          }
+        }]
+      }
+    }
+  }
+}

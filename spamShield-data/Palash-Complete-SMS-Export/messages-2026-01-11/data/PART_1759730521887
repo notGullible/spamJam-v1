@@ -1,0 +1,38 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "Unlocked for you: ₹50 cashback",
+        "description": "Get up to ₹50 cashback for paying your credit card bill on CRED",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/mgeq39ubzaue9qu7PBvoo49X",
+          "mediaContentType": "image/png",
+          "mediaFileSize": 199430,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "1753861291909.png",
+          "dimensions": {
+            "width": 2548,
+            "height": 1092
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "DownLoad CRED",
+            "postback": {
+              "data": "{\"orgMsgId\":\"4027286e-5092-4685-9dfb-07a7e9b7cf71\",\"orgMsgSendTime\":\"2025-10-06T06:02:00.646193Z\",\"campaignId\":\"68e34939a4497dc16b697cda\",\"postback\":\"SA1L1C1\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://rb.gy/4yznlo",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

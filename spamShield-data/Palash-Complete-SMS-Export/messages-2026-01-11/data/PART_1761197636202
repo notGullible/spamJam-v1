@@ -1,0 +1,38 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "Groceries \u0026 More in 10 Mins",
+        "description": "Order groceries, snacks \u0026 more. Delivered in 10 Mins",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/mgrkm2jeLvbsoGcvTmY5tLrc",
+          "mediaContentType": "image/png",
+          "mediaFileSize": 931381,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "1757062546432.png",
+          "dimensions": {
+            "width": 1274,
+            "height": 546
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Order Now",
+            "postback": {
+              "data": "{\"orgMsgId\":\"29527MYEQtce@601@0\",\"orgMsgSendTime\":\"2025-10-23T05:33:53.42568Z\",\"campaignId\":\"601\",\"postback\":\"SA1L1C1\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://jfxv.akamaized.net/JBMCampaigns/userAgent/urlrd5.html?m\u003dUGsNM/kvd3xypdqzqJ936VVDa7Me1bgyHD20Oa1UnvIlK52SqSes8Pg\u003d\u0026rv\u003daHR0cHM6Ly9nby5vbmVsaW5rLm1lLzM5MzE0Mzc3NDIvMXJ6bmtkdWw\u003d\u0026lak\u003doiruhndkjdhteosjysj",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

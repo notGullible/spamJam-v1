@@ -1,0 +1,94 @@
+{
+  "message": {
+    "generalPurposeCardCarousel": {
+      "layout": {
+        "cardWidth": "MEDIUM_WIDTH"
+      },
+      "content": [{
+        "title": "Say hello to savings",
+        "description": "Up to 50% off + extra 1000 off with code HELLO",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/mcn7in8djBFoBki9rLa4w6xb",
+          "mediaContentType": "image/png",
+          "mediaFileSize": 297280,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "1751536220250.png",
+          "dimensions": {
+            "width": 960,
+            "height": 720
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Shop Now",
+            "postback": {
+              "data": "{\"orgMsgId\":\"b654bd02-1921-45a3-88b3-df4ff49a7c72\",\"orgMsgSendTime\":\"2025-07-04T02:30:42.898352Z\",\"campaignId\":\"6866990dfed30199af204810\",\"postback\":\"SA1L1C1\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://www.tirabeauty.com?utm_source\u003dmoengage\u0026utm_medium\u003drcs_sms\u0026utm_campaign\u003dPromo_RCS_SMS_HBSSALELIVE_JBM_MAINBANNER_040725",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }, {
+        "title": "Up to 50% off: Glow icons",
+        "description": "₹1000 off: Best of skincare \u0026 makeup on Tira",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/mcn7in88nbYibLKazW0YuyS4",
+          "mediaContentType": "image/png",
+          "mediaFileSize": 140821,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "1751536263817.png",
+          "dimensions": {
+            "width": 960,
+            "height": 720
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Shop your favourites",
+            "postback": {
+              "data": "{\"orgMsgId\":\"b654bd02-1921-45a3-88b3-df4ff49a7c72\",\"orgMsgSendTime\":\"2025-07-04T02:30:42.898373Z\",\"campaignId\":\"6866990dfed30199af204810\",\"postback\":\"SA2L1C2\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://www.tirabeauty.com?utm_source\u003dmoengage\u0026utm_medium\u003drcs_sms\u0026utm_campaign\u003dPromo_RCS_SMS_HBSSALELIVE_JBM_skinandmakeupbanner_040725",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }, {
+        "title": "Insider deals revealed!",
+        "description": "Tap here for your Cheatsheet of handpicked deals.",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/mcn7in89C1RwGCdSqtP7bGXl",
+          "mediaContentType": "image/png",
+          "mediaFileSize": 249060,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "1751536325881.png",
+          "dimensions": {
+            "width": 960,
+            "height": 720
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Download Cheatsheet",
+            "postback": {
+              "data": "{\"orgMsgId\":\"b654bd02-1921-45a3-88b3-df4ff49a7c72\",\"orgMsgSendTime\":\"2025-07-04T02:30:42.898391Z\",\"campaignId\":\"6866990dfed30199af204810\",\"postback\":\"SA3L1C3\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://cdn.pixelbin.io/v2/billowing-snowflake-434234/original/Banners/Tira_Hello_Beauty_Sale_Cheatsheet-YBh6G34pN.pdf",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }]
+    }
+  }
+}

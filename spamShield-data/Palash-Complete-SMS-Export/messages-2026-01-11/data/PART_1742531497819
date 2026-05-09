@@ -1,0 +1,38 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "Play Ludo and win upto ₹10Lakh",
+        "description": "Play now and get a chance to win a Thar, Bullet or an iPhone!",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/m7ztqyksjfDlHR3NeoLScSNR",
+          "mediaContentType": "image/png",
+          "mediaFileSize": 570865,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "zupee-feb06.png",
+          "dimensions": {
+            "width": 1276,
+            "height": 546
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Install Now",
+            "postback": {
+              "data": "{\"orgMsgId\":\"7ee76e07-a363-4f09-928a-553956cb801e\",\"orgMsgSendTime\":\"2025-03-21T04:31:37.206749Z\",\"campaignId\":\"67dceafaa83099ddc1c049ee\",\"postback\":\"SA1L1C1\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://app.appsflyer.com/in.ludo.supremegold-Website?pid\u003djioads_int\u0026af_r\u003dhttps%3A%2F%2Fwww.zupee.com%2Fdownloads%2Fls6\u0026af_siteid\u003d%7Bsiteidvalue%7D\u0026c\u003dJioAds_RCS_CPC\u0026af_click_lookback\u003d7d\u0026clickid\u003d%7Bcid%7D",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

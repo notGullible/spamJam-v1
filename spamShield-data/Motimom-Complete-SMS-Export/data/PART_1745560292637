@@ -1,0 +1,36 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/m9wbgrf2Wfs3ayk2WGvEpIVC",
+          "mediaContentType": "image/png",
+          "mediaFileSize": 543708,
+          "height": "TALL_HEIGHT",
+          "contentDescription": "image-1745556229840.png",
+          "dimensions": {
+            "width": 1440,
+            "height": 720
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Click Here",
+            "postback": {
+              "data": "{\"orgMsgId\":\"RCS25042025_3200179\",\"orgMsgSendTime\":\"2025-04-25T05:51:25.005494Z\",\"campaignId\":\"\",\"postback\":\"RCS25042025\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://www.jiomart.com/",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

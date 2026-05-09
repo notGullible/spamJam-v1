@@ -1,0 +1,38 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "Sell Your Car From Your Doorstep",
+        "description": "Free Car Inspection From Home\nGreat Price\nHassle-Free Documentation\nInstant Payment",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/920082519307/lv1vl3squXVtrcZ0fBWppV1b",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 161405,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "JSQNV76D6QQXYFLXU0O3.jpeg",
+          "dimensions": {
+            "width": 1440,
+            "height": 720
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Book an Appointment Now!",
+            "postback": {
+              "data": "{\"clientId\":\"63v9U7poOH5V8ZTH\",\"postback\":\"{\\\"action\\\":\\\"url_action\\\",\\\"templateType\\\":\\\"rich_card\\\",\\\"postBackData\\\":\\\"Book an Appointment Now!\\\",\\\"action_index\\\":0,\\\"suggested_text\\\":\\\"Book an Appointment Now!\\\",\\\"msg_id\\\":\\\"63v9U7poOH5V8ZTH496c3e1c-02c0-11ef-98a5-0260d97292aa\\\",\\\"a2p_msg_date\\\":\\\"2024-04-25T05:13:06.097\\\",\\\"template_id\\\":\\\"Cars24_link\\\"}\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://profuse.gotrackier.com/click?campaign_id\u003d19\u0026pub_id\u003d50\u0026source\u003d50_WRKNGDT_25APR",
+                "application": "BROWSER"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

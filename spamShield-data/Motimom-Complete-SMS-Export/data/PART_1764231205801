@@ -1,0 +1,51 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "BLACK FRIDAY SALE IS NOW LIVE @ TRENDS!",
+        "description": "BUY 2 \u0026 GET 1 merchandise FREE from all your favourite styles!\nAnd that’s not all — shop for ₹3499 and get an exciting gift for just ₹249!\nValid till 1 December 2025\nT\u0026C Apply",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/mifoxzotuuWzqeD3PAd7lJu3",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 59965,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "1764072703709.png",
+          "dimensions": {
+            "width": 800,
+            "height": 410
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Visit Store!",
+            "postback": {
+              "data": "{\"orgMsgId\":\"008997i6bgce@1764@0\",\"orgMsgSendTime\":\"2025-11-27T08:13:24.754446Z\",\"campaignId\":\"1764\",\"postback\":\"BTN1_VISITSTORE\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://jfxv.akamaized.net/JBMCampaigns/userAgent/urlrd5.html?m\u003duUN9LU3aqJCu/bIVF+8ZJtOEncTJ/t10Wyii4mJRbnkJqw3H/+1oxOw\u003d\u0026rv\u003daHR0cHM6Ly9yZWxpYW5jZXRyZW5kcy5jb20v\u0026lak\u003doiruhndkjdhteosjysj",
+                "application": "browser"
+              }
+            }
+          }
+        }, {
+          "action": {
+            "displayText": "Explore e-Catalogues!",
+            "postback": {
+              "data": "{\"orgMsgId\":\"008997i6bgce@1764@0\",\"orgMsgSendTime\":\"2025-11-27T08:13:24.754453Z\",\"campaignId\":\"1764\",\"postback\":\"BTN2_EXPLORE_CATALOG\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://jfxv.akamaized.net/JBMCampaigns/userAgent/urlrd5.html?m\u003duUN9LU3aqJCu/bIVF+8ZJtOEncTJ/t10Wyii4mJRbnkJqw3H/+1oxOw\u003d\u0026rv\u003daHR0cHM6Ly92aWwubHRkL1RSTkRGVy9jL0ROTTE\u003d\u0026lak\u003doiruhndkjdhteosjysj",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}

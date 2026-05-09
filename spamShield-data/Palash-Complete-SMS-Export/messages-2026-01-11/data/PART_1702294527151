@@ -1,0 +1,44 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "Your ONE \u0026 ONLY reason to shop",
+        "description": "The AJIO Big Bold Sale",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/lpvd5dv5YuSmMDQuvRgEtZU3",
+          "mediaContentType": "image/jpeg",
+          "mediaFileSize": 139177,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "Main-BBS.jpg",
+          "dimensions": {
+            "width": 1274,
+            "height": 546
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "SHOP on AJIO",
+            "postback": {
+              "data": "SA1L1C1"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://www.ajio.com/?utm_source\u003dpromo\u0026utm_medium\u003dsms\u0026utm_campaign\u003dSMS-RCS_d-07122023_JIO_All_BBS"
+              }
+            }
+          }
+        }, {
+          "reply": {
+            "displayText": "Explore Offers",
+            "postback": {
+              "data": "SR1L1C1"
+            }
+          }
+        }]
+      }
+    }
+  }
+}

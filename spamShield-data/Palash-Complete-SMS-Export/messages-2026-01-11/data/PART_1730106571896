@@ -1,0 +1,38 @@
+{
+  "message": {
+    "generalPurposeCard": {
+      "layout": {
+        "cardOrientation": "VERTICAL"
+      },
+      "content": {
+        "title": "Unlock Huge Rewards \u0026 Fast Wins!",
+        "description": "Join now for 150% bonuses \u0026 a chance to win ₹5 crore monthly! Play smarter, win faster!",
+        "media": {
+          "mediaUrl": "https://rbm-ap.storage.googleapis.com/456340535902/m2bj9m7gzx2RbCFWrEidkibV",
+          "mediaContentType": "image/png",
+          "mediaFileSize": 533897,
+          "height": "MEDIUM_HEIGHT",
+          "contentDescription": "5.png",
+          "dimensions": {
+            "width": 1274,
+            "height": 546
+          }
+        },
+        "suggestions": [{
+          "action": {
+            "displayText": "Download Now",
+            "postback": {
+              "data": "{\"orgMsgId\":\"3a1daefe-d11e-4a17-9e3b-ddb76b13891d\",\"orgMsgSendTime\":\"2024-10-28T09:09:31.071515Z\",\"campaignId\":\"671f0d45f8edacc41c21335f\",\"postback\":\"SA1L1C1\"}"
+            },
+            "urlAction": {
+              "openUrl": {
+                "url": "https://app.appsflyer.com/com.pocket52?pid\u003djioads_int\u0026c\u003dJioAds_RCS\u0026af_r\u003dhttps%3A%2F%2Fcardgames.pocket52.com%2Fnew-offer\u0026af_click_lookback\u003d7d\u0026af_prt\u003dmomentus",
+                "application": "browser"
+              }
+            }
+          }
+        }]
+      }
+    }
+  }
+}
